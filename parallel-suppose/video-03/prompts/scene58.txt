@@ -1,0 +1,12 @@
+Scene 58 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S58.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Young rainforest trees growing on formerly cleared land, fresh green leaves, warm morning light, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Keeping the forest resilient, the authors write, depends on ending deforestation and degradation, restoring forests, and stopping greenhouse gas emissions.
+
+KEN BURNS: slow zoom in
+CLAIMS: A26
+ON-SCREEN SOURCE: Source: Flores et al., Nature (2024)

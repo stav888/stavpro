@@ -1,0 +1,12 @@
+Scene 54 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S54.jpg
+
+EXACT PROMPT:
+Macro of an Anopheles mosquito resting on a mesh screen, long legs, soft light, blurred background, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Target Malaria says it targets four main malaria mosquitoes in Africa, including Anopheles gambiae, and that gene drives can be designed to target only that small group.
+
+KEN BURNS: slow zoom in
+CLAIMS: M28
+ON-SCREEN SOURCE: Source: Target Malaria, FAQ

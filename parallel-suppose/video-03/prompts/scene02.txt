@@ -1,0 +1,12 @@
+Scene 02 — 0: Intro (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S02.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+High aerial view of a vast flat expanse of bare brown earth and dry grass where a rainforest once stood, a wide muddy river winding through it, sunrise on the horizon, scattered dead tree trunks lying flat, pale washed-out color grade, faded greens and grey sky. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Picture sunrise over the Amazon. In a single instant, the world's largest tropical forest is gone.
+
+KEN BURNS: slow zoom out
+CLAIMS: -
+ON-SCREEN SOURCE: -

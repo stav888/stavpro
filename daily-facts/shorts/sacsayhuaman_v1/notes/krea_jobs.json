@@ -1,0 +1,21 @@
+{
+  "model": "krea/krea-2/medium-turbo",
+  "lora": {
+    "id": "vwfhk77u8",
+    "strength": 0.85
+  },
+  "size": "768x1376",
+  "units_per_image": 2,
+  "img01": "9859df09-a316-4660-9c01-d437477fdd68",
+  "img02": "bdb476a4-1b84-408a-b094-6146ab96eab6",
+  "img03": "6951c652-b110-4b55-b371-90b67c003741",
+  "img04": "b11c8300-a3de-4079-afb8-f6a8f42c4679",
+  "img05": "e3ac15b4-e0f6-4093-9e0f-35b20dafef65",
+  "img06": "c501bdd4-42b2-4c8a-b076-c424a4503dd3",
+  "img07": "d6a2a481-db14-4b42-8f92-525f89a880cf",
+  "img08": "bbbf7e85-ece0-43d8-9fc4-02c4d0426724",
+  "img09": "2b1d606a-df18-4dab-9225-45c9b20c97dd",
+  "img10": "acd72011-2fe3-404b-b61c-480d95b48cc6",
+  "retries": [],
+  "units_this_run": 18
+}

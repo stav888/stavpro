@@ -1,0 +1,12 @@
+Scene 42 — CHAPTER 5: The Human Side (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S42.jpg
+
+EXACT PROMPT:
+A mosquito net hanging over a bed in a simple room, soft morning light through a window, quiet, calm neutral documentary light, soft warm tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+According to the World Health Organization, there were an estimated two hundred eighty-seven million malaria cases and six hundred thirty-four thousand malaria deaths worldwide in 2025.
+
+KEN BURNS: slow pan right
+CLAIMS: M19
+ON-SCREEN SOURCE: Source: WHO, Malaria fact sheet (9 Dec 2026)

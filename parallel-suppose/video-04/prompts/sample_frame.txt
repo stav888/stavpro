@@ -1,0 +1,10 @@
+Scene 01 — sample frame for video 04 (GenerateImage, aspect_ratio 16:9, generated at 1280x720, upscaled to 1920x1080 with Lanczos)
+Date: 2026-12-17 (Israel time). Raw: research/sample_raw.jpg. Final: sample_frame.png.
+
+EXACT PROMPT (generation #1, used):
+Photorealistic cinematic macro still, 16:9 widescreen, a quiet freshwater wetland pond at dusk just after sunset. In the upper-middle of the frame, slightly right of center, a single adult mosquito rests on the tip of a slender green reed, sharply in focus, its delicate legs, veined wings and fine antennae lit by warm low light from behind, a faint rim of gold along its body. Behind it, the pond surface is calm and glassy with soft reflections of a deep blue and amber sky, blurred reeds and cattails fading into gentle bokeh, a thin layer of mist over the water. The mosquito is small in the frame, leaving the scene wide and atmospheric. The lower third of the frame is calm, dark, softly blurred water in deep shadow, left as negative space for subtitles; the upper left sky is smooth and open, left as space for a title. Absolutely no people, no hands, no skin, no text. Moody realistic documentary color grade, deep teal blues and warm amber highlights, natural light, shallow depth of field, rich fine detail, 35mm documentary film look. No text, no captions, no logos, no watermark.
+
+NARRATION FOR THIS SCENE:
+What if every mosquito on Earth vanished tonight, and we celebrated too soon?
+
+KEN BURNS (sample_kenburns.mp4): 5 s, 1920x1080 30 fps, slow zoom in 100% -> 112% toward the mosquito on the reed, upscaled to 3840x2160 first to avoid jitter.

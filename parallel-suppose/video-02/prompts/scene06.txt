@@ -1,0 +1,12 @@
+Scene 06 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: macro of living coral polyps with tiny extended translucent tentacles on a healthy colony, fine detail, warm golden underwater color grade with turquoise blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+To understand why, you need to know what a coral really is. A reef-building coral is an animal, related to sea anemones.
+
+KEN BURNS: slow zoom in
+CLAIMS: C2
+ON-SCREEN SOURCE: -

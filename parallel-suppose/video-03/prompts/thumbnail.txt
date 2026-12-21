@@ -1,0 +1,9 @@
+Thumbnail base art — video 03 (GenerateImage, aspect_ratio 16:9, 1280x720, no text; text rendered locally with Anton, SIL OFL)
+Date: 2026-12-17 (Israel time). Raw: frames/thumb_bg.jpg
+
+EXACT PROMPT (generation #1):
+Photorealistic cinematic 16:9 split-scene landscape for a YouTube thumbnail, one continuous aerial view at golden hour. Left half: lush, dense, misty Amazon rainforest canopy in deep saturated emerald green, soft white mist rising, a winding river glinting gold. Right half: the same land turned into a cracked, dry, ochre savanna with parched earth, scattered dead tree stumps and drifting grey-brown smoke, harsh orange sun haze. The transition between green and dry runs diagonally through the center as a dramatic sharp boundary. Very high contrast, vivid saturated color, strong depth, clean uncluttered composition with large simple shapes readable at small size. The upper left area and upper right area are relatively calm sky or canopy for overlay text. Absolutely no text, no letters, no logos, no watermark, no people, no buildings.
+
+TEXT VARIANTS (rendered by tools/make_thumb_v03.py):
+- thumbnail_rain.png: "THE RAIN / GOES TOO"
+- thumbnail_47.png: "UP TO 47% / BY 2050" (Flores et al., Nature 2024: estimate that by 2050, 10% to 47% of Amazonian forests will be exposed to compounding disturbances that may trigger unexpected ecosystem transitions; "up to" = upper end of the range; cite in description)

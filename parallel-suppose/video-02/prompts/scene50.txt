@@ -1,0 +1,12 @@
+Scene 50 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: an expansive field of white bleached corals stretching into the distance, pale light, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+From early 2023 to mid-2025, NOAA says, bleaching-level heat stress hit eighty-four percent of the world's coral reef area. Mass bleaching was documented in at least eighty-three countries and territories.
+
+KEN BURNS: slow zoom out
+CLAIMS: C22
+ON-SCREEN SOURCE: Source: NOAA (June 2026). Bleaching-level heat stress, early 2023 to mid-2025

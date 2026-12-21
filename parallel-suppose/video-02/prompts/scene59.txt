@@ -1,0 +1,12 @@
+Scene 59 — CHAPTER 8: What Now? (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a healthy vibrant reef with golden branching corals, small orange fish and sun rays, warm golden underwater color grade with turquoise blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+If this timeline made you see coral reefs a little differently, subscribe to Parallel Suppose. We take one huge what-if and follow it, step by step.
+
+KEN BURNS: slow zoom in
+CLAIMS: -
+ON-SCREEN SOURCE: -

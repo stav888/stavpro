@@ -1,0 +1,12 @@
+Scene 33 — CHAPTER 4: Decades (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S33.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Heat haze shimmering over dry, sun-baked land with sparse brown grass, harsh midday sun, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The IPCC reports that large-scale tropical deforestation generally reduces rainfall and raises temperatures.
+
+KEN BURNS: slow zoom in
+CLAIMS: A17
+ON-SCREEN SOURCE: Source: IPCC AR6 WGII, Cross-Chapter Paper 7

@@ -1,0 +1,12 @@
+Scene 39 — CHAPTER 5: The People (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+A busy fish market on a tropical coast with reef fish laid out on ice, people seen from behind, no readable signs, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So who feels it most? NOAA says over half a billion people depend on reefs for food, income and protection.
+
+KEN BURNS: slow pan left
+CLAIMS: C16
+ON-SCREEN SOURCE: Source: NOAA, Coral reef ecosystems

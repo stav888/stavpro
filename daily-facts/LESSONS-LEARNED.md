@@ -15,8 +15,18 @@
 10. Flow clips: generate **directly at 720p** and QA them right away; the 480p test + Real-ESRGAN upscale is only for Grok Imagine / tools without 720p.
 11. Write each transition prompt **last, from the finished start/end images**, in second-by-second beats (first beat = start image, last beat = end image, one one-way action); check it against both images before generating; rewrite it after any regen.
 12. Publish only via **Buffer** with a temporary public GitHub raw URL, delete it after publish; set thumbnail in YouTube Studio; tags may need adding after approval.
+13. After other bots schedule, **re-check the Buffer dueAt** of already-scheduled posts; slots can shift. Never put two videos on the same calendar day across channels.
 
 ---
+
+## Terracotta Army (published 2026-12-04, https://www.youtube.com/shorts/ukP505igT6g)
+Title: 8,000 Clay Soldiers Guard a Tomb No One Dares Open. Pipeline: Krea 2 Turbo watercolor stills -> Flow Veo 3.1 Lite 720p 9:16 clips -> Kokoro af_heart 0.88, 0.40 s gaps, about -16 LUFS -> Buffer from a temporary GitHub Release.
+
+| Stage | Fault / feedback | Fix | Lesson |
+|---|---|---|---|
+| Scheduling | After other bots scheduled, the Buffer post drifted from the approved Dec 3 17:23 Israel slot to Dec 10 (updatedAt Dec 2 20:11Z). The user said not on the same day as any other video. | Moved to Fri Dec 4 17:23 Israel time, a free day; wrap-up ran at 17:50 | Re-check Buffer dueAt after other bots schedule; one video per day across all channels |
+| After publish | Temp host and tags wrap-up | Release tmp-terracotta-army and its tag deleted after the Short went live; approved tags sent to the SEO bot. Video ID ukP505igT6g | Delete the temp GitHub host only after Buffer shows sent plus a YouTube URL |
+| SEO results | pending | | |
 
 ## Derinkuyu (published 2026-11-07, https://www.youtube.com/shorts/FbjPMiFmAzw)
 Pipeline: 14 Krea scenes (trained style) -> QA picks -> 7 Flow Veo 3.1 Lite clips (scene pairs as start/end) -> Kokoro af_heart 0.92 -> ASS karaoke edit -> Buffer.

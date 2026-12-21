@@ -1,0 +1,12 @@
+Scene 54 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S54.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Very high aerial view of a braided river system with low water and wide exposed sandbars, vast scale, pale washed-out color grade, faded greens and grey sky. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The same report says that in 2024, only about one third of the world's river basins had normal conditions.
+
+KEN BURNS: slow zoom out
+CLAIMS: A28
+ON-SCREEN SOURCE: Source: WMO, State of Global Water Resources 2024

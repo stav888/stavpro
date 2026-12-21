@@ -1,0 +1,12 @@
+Scene 23 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S23.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Calm ocean surface at sunset with gentle waves, wide horizon, symbol of the oceans' long oxygen legacy, no land, warm sunset grade over blue ocean. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+National Geographic, citing Oxford ecologist Yadvinder Malhi, reports that the Amazon's net contribution to the oxygen we breathe is likely close to zero.
+
+KEN BURNS: slow push in toward the horizon
+CLAIMS: A8
+ON-SCREEN SOURCE: Source: National Geographic (2025), citing Y. Malhi

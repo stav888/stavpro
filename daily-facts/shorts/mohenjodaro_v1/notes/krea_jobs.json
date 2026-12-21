@@ -1,0 +1,33 @@
+{
+  "model": "krea/krea-2/medium-turbo",
+  "lora": {
+    "id": "vwfhk77u8",
+    "strength": 0.85
+  },
+  "size": "768x1376",
+  "units_per_image": 2,
+  "img01": "9055406e-70aa-4fb6-9215-7494725ecad1",
+  "img02": "b72d61e1-318d-46e3-9340-7a7162d8e705",
+  "img03": "2f942c49-afd8-4a5d-9e9f-9acb8ceb567c",
+  "img04": "fef799d1-65bb-4ea4-8eed-9eec6b9afffc",
+  "img05": "2e2ef847-5c86-4f57-96e0-8d40207448bd",
+  "img06": "eb543913-3c94-4696-af9b-f6be30214e35",
+  "img07": "97f40aeb-4b50-48ee-a20a-d0778184e79a",
+  "img08": "4f129a04-8f5a-4a2b-9a36-03fae17e40e6",
+  "img09": "0dd43273-7c9d-4e45-b57d-d35c0ce8a61f",
+  "img10": "9dac6f90-0b13-46ee-97be-67228f59623d",
+  "retries": [
+    {
+      "scene": "img04",
+      "replaced_job": "fef799d1-65bb-4ea4-8eed-9eec6b9afffc",
+      "new_job": "acf322c6-ed8e-446c-bf48-0c7f48057d0e"
+    },
+    {
+      "scene": "img04",
+      "replaced_job": "acf322c6-ed8e-446c-bf48-0c7f48057d0e",
+      "new_job": "b794b0fb-f666-4bc8-aad9-c8b7af63f117"
+    }
+  ],
+  "note": "img04 was regenerated twice (v2 had a modern-looking metal drain grate, v3 had a thin overhead line like a power cable); the original v1 was kept. All three versions are in scenes/rejects or scenes.",
+  "batches": "5 + 5 with Promise.allSettled"
+}

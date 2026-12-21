@@ -1,0 +1,12 @@
+Scene 59 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S59.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Aerial view of the Amazon river winding through green forest at golden hour, mist rising, hopeful warm light, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Let's run the clock once more. Day one: the canopy gone, and the rain pump switched off. Weeks and months: the flying rivers weaken. Years: rivers carry more sediment, and species lose their home. Decades: savanna, carbon, and less rain for farms and rivers. And beyond that, a future that depends on us.
+
+KEN BURNS: slow push in along the river
+CLAIMS: -
+ON-SCREEN SOURCE: -

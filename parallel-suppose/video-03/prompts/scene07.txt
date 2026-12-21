@@ -1,0 +1,12 @@
+Scene 07 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S07.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Very high aerial view, almost from space, of the green Amazon basin covering a huge part of the South American continent, clouds scattered above, deep blue ocean at the edge, bright natural daylight from orbit. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The Amazon is not just a forest. WWF describes the Amazon basin as about two point seven million square miles, roughly forty percent of South America.
+
+KEN BURNS: slow zoom out
+CLAIMS: A9
+ON-SCREEN SOURCE: Source: WWF, The Amazon

@@ -1,0 +1,12 @@
+Scene 20 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a few tiny blue-green damselfish hovering close to the branches of a dying pale coral, some branches broken, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Some of the small fish that hide among coral branches would be expected to struggle early, because their shelter is dying. How fast depends on the reef and the species.
+
+KEN BURNS: slow zoom in
+CLAIMS: -
+ON-SCREEN SOURCE: -

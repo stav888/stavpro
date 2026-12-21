@@ -1,0 +1,12 @@
+Scene 55 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S55.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Aerial view of a large cleared area of former rainforest with a remaining strip of green forest at the edge, late afternoon, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+WWF says about seventeen percent of the forest in the Amazon biome has already been cleared.
+
+KEN BURNS: slow pan right
+CLAIMS: A11
+ON-SCREEN SOURCE: Source: WWF, The Amazon

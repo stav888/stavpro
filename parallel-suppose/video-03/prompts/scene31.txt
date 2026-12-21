@@ -1,0 +1,12 @@
+Scene 31 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S31.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+An empty riverbank with dry grass and bare soil where forest once stood, a lone dead tree, pale sky, pale washed-out color grade, faded greens and grey sky. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Without the forest, many of these species would lose the only home they have. How many, and how fast, is something no one can say for sure. But the losses would ripple through the whole food web.
+
+KEN BURNS: slow zoom out
+CLAIMS: -
+ON-SCREEN SOURCE: -

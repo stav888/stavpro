@@ -1,0 +1,12 @@
+Scene 11 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S11.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Wide view of the Amazon canopy with low mist rising from the treetops in the early morning, soft light, soft misty morning light, muted emerald and silver tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Weeks pass. To see what happens next, you need to know how the Amazon makes rain.
+
+KEN BURNS: slow pan left
+CLAIMS: -
+ON-SCREEN SOURCE: -

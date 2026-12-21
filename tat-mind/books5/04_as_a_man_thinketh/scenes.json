@@ -1,0 +1,69 @@
+{
+ "book": "As a Man Thinketh",
+ "author": "James Allen",
+ "style": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos.",
+ "protagonist": "an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style",
+ "captions": [
+  "Every thought is a seed",
+  "Life is the harvest",
+  "Tend your garden"
+ ],
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: thought is a seed",
+   "narration_paragraph": "hook",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: Close view of the gardener's cupped hand holding one single glowing golden seed that looks like a tiny star, in front of an enormous misty garden at dawn, soft golden light.",
+   "animation_prompt": "The seed glows and pulses gently; mist moves across the garden; his fingers shift slightly. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 2,
+   "name": "Mind is a garden",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: A lush English cottage garden in the shape of a head profile seen from above, half beautiful flowers and half tangled weeds, the gardener standing at the gate with a basket.",
+   "animation_prompt": "Flowers sway in the breeze and weeds tremble slightly; butterflies drift by. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 3,
+   "name": "Character is the sum",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: The gardener kneels and sprinkles a handful of tiny glowing seeds from a small cloth bag across the dark soil, each seed with a warm glow, early morning light.",
+   "animation_prompt": "Seeds fall slowly and glow on the soil; his hand moves in a sowing motion. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 4,
+   "name": "Circumstances reveal",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: Split scene: on the left, a gloomy corner of the garden with thorny dark vines and grey sky, a shadowy crooked tree; on the right, a bright corner of blossoming fruit trees under blue sky; the gardener stands between them.",
+   "animation_prompt": "Dark vines sway slowly on the left while blossoms drift down on the right; the light shifts softly. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 5,
+   "name": "Seeds of fear grow fear",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: A dark thorny vine sprouting from a seed in cracked earth, twisting up around a rusty gate, stormy grey sky, the gardener looking at it with sadness.",
+   "animation_prompt": "Thorny vine slowly curls and grows; storm clouds roll slowly. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 6,
+   "name": "Seeds of purpose grow strength",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: A strong young apple tree sprouting and blooming from a seed in rich soil, golden sunlight, birds nesting, the gardener smiling and resting a hand on the trunk.",
+   "animation_prompt": "Petals drift down from the tree; birds hop on branches; sunlight shimmers. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 7,
+   "name": "Pull the weeds",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: The gardener pulls up grey weeds with small floating faces of doubt and resentment drawn as wilted dark leaves, tossing them into a wheelbarrow, sleeves rolled, determined but kind.",
+   "animation_prompt": "He tugs the weeds, they lift and fall into the wheelbarrow; dust lifts from the soil. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 8,
+   "name": "Garden blooms",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): an older gentle gardener with white hair and a trimmed white mustache, wearing a straw hat, brown vest, rolled-up white sleeves and a green apron, 1900s English cottage style. Scene: The garden in full bloom at sunset, rows of flowers and fruit trees glowing, the gardener sitting on a bench with a watering can at his feet and a peaceful smile, warm golden light, bees and butterflies.",
+   "animation_prompt": "Flowers sway gently, butterflies flutter, golden sunset light glows softly. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  }
+ ]
+}

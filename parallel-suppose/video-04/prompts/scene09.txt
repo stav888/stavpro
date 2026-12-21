@@ -1,0 +1,12 @@
+Scene 09 — CHAPTER 1: Day 1 (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S09.jpg
+
+EXACT PROMPT:
+A mosquito perched on a cluster of tiny white wildflowers, drinking nectar, warm backlight, soft green background, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Both males and females use their mouthparts to feed on flower nectar and fruit juices.
+
+KEN BURNS: slow pan left
+CLAIMS: M4
+ON-SCREEN SOURCE: Source: CDC, About Mosquitoes

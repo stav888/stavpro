@@ -1,0 +1,1215 @@
+[
+ {
+  "id": "S01",
+  "chapter": "HOOK",
+  "start_est": 0,
+  "dur_est": 8.7,
+  "narration": "When Toys R Us closed its last American stores in two thousand eighteen, it was easy to blame one villain: Amazon, and shopping online.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A closed big-box toy store at dusk, empty parking lot, a lone abandoned teddy bear sitting on the curb, a glowing laptop screen seen through a distant window, cold teal sky, amber streetlight, melancholy",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closed big-box toy store at dusk, empty parking lot, a lone abandoned teddy bear sitting on the curb, a glowing laptop screen seen through a distant window, cold teal sky, amber streetlight, melancholy.",
+  "image": "frames/raw/S01.jpg"
+ },
+ {
+  "id": "S02",
+  "chapter": "HOOK",
+  "start_est": 8.7,
+  "dur_est": 6.9,
+  "narration": "But that story skips something huge. In two thousand five, the toy giant was bought in a leveraged buyout,",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A heavy iron chain wrapped around the entrance doors of a vast warehouse-style store, padlock, dim amber light, teal shadows, ominous",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A heavy iron chain wrapped around the entrance doors of a vast warehouse-style store, padlock, dim amber light, teal shadows, ominous.",
+  "image": "frames/raw/S02.jpg"
+ },
+ {
+  "id": "S03",
+  "chapter": "HOOK",
+  "start_est": 15.7,
+  "dur_est": 6.6,
+  "narration": "and its interest bill jumped from one hundred thirty million dollars a year to three hundred ninety-four million.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A towering stack of paper bills and loan folders on a dark boardroom table, growing taller, a thin crack running down the stack, amber desk lamp, teal shadows, no writing",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A towering stack of paper bills and loan folders on a dark boardroom table, growing taller, a thin crack running down the stack, amber desk lamp, teal shadows, no writing.",
+  "image": "frames/raw/S03.jpg"
+ },
+ {
+  "id": "S04",
+  "chapter": "HOOK",
+  "start_est": 22.2,
+  "dur_est": 6.9,
+  "narration": "So what really killed Toys R Us? The answer starts in a bicycle shop, with a backwards letter R.",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow pan left",
+  "scene": "A small vintage 1940s bicycle repair shop on a Washington street corner, bicycles in the window, a baby crib visible inside, warm amber light spilling onto wet pavement, teal dusk",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A small vintage 1940s bicycle repair shop on a Washington street corner, bicycles in the window, a baby crib visible inside, warm amber light spilling onto wet pavement, teal dusk.",
+  "image": "frames/raw/S04.jpg"
+ },
+ {
+  "id": "S05",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 29.1,
+  "dur_est": 6.9,
+  "narration": "Toys R Us began in Washington, D.C. In nineteen forty-eight, after serving in the Army during World War Two,",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A young soldier's duffel bag and folded uniform on a wooden chair beside a bicycle workbench, late-1940s interior, warm amber lamp, teal shadows, no faces",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A young soldier's duffel bag and folded uniform on a wooden chair beside a bicycle workbench, late-1940s interior, warm amber lamp, teal shadows, no faces.",
+  "image": "frames/raw/S05.jpg"
+ },
+ {
+  "id": "S06",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 36.1,
+  "dur_est": 8.4,
+  "narration": "a young man named Charles Lazarus began selling baby furniture in his father's bicycle shop. Later that year, he opened his own store,",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow pan right",
+  "scene": "Wooden baby cribs and old-fashioned strollers lined up inside a small 1940s shop, bicycles hanging on the back wall, warm tungsten light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Wooden baby cribs and old-fashioned strollers lined up inside a small 1940s shop, bicycles hanging on the back wall, warm tungsten light.",
+  "image": "frames/raw/S06.jpg"
+ },
+ {
+  "id": "S07",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 44.4,
+  "dur_est": 5.8,
+  "narration": "Children's Supermart, focused mainly on strollers and baby cribs. Then he noticed something about his customers.",
+  "tags": [
+   "S3",
+   "S4"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A modest late-1940s storefront with a large display window of strollers and cribs, a few colorful toys beginning to appear on the shelves, amber evening light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modest late-1940s storefront with a large display window of strollers and cribs, a few colorful toys beginning to appear on the shelves, amber evening light.",
+  "image": "frames/raw/S07.jpg"
+ },
+ {
+  "id": "S08",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 50.3,
+  "dur_est": 4.7,
+  "narration": "They didn't buy another crib or another high chair as their family grew,",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A dusty baby crib and a high chair left unused in a quiet nursery corner, soft amber window light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dusty baby crib and a high chair left unused in a quiet nursery corner, soft amber window light, teal shadows.",
+  "image": "frames/raw/S08.jpg"
+ },
+ {
+  "id": "S09",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 55.0,
+  "dur_est": 5.1,
+  "narration": "but they did buy toys for each child. Lazarus later described how it happened:",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A pile of well-loved toys, teddy bears, wooden blocks and tin toys, on a child's bedroom floor, warm amber glow",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A pile of well-loved toys, teddy bears, wooden blocks and tin toys, on a child's bedroom floor, warm amber glow.",
+  "image": "frames/raw/S09.jpg"
+ },
+ {
+  "id": "S10",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 60.1,
+  "dur_est": 8.0,
+  "narration": "\"The toy business was kind of an accident.\" In nineteen fifty-seven, he opened his first store dedicated to toys, in Rockville, Maryland,",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow pan right",
+  "scene": "A wide suburban 1950s toy store, long low warehouse-like building with a big parking lot, warm afternoon light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wide suburban 1950s toy store, long low warehouse-like building with a big parking lot, warm afternoon light, teal shadows.",
+  "image": "frames/raw/S10.jpg"
+ },
+ {
+  "id": "S11",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 68.1,
+  "dur_est": 4.0,
+  "narration": "and named it Toys R Us. He turned the R around,",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A freshly painted storefront above the entrance of a 1950s toy store, paint cans and brushes on a ladder, playful mood, blank sign surface, no letters",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A freshly painted storefront above the entrance of a 1950s toy store, paint cans and brushes on a ladder, playful mood, blank sign surface, no letters.",
+  "image": "frames/raw/S11.jpg"
+ },
+ {
+  "id": "S12",
+  "chapter": "CHAPTER 1: THE BICYCLE SHOP",
+  "start_est": 72.1,
+  "dur_est": 9.8,
+  "narration": "so it looked as if a small child had written it. The store stocked toys all year, while other shops sold them mainly in the holiday season.",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow pan left",
+  "scene": "A hand-painted storefront sign being brushed by a silhouetted painter seen from behind, the painted shapes playful, childlike and backwards, deliberately illegible abstract shapes, no real letters, shelves of toys glowing inside",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A hand-painted storefront sign being brushed by a silhouetted painter seen from behind, the painted shapes playful, childlike and backwards, deliberately illegible abstract shapes, no real letters, shelves of toys glowing inside.",
+  "image": "frames/raw/S12.jpg"
+ },
+ {
+  "id": "S13",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 81.9,
+  "dur_est": 9.1,
+  "narration": "In nineteen sixty-six, Lazarus sold his four Toys R Us stores to Interstate Stores, but he kept running the toy business. Interstate expanded too aggressively,",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A 1960s corporate office with two silhouetted figures shaking hands across a desk, small toy store models on the table, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A 1960s corporate office with two silhouetted figures shaking hands across a desk, small toy store models on the table, amber lamp, teal shadows.",
+  "image": "frames/raw/S13.jpg"
+ },
+ {
+  "id": "S14",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 91.0,
+  "dur_est": 5.8,
+  "narration": "and in nineteen seventy-four it declared bankruptcy. By then there were fifty-one Toys R Us stores,",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow pan right",
+  "scene": "A grand old department store building with boarded windows, grey 1970s winter light, teal shadows, no signs",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A grand old department store building with boarded windows, grey 1970s winter light, teal shadows, no signs.",
+  "image": "frames/raw/S14.jpg"
+ },
+ {
+  "id": "S15",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 96.9,
+  "dur_est": 8.4,
+  "narration": "and new ones kept opening during the reorganization. In nineteen seventy-eight, Interstate came out of bankruptcy with sixty-three toy stores, and the company,",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A row of identical warehouse toy stores along a suburban highway in the 1970s, seen from above, warm sunset",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of identical warehouse toy stores along a suburban highway in the 1970s, seen from above, warm sunset.",
+  "image": "frames/raw/S15.jpg"
+ },
+ {
+  "id": "S16",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 105.2,
+  "dur_est": 4.7,
+  "narration": "now led by Lazarus, was renamed Toys R Us. The giant grew fast.",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow pan left",
+  "scene": "A freshly rebranded toy store facade glowing at night, new stores opening along a highway in the distance, late 1970s, warm amber lights, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A freshly rebranded toy store facade glowing at night, new stores opening along a highway in the distance, late 1970s, warm amber lights, teal sky.",
+  "image": "frames/raw/S16.jpg"
+ },
+ {
+  "id": "S17",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 110.0,
+  "dur_est": 9.1,
+  "narration": "Between nineteen eighty and nineteen eighty-five, toy retailing in America grew thirty-seven percent, while sales at Toys R Us surged by one hundred eighty-five percent.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "Rows and rows of new toy stores spreading across an aerial view of American suburbs at dusk, glowing amber lights, teal sky, growth",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Rows and rows of new toy stores spreading across an aerial view of American suburbs at dusk, glowing amber lights, teal sky, growth.",
+  "image": "frames/raw/S17.jpg"
+ },
+ {
+  "id": "S18",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 119.1,
+  "dur_est": 7.6,
+  "narration": "In nineteen eighty-two came the jingle that a generation of kids could sing by heart, \"I don't want to grow up,",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow pan right",
+  "scene": "A vintage 1980s television set glowing in a dark living room, small children silhouettes sitting on the floor watching, soft swirling light like music in the air, no text",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vintage 1980s television set glowing in a dark living room, small children silhouettes sitting on the floor watching, soft swirling light like music in the air, no text.",
+  "image": "frames/raw/S18.jpg"
+ },
+ {
+  "id": "S19",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 126.7,
+  "dur_est": 6.9,
+  "narration": "I'm a Toys R Us kid,\" co-created by the novelist James Patterson and Linda Kaplan Thaler. In nineteen eighty-four,",
+  "tags": [
+   "S10"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "An old advertising studio with a piano, a microphone and a reel-to-reel tape recorder, blank sheet music pages, warm amber lamp, 1980s",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An old advertising studio with a piano, a microphone and a reel-to-reel tape recorder, blank sheet music pages, warm amber lamp, 1980s.",
+  "image": "frames/raw/S19.jpg"
+ },
+ {
+  "id": "S20",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 133.6,
+  "dur_est": 8.0,
+  "narration": "the chain opened its first stores outside the United States, in Canada and Singapore. By nineteen eighty-nine, according to a company history,",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow pan left",
+  "scene": "A toy store on a foreign city street at night, snowy Canadian winter on one side and a tropical Singapore street on the other, blended in one image, warm glowing windows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store on a foreign city street at night, snowy Canadian winter on one side and a tropical Singapore street on the other, blended in one image, warm glowing windows.",
+  "image": "frames/raw/S20.jpg"
+ },
+ {
+  "id": "S21",
+  "chapter": "CHAPTER 2: THE TOY SUPERMARKET",
+  "start_est": 141.7,
+  "dur_est": 4.4,
+  "narration": "it held a twenty-five percent share of the American retail toy market.",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A vast toy warehouse packed with towering shelves of boxed toys, part of the space bathed in bright amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vast toy warehouse packed with towering shelves of boxed toys, part of the space bathed in bright amber light, teal shadows.",
+  "image": "frames/raw/S21.jpg"
+ },
+ {
+  "id": "S22",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 146.0,
+  "dur_est": 7.3,
+  "narration": "But the toy supermarket had a weakness. Other big stores could sell toys too, and they could sell them cheaply.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "An enormous discount superstore with wide bright aisles and pallets of discounted toys near the entrance, early 1990s, cool fluorescent light with teal grade",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An enormous discount superstore with wide bright aisles and pallets of discounted toys near the entrance, early 1990s, cool fluorescent light with teal grade.",
+  "image": "frames/raw/S22.jpg"
+ },
+ {
+  "id": "S23",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 153.3,
+  "dur_est": 7.3,
+  "narration": "According to the Los Angeles Times, Toys R Us accounted for twenty-five percent of all toys sold in nineteen ninety,",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A mountain of toy boxes on one side of a giant brass scale, early 1990s, amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A mountain of toy boxes on one side of a giant brass scale, early 1990s, amber light.",
+  "image": "frames/raw/S23.jpg"
+ },
+ {
+  "id": "S24",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 160.6,
+  "dur_est": 4.4,
+  "narration": "and its share slipped to eighteen point four percent in nineteen ninety-seven,",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "The mountain of toy boxes shrinking on the brass scale, mid 1990s, dimmer light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: The mountain of toy boxes shrinking on the brass scale, mid 1990s, dimmer light.",
+  "image": "frames/raw/S24.jpg"
+ },
+ {
+  "id": "S25",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 165.0,
+  "dur_est": 5.5,
+  "narration": "while Wal-Mart and Target kept gaining ground. Sources disagree on exactly when Walmart passed it.",
+  "tags": [
+   "S5"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Two huge discount superstores facing each other across a parking lot, shopping carts full of toys, 1990s, teal dusk with amber lights",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two huge discount superstores facing each other across a parking lot, shopping carts full of toys, 1990s, teal dusk with amber lights.",
+  "image": "frames/raw/S25.jpg"
+ },
+ {
+  "id": "S26",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 170.4,
+  "dur_est": 6.6,
+  "narration": "A profile of Lazarus says Walmart became the largest toy retailer in the United States in nineteen ninety-eight,",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "Two old folded newspapers lying face down on a desk so no print is visible, a magnifying glass resting between them, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two old folded newspapers lying face down on a desk so no print is visible, a magnifying glass resting between them, amber lamp, teal shadows.",
+  "image": "frames/raw/S26.jpg"
+ },
+ {
+  "id": "S27",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 177.0,
+  "dur_est": 9.5,
+  "narration": "while the company history FundingUniverse puts it in nineteen ninety-nine. Either way, by the end of the decade, the toy giant was no longer number one.",
+  "tags": [
+   "S3",
+   "S4"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A giant toy castle on a hilltop losing its glow as big discount stores light up in the valley below, late 1990s dusk",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A giant toy castle on a hilltop losing its glow as big discount stores light up in the valley below, late 1990s dusk.",
+  "image": "frames/raw/S27.jpg"
+ },
+ {
+  "id": "S28",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 186.5,
+  "dur_est": 9.1,
+  "narration": "In nineteen ninety-eight, the company took a four hundred ninety-five million dollar charge for a restructuring that included a face lift for its huge stores,",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A huge toy store seen from outside with scaffolding and painters at work on the facade, late 1990s, amber work lights",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A huge toy store seen from outside with scaffolding and painters at work on the facade, late 1990s, amber work lights.",
+  "image": "frames/raw/S28.jpg"
+ },
+ {
+  "id": "S29",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 195.6,
+  "dur_est": 7.3,
+  "narration": "which the Los Angeles Times described as having cluttered aisles. Lazarus had stepped down as chief executive in nineteen ninety-four,",
+  "tags": [
+   "S5"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A cluttered toy store aisle with boxes stacked on the floor and toys spilling from shelves, no shoppers, dim fluorescent light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A cluttered toy store aisle with boxes stacked on the floor and toys spilling from shelves, no shoppers, dim fluorescent light.",
+  "image": "frames/raw/S29.jpg"
+ },
+ {
+  "id": "S30",
+  "chapter": "CHAPTER 3: THE DISCOUNTERS MOVE IN",
+  "start_est": 202.8,
+  "dur_est": 8.7,
+  "narration": "and in May two thousand, the board installed John Eyler, formerly of FAO Schwarz, who launched a plan to remodel and relaunch the chain.",
+  "tags": [
+   "S3",
+   "S1"
+  ],
+  "motion": "slow pan right",
+  "scene": "An empty executive boardroom with a long table, leather chairs, a toy store model on the table, early 2000s, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An empty executive boardroom with a long table, leather chairs, a toy store model on the table, early 2000s, amber lamp, teal shadows.",
+  "image": "frames/raw/S30.jpg"
+ },
+ {
+  "id": "S31",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 211.6,
+  "dur_est": 8.4,
+  "narration": "Toys R Us began selling toys online in nineteen ninety-eight, with the launch of Toysrus dot com. The first big test went badly.",
+  "tags": [
+   "S1",
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A late-1990s desktop computer with a bulky CRT monitor showing a colorful toy shop web page with no readable text, wrapped presents beside it, warm glow",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A late-1990s desktop computer with a bulky CRT monitor showing a colorful toy shop web page with no readable text, wrapped presents beside it, warm glow.",
+  "image": "frames/raw/S31.jpg"
+ },
+ {
+  "id": "S32",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 220.0,
+  "dur_est": 9.5,
+  "narration": "Just before Christmas in nineteen ninety-nine, Toysrus dot com told customers that it would not be able to deliver some orders in time for the holiday,",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A warehouse floor piled with unshipped toy packages and tangled packing tape, Christmas lights dim, December 1999",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A warehouse floor piled with unshipped toy packages and tangled packing tape, Christmas lights dim, December 1999.",
+  "image": "frames/raw/S32.jpg"
+ },
+ {
+  "id": "S33",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 229.4,
+  "dur_est": 8.0,
+  "narration": "and offered one hundred dollar gift certificates to its stores for those who didn't get their packages on time. In two thousand,",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A stack of blank gift certificates on a counter next to undelivered parcels, apologetic mood, amber lamp",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A stack of blank gift certificates on a counter next to undelivered parcels, apologetic mood, amber lamp.",
+  "image": "frames/raw/S33.jpg"
+ },
+ {
+  "id": "S34",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 237.4,
+  "dur_est": 8.0,
+  "narration": "the company entered into a ten-year strategic alliance with Amazon, and launched a co-branded toy store. Amazon took responsibility for the website,",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow pan right",
+  "scene": "Two glass office towers connected by a glowing bridge of light, parcels moving along it, early 2000s, teal night, amber lights, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two glass office towers connected by a glowing bridge of light, parcels moving along it, early 2000s, teal night, amber lights, no logos.",
+  "image": "frames/raw/S34.jpg"
+ },
+ {
+  "id": "S35",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 245.4,
+  "dur_est": 6.6,
+  "narration": "customer service, order fulfillment and warehousing, while Toys R Us handled purchasing and inventory. The partnership fell apart.",
+  "tags": [
+   "S4"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A vast automated warehouse with conveyor belts and shelves of boxes, a tiny silhouetted worker, early 2000s, a faint crack appearing in a glass bridge",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vast automated warehouse with conveyor belts and shelves of boxes, a tiny silhouetted worker, early 2000s, a faint crack appearing in a glass bridge.",
+  "image": "frames/raw/S35.jpg"
+ },
+ {
+  "id": "S36",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 252.0,
+  "dur_est": 8.0,
+  "narration": "In May two thousand four, Toys R Us sued Amazon, saying it had violated the exclusivity rights by letting others sell toys,",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A courtroom table with legal folders stacked on one side, a toy and a baby stroller as exhibits, cold teal light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A courtroom table with legal folders stacked on one side, a toy and a baby stroller as exhibits, cold teal light.",
+  "image": "frames/raw/S36.jpg"
+ },
+ {
+  "id": "S37",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 260.0,
+  "dur_est": 3.3,
+  "narration": "games and baby products on its site. Amazon countersued,",
+  "tags": [
+   "S7",
+   "S8"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "The same courtroom table split in two, folders on both sides, a broken chain between them, tense mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: The same courtroom table split in two, folders on both sides, a broken chain between them, tense mood.",
+  "image": "frames/raw/S37.jpg"
+ },
+ {
+  "id": "S38",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 263.3,
+  "dur_est": 7.6,
+  "narration": "citing what it called the \"chronic failure\" of Toys R Us to keep items in stock. In March two thousand six,",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan right",
+  "scene": "Half-empty warehouse shelves with gaps where popular toys should be, dim light, legal folders in the foreground",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Half-empty warehouse shelves with gaps where popular toys should be, dim light, legal folders in the foreground.",
+  "image": "frames/raw/S38.jpg"
+ },
+ {
+  "id": "S39",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 270.9,
+  "dur_est": 8.0,
+  "narration": "a New Jersey court ruled in favor of Toys R Us and ended the alliance. In two thousand nine, according to Wikipedia,",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A judge's wooden gavel resting on a bench beside a torn contract folder, courtroom, amber light, teal shadows, no inscriptions",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A judge's wooden gavel resting on a bench beside a torn contract folder, courtroom, amber light, teal shadows, no inscriptions.",
+  "image": "frames/raw/S39.jpg"
+ },
+ {
+  "id": "S40",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 279.0,
+  "dur_est": 7.3,
+  "narration": "Toys R Us was awarded fifty-one million dollars in damages. Toys R Us ran its own online store after that.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "A neat stack of cash bundles and a closed legal folder on a desk, 2009, warm amber lamp, a laptop showing an online toy shop with no readable text beside it",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A neat stack of cash bundles and a closed legal folder on a desk, 2009, warm amber lamp, a laptop showing an online toy shop with no readable text beside it.",
+  "image": "frames/raw/S40.jpg"
+ },
+ {
+  "id": "S41",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 286.2,
+  "dur_est": 10.2,
+  "narration": "In two thousand twelve, it reported online sales of one point one billion dollars. But by two thousand sixteen, according to estimates from Ecommercedb cited by Business Insider,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A modern laptop showing an online toy shop with no readable text, parcels beside it, early 2010s, warm glow",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modern laptop showing an online toy shop with no readable text, parcels beside it, early 2010s, warm glow.",
+  "image": "frames/raw/S41.jpg"
+ },
+ {
+  "id": "S42",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 296.4,
+  "dur_est": 6.9,
+  "narration": "Amazon sold about two point one six billion dollars of baby and toy products online in the United States,",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "Three stacks of cardboard delivery boxes of very different heights on a warehouse floor, the tallest glowing amber, teal light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Three stacks of cardboard delivery boxes of very different heights on a warehouse floor, the tallest glowing amber, teal light.",
+  "image": "frames/raw/S42.jpg"
+ },
+ {
+  "id": "S43",
+  "chapter": "CHAPTER 4: THE INTERNET PROBLEM",
+  "start_est": 303.4,
+  "dur_est": 5.5,
+  "narration": "Walmart nearly one point three billion, and Toys R Us about nine hundred twelve million.",
+  "tags": [
+   "S12"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Three stacks of delivery boxes, tall, medium and small, seen from a low angle, teal warehouse light, amber highlights",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Three stacks of delivery boxes, tall, medium and small, seen from a low angle, teal warehouse light, amber highlights.",
+  "image": "frames/raw/S43.jpg"
+ },
+ {
+  "id": "S44",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 308.8,
+  "dur_est": 8.4,
+  "narration": "In March two thousand five, Toys R Us announced that it would be acquired by an investment group made up of Bain Capital,",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A gleaming glass skyscraper at night, reflections of a toy store in its windows, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A gleaming glass skyscraper at night, reflections of a toy store in its windows, amber and teal.",
+  "image": "frames/raw/S44.jpg"
+ },
+ {
+  "id": "S45",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 317.2,
+  "dur_est": 7.3,
+  "narration": "Kohlberg Kravis Roberts, known as KKR, and Vornado Realty Trust, in a deal valued at six point six billion dollars,",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A long polished boardroom table with three empty leather chairs and a thick contract folder, fountain pen, amber lamp",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long polished boardroom table with three empty leather chairs and a thick contract folder, fountain pen, amber lamp.",
+  "image": "frames/raw/S45.jpg"
+ },
+ {
+  "id": "S46",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 324.5,
+  "dur_est": 5.1,
+  "narration": "plus the assumption of debt. The deal closed on July twenty-first, two thousand five,",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow pan right",
+  "scene": "A toy store front with darkened windows and blinds drawn, a blank board by the door, 2005, teal dusk",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store front with darkened windows and blinds drawn, a blank board by the door, 2005, teal dusk.",
+  "image": "frames/raw/S46.jpg"
+ },
+ {
+  "id": "S47",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 329.6,
+  "dur_est": 7.3,
+  "narration": "and the company became privately owned. In a leveraged buyout, much of the purchase price is paid with borrowed money,",
+  "tags": [
+   "S1",
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A bank vault door opening to reveal stacks of cash being wheeled out on a cart, dramatic amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bank vault door opening to reveal stacks of cash being wheeled out on a cart, dramatic amber light.",
+  "image": "frames/raw/S47.jpg"
+ },
+ {
+  "id": "S48",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 336.9,
+  "dur_est": 4.7,
+  "narration": "and the company being bought takes on that debt. That's what happened here.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A large toy store building with a heavy ball and chain locked to its entrance, ominous teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A large toy store building with a heavy ball and chain locked to its entrance, ominous teal shadows.",
+  "image": "frames/raw/S48.jpg"
+ },
+ {
+  "id": "S49",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 341.6,
+  "dur_est": 6.9,
+  "narration": "The company's annual report for fiscal two thousand five says the purchase was funded through the company's available cash,",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "An open annual report binder with pages of blurred illegible figures, calculator and reading glasses, amber desk lamp",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An open annual report binder with pages of blurred illegible figures, calculator and reading glasses, amber desk lamp.",
+  "image": "frames/raw/S49.jpg"
+ },
+ {
+  "id": "S50",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 348.5,
+  "dur_est": 9.8,
+  "narration": "cash equity contributions from the investors, and debt financings. As of January twenty-eighth, two thousand six, its total debt was five billion nine hundred forty-seven million dollars.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow pan right",
+  "scene": "Three piles on a table: cash, a briefcase, and tall stacks of loan documents, with a massive pile of loan documents rising behind them, amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Three piles on a table: cash, a briefcase, and tall stacks of loan documents, with a massive pile of loan documents rising behind them, amber light.",
+  "image": "frames/raw/S50.jpg"
+ },
+ {
+  "id": "S51",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 358.3,
+  "dur_est": 9.8,
+  "narration": "And its interest expense rose from one hundred thirty million dollars in fiscal two thousand four to three hundred ninety-four million dollars in fiscal two thousand five.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Two stacks of coins side by side, the second about three times taller than the first, dark background, amber rim light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two stacks of coins side by side, the second about three times taller than the first, dark background, amber rim light.",
+  "image": "frames/raw/S51.jpg"
+ },
+ {
+  "id": "S52",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 368.2,
+  "dur_est": 7.3,
+  "narration": "The debt didn't push the company into bankruptcy right away. Toys R Us kept operating for more than a decade.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow pan left",
+  "scene": "A toy store still busy with silhouetted shoppers seen from behind, but a dark storm cloud gathering above the roof, late 2000s",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store still busy with silhouetted shoppers seen from behind, but a dark storm cloud gathering above the roof, late 2000s.",
+  "image": "frames/raw/S52.jpg"
+ },
+ {
+  "id": "S53",
+  "chapter": "CHAPTER 5: THE LEVERAGED BUYOUT",
+  "start_est": 375.5,
+  "dur_est": 8.4,
+  "narration": "In two thousand ten it announced plans for a stock market listing, and in two thousand thirteen it canceled them, citing market conditions.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "An empty stock exchange trading floor with glowing blank screens, a toy store model on a desk in the foreground, early 2010s",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An empty stock exchange trading floor with glowing blank screens, a toy store model on a desk in the foreground, early 2010s.",
+  "image": "frames/raw/S53.jpg"
+ },
+ {
+  "id": "S54",
+  "chapter": "CHAPTER 6: PAYING THE DEBT",
+  "start_est": 383.8,
+  "dur_est": 7.3,
+  "narration": "More than forty percent of the company's sales came in the last quarter of the year. In two thousand fourteen,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan right",
+  "scene": "A toy store packed with silhouetted Christmas shoppers seen from behind, decorated tree, December rush, warm amber lights",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store packed with silhouetted Christmas shoppers seen from behind, decorated tree, December rush, warm amber lights.",
+  "image": "frames/raw/S54.jpg"
+ },
+ {
+  "id": "S55",
+  "chapter": "CHAPTER 6: PAYING THE DEBT",
+  "start_est": 391.1,
+  "dur_est": 7.6,
+  "narration": "it announced a transformation strategy, including less cluttered stores and tighter ties between its stores and online business. According to Wikipedia,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A tidier toy store aisle with neatly arranged shelves and a tablet on a display stand, 2014, warm light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A tidier toy store aisle with neatly arranged shelves and a tablet on a display stand, 2014, warm light.",
+  "image": "frames/raw/S55.jpg"
+ },
+ {
+  "id": "S56",
+  "chapter": "CHAPTER 6: PAYING THE DEBT",
+  "start_est": 398.8,
+  "dur_est": 7.6,
+  "narration": "the company had not had an annual profit since two thousand thirteen. And every year, the debt had to be paid.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "An empty toy store aisle at night, lights half off, a lonely shopping cart, teal shadows, a huge ticking clock on the wall",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An empty toy store aisle at night, lights half off, a lonely shopping cart, teal shadows, a huge ticking clock on the wall.",
+  "image": "frames/raw/S56.jpg"
+ },
+ {
+  "id": "S57",
+  "chapter": "CHAPTER 6: PAYING THE DEBT",
+  "start_est": 406.4,
+  "dur_est": 8.7,
+  "narration": "At the time of its bankruptcy filing, it was paying four hundred million dollars a year to service its debt, which, according to Wikipedia,",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A huge ticking clock mounted above a growing pile of loan documents, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A huge ticking clock mounted above a growing pile of loan documents, amber light, teal shadows.",
+  "image": "frames/raw/S57.jpg"
+ },
+ {
+  "id": "S58",
+  "chapter": "CHAPTER 6: PAYING THE DEBT",
+  "start_est": 415.1,
+  "dur_est": 5.5,
+  "narration": "prevented it from investing in improvements to in-store experiences to compete with Amazon and Walmart.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan right",
+  "scene": "A neglected toy store with flickering lights, faded paint and sparse shelves, a smartphone glowing in the foreground, mid 2010s",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A neglected toy store with flickering lights, faded paint and sparse shelves, a smartphone glowing in the foreground, mid 2010s.",
+  "image": "frames/raw/S58.jpg"
+ },
+ {
+  "id": "S59",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 420.6,
+  "dur_est": 5.5,
+  "narration": "On September eighteenth, two thousand seventeen, Toys R Us filed for Chapter Eleven bankruptcy protection.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A courthouse-like building in autumn rain, stone steps, a toy store reflected in a puddle, September 2017, cold teal light, no inscriptions",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A courthouse-like building in autumn rain, stone steps, a toy store reflected in a puddle, September 2017, cold teal light, no inscriptions.",
+  "image": "frames/raw/S59.jpg"
+ },
+ {
+  "id": "S60",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 426.1,
+  "dur_est": 6.2,
+  "narration": "It said the move would give it flexibility to deal with five billion dollars in long-term debt,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "A mountain of debt folders towering over a small toy store model on a courtroom table, amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A mountain of debt folders towering over a small toy store model on a courtroom table, amber light.",
+  "image": "frames/raw/S60.jpg"
+ },
+ {
+  "id": "S61",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 432.3,
+  "dur_est": 8.7,
+  "narration": "and it borrowed two billion dollars to pay suppliers for the upcoming holiday season and invest in operations. How it got there is disputed.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Trucks loaded with toy boxes waiting at a loading dock, crates of holiday stock, autumn 2017, amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Trucks loaded with toy boxes waiting at a loading dock, crates of holiday stock, autumn 2017, amber light.",
+  "image": "frames/raw/S61.jpg"
+ },
+ {
+  "id": "S62",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 441.0,
+  "dur_est": 6.6,
+  "narration": "CNBC reported that the company had hired restructuring advisers to prepare a bankruptcy for after the holiday season,",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A stack of newspapers on a doorstep, headlines blurred and illegible, early morning, teal light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A stack of newspapers on a doorstep, headlines blurred and illegible, early morning, teal light.",
+  "image": "frames/raw/S62.jpg"
+ },
+ {
+  "id": "S63",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 447.6,
+  "dur_est": 5.5,
+  "narration": "but that when CNBC broke the news that it might file, vendors froze their shipments,",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A loading dock with closed shutters and idle delivery trucks, boxes left outside, tense mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A loading dock with closed shutters and idle delivery trucks, boxes left outside, tense mood.",
+  "image": "frames/raw/S63.jpg"
+ },
+ {
+  "id": "S64",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 453.0,
+  "dur_est": 7.3,
+  "narration": "and within weeks it was forced to file before the crucial holiday season. The holiday season did not save it.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow pan left",
+  "scene": "A toy store decorated for Christmas but with thin crowds and half-empty shelves, December 2017, cold teal light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store decorated for Christmas but with thin crowds and half-empty shelves, December 2017, cold teal light.",
+  "image": "frames/raw/S64.jpg"
+ },
+ {
+  "id": "S65",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 460.3,
+  "dur_est": 7.3,
+  "narration": "According to court filings cited by CNBC, American holiday sales produced earnings two hundred fifty million dollars below budget projections,",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A cash register drawer open and nearly empty, a long receipt roll spilling onto the counter, no readable text, dim light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A cash register drawer open and nearly empty, a long receipt roll spilling onto the counter, no readable text, dim light.",
+  "image": "frames/raw/S65.jpg"
+ },
+ {
+  "id": "S66",
+  "chapter": "CHAPTER 7: BANKRUPTCY",
+  "start_est": 467.6,
+  "dur_est": 5.8,
+  "narration": "and the company blamed the uncertainty around its bankruptcy, price-cutting rivals, and a weakened e-commerce business.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow pan right",
+  "scene": "A smartphone and laptop on a counter showing a dim online shop with no readable text, surrounded by dusty toy boxes",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A smartphone and laptop on a counter showing a dim online shop with no readable text, surrounded by dusty toy boxes.",
+  "image": "frames/raw/S66.jpg"
+ },
+ {
+  "id": "S67",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 473.4,
+  "dur_est": 8.4,
+  "narration": "In January two thousand eighteen, the company announced it would close up to one hundred eighty-two of its stores in the United States.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A row of toy stores with darkened windows along a suburban road, winter 2018, grey sky, teal grade",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of toy stores with darkened windows along a suburban road, winter 2018, grey sky, teal grade.",
+  "image": "frames/raw/S67.jpg"
+ },
+ {
+  "id": "S68",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 481.8,
+  "dur_est": 5.5,
+  "narration": "On March fifteenth, two thousand eighteen, it filed documents to begin liquidating its American business,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "Legal documents and folders stacked on a lawyer's desk, a fountain pen, amber lamp, no readable text",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Legal documents and folders stacked on a lawyer's desk, a fountain pen, amber lamp, no readable text.",
+  "image": "frames/raw/S68.jpg"
+ },
+ {
+  "id": "S69",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 487.3,
+  "dur_est": 6.6,
+  "narration": "selling or closing roughly eight hundred stores. One week later, on March twenty-second, its founder, Charles Lazarus, died.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Hundreds of identical toy store buildings fading into fog, seen from above, somber mood, an old wooden rocking horse alone in the foreground",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Hundreds of identical toy store buildings fading into fog, seen from above, somber mood, an old wooden rocking horse alone in the foreground.",
+  "image": "frames/raw/S69.jpg"
+ },
+ {
+  "id": "S70",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 493.8,
+  "dur_est": 8.7,
+  "narration": "There were attempts to save part of the chain. MGA Entertainment's chief executive, Isaac Larian, made a bid to buy three hundred fifty-six stores,",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow pan right",
+  "scene": "A group of silhouetted businesspeople seen from behind examining a toy store model on a table, hopeful light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A group of silhouetted businesspeople seen from behind examining a toy store model on a table, hopeful light.",
+  "image": "frames/raw/S70.jpg"
+ },
+ {
+  "id": "S71",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 502.5,
+  "dur_est": 5.5,
+  "narration": "which was rejected. Liquidation sales began on March twenty-third. On June twenty-ninth, two thousand eighteen,",
+  "tags": [
+   "S1",
+   "S1"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Shelves stripped nearly bare with blank sale banners hanging, liquidation mood, harsh light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Shelves stripped nearly bare with blank sale banners hanging, liquidation mood, harsh light.",
+  "image": "frames/raw/S71.jpg"
+ },
+ {
+  "id": "S72",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 508.0,
+  "dur_est": 6.2,
+  "narration": "Toys R Us closed all of its remaining American stores, after seventy years. Its Canadian business survived,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "A dark toy store with its lights switched off, doors chained, empty parking lot at dusk, the end of an era",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dark toy store with its lights switched off, doors chained, empty parking lot at dusk, the end of an era.",
+  "image": "frames/raw/S72.jpg"
+ },
+ {
+  "id": "S73",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 514.2,
+  "dur_est": 5.8,
+  "narration": "sold to Fairfax Financial for about two hundred thirty-four million dollars. The workers paid a price.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A snowy Canadian street with a toy store still warmly lit and open, silhouetted shoppers, winter evening",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A snowy Canadian street with a toy store still warmly lit and open, silhouetted shoppers, winter evening.",
+  "image": "frames/raw/S73.jpg"
+ },
+ {
+  "id": "S74",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 520.0,
+  "dur_est": 6.6,
+  "narration": "According to CNN, the thirty-one thousand remaining employees did not get severance payments. In November two thousand eighteen,",
+  "tags": [
+   "S14"
+  ],
+  "motion": "slow pan right",
+  "scene": "Rows of empty employee lockers with open doors, a folded work vest on a bench, dim amber light, sad mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Rows of empty employee lockers with open doors, a folded work vest on a bench, dim amber light, sad mood.",
+  "image": "frames/raw/S74.jpg"
+ },
+ {
+  "id": "S75",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 526.6,
+  "dur_est": 7.6,
+  "narration": "Bain Capital and KKR agreed to put twenty million dollars into a fund for laid-off workers, while the third owner, Vornado,",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A small pile of envelopes on a table beside empty lockers, modest amber light, three chairs in the background",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A small pile of envelopes on a table beside empty lockers, modest amber light, three chairs in the background.",
+  "image": "frames/raw/S75.jpg"
+ },
+ {
+  "id": "S76",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 534.2,
+  "dur_est": 5.1,
+  "narration": "did not join. A lender, Solus, blamed KKR and Bain for, in its words,",
+  "tags": [
+   "S14"
+  ],
+  "motion": "slow pan left",
+  "scene": "Three empty chairs at a table, one chair pushed away from the others, cold teal light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Three empty chairs at a table, one chair pushed away from the others, cold teal light.",
+  "image": "frames/raw/S76.jpg"
+ },
+ {
+  "id": "S77",
+  "chapter": "CHAPTER 8: LIQUIDATION",
+  "start_est": 539.3,
+  "dur_est": 6.6,
+  "narration": "\"saddling the company with crushing debt,\" while worker groups blamed lenders for pushing the company to shut down.",
+  "tags": [
+   "S14"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Two opposing desks facing each other across a room, folders stacked on each, confrontation mood, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two opposing desks facing each other across a room, folders stacked on each, confrontation mood, amber and teal.",
+  "image": "frames/raw/S77.jpg"
+ },
+ {
+  "id": "S78",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 545.9,
+  "dur_est": 8.0,
+  "narration": "So what really killed Toys R Us? Not Amazon alone, and not the debt alone. The pressure started long before the buyout.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A tall stack of loan documents with a heavy chain, and a glowing laptop beside it, both casting long shadows, questioning mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A tall stack of loan documents with a heavy chain, and a glowing laptop beside it, both casting long shadows, questioning mood.",
+  "image": "frames/raw/S78.jpg"
+ },
+ {
+  "id": "S79",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 553.9,
+  "dur_est": 6.2,
+  "narration": "Discount chains like Walmart and Target took a growing share of toy sales in the nineteen nineties,",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "Two enormous generic discount superstores glowing brightly at night with plain unmarked facades and no signs, beside a dimmer smaller toy store, 1990s, wet parking lot reflections",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two enormous generic discount superstores glowing brightly at night with plain unmarked facades and no signs, beside a dimmer smaller toy store, 1990s, wet parking lot reflections.",
+  "image": "frames/raw/S79.jpg"
+ },
+ {
+  "id": "S80",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 560.1,
+  "dur_est": 9.1,
+  "narration": "and by the late nineteen nineties Toys R Us was no longer the largest toy seller. Online shopping added more pressure. Then came the debt.",
+  "tags": [
+   "S5",
+   "S3",
+   "S4",
+   "S12"
+  ],
+  "motion": "slow pan left",
+  "scene": "A toy castle on a hill, its lights dimming, streams of parcel-shaped lights flowing to houses below, dusk, a dark chain rising in the foreground",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy castle on a hill, its lights dimming, streams of parcel-shaped lights flowing to houses below, dusk, a dark chain rising in the foreground.",
+  "image": "frames/raw/S80.jpg"
+ },
+ {
+  "id": "S81",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 569.2,
+  "dur_est": 5.5,
+  "narration": "The two thousand five buyout left the company with nearly six billion dollars of debt,",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A toy store building with a plain unmarked facade under a giant stack of loan documents pressing down on its roof, no signs, dramatic amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store building with a plain unmarked facade under a giant stack of loan documents pressing down on its roof, no signs, dramatic amber light, teal shadows.",
+  "image": "frames/raw/S81.jpg"
+ },
+ {
+  "id": "S82",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 574.7,
+  "dur_est": 8.4,
+  "narration": "and its interest costs roughly tripled. By two thousand seventeen, it was spending about four hundred million dollars a year on that debt.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow pan right",
+  "scene": "A towering stack of coins beside a toy store, amber rim light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A towering stack of coins beside a toy store, amber rim light, teal shadows.",
+  "image": "frames/raw/S82.jpg"
+ },
+ {
+  "id": "S83",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 583.0,
+  "dur_est": 8.4,
+  "narration": "CNBC concluded that the debt became an obstacle that kept the company from making the investments it needed as retail changed around it,",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A toy store with boarded windows and a renovation ladder left unused, storm clouds above, mid 2010s",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A toy store with boarded windows and a renovation ladder left unused, storm clouds above, mid 2010s.",
+  "image": "frames/raw/S83.jpg"
+ },
+ {
+  "id": "S84",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 591.4,
+  "dur_est": 4.4,
+  "narration": "and Wikipedia notes that while the wider retail shakeout played a part,",
+  "tags": [
+   "S11",
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "A wide view of shuttered retail storefronts along an empty American main street, grey teal light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wide view of shuttered retail storefronts along an empty American main street, grey teal light.",
+  "image": "frames/raw/S84.jpg"
+ },
+ {
+  "id": "S85",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 595.8,
+  "dur_est": 7.3,
+  "narration": "some analysts pointed to the rapid rise in debt under private equity ownership. The owners and lenders, as we heard,",
+  "tags": [
+   "S11",
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A private equity glass tower looming over a small toy store, dramatic low angle, teal night",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A private equity glass tower looming over a small toy store, dramatic low angle, teal night.",
+  "image": "frames/raw/S85.jpg"
+ },
+ {
+  "id": "S86",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 603.1,
+  "dur_est": 4.0,
+  "narration": "blamed each other. The stores disappeared, but the name came back.",
+  "tags": [
+   "S14"
+  ],
+  "motion": "slow pan right",
+  "scene": "Two silhouetted figures seen from behind pointing at each other across a boardroom table, tense, a dark toy store in the distance with its lights going out",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two silhouetted figures seen from behind pointing at each other across a boardroom table, tense, a dark toy store in the distance with its lights going out.",
+  "image": "frames/raw/S86.jpg"
+ },
+ {
+  "id": "S87",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 607.1,
+  "dur_est": 8.0,
+  "narration": "In August two thousand twenty-one, the company announced that Toys R Us would open shops inside more than four hundred Macy's stores,",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A department store interior with elegant columns and a small bright toy section glowing in the distance, early 2020s, warm amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A department store interior with elegant columns and a small bright toy section glowing in the distance, early 2020s, warm amber light.",
+  "image": "frames/raw/S87.jpg"
+ },
+ {
+  "id": "S88",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 615.1,
+  "dur_est": 5.5,
+  "narration": "starting in two thousand twenty-two. If you enjoyed this story, subscribe to Giants Go Bust.",
+  "tags": [
+   "S1",
+   "S15"
+  ],
+  "motion": "slow pan left",
+  "scene": "A bright cheerful toy shop inside a grand department store, shelves of colorful toys, warm glow, hopeful mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bright cheerful toy shop inside a grand department store, shelves of colorful toys, warm glow, hopeful mood.",
+  "image": "frames/raw/S88.jpg"
+ },
+ {
+  "id": "S89",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 620.5,
+  "dur_est": 6.9,
+  "narration": "We tell the rise and fall of companies that looked unstoppable, and we check the legends against the sources.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A wooden shelf holding a row of vintage toys from different eras, tin toys, teddy bears, action figures, warm amber light, teal shadows, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wooden shelf holding a row of vintage toys from different eras, tin toys, teddy bears, action figures, warm amber light, teal shadows, no logos.",
+  "image": "frames/raw/S89.jpg"
+ },
+ {
+  "id": "S90",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED TOYS R US",
+  "start_est": 627.5,
+  "dur_est": 4.0,
+  "narration": "Thanks for watching, and I'll see you in the next one.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A closing shot of a silhouetted child seen from behind holding a teddy bear, walking toward a glowing amber horizon at twilight, teal sky, gentle outro mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closing shot of a silhouetted child seen from behind holding a teddy bear, walking toward a glowing amber horizon at twilight, teal sky, gentle outro mood.",
+  "image": "frames/raw/S90.jpg"
+ }
+]

@@ -1,0 +1,12 @@
+Scene 28 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S28.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Very high aerial view of the enormous Amazon River mouth meeting the Atlantic Ocean, brown river water spreading into blue sea, vast scale, bright natural daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The Amazon River is the greatest river on Earth by flow. Guinness World Records says it discharges on average about two hundred thousand cubic meters of water every second into the Atlantic, sixty times the flow of the Nile.
+
+KEN BURNS: slow zoom out
+CLAIMS: A15
+ON-SCREEN SOURCE: Source: Guinness World Records

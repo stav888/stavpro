@@ -1,0 +1,9 @@
+# Thumbnail (thumbnail.png 1280x720, preview thumbnail_small.png 168x94)
+## Background image prompt (GenerateImage, 16:9, 2026-12-16; asset 82e6a1d1…, saved as frames/thumb_bg.jpg)
+Photorealistic underwater photograph, 16:9 widescreen. A single large branching coral colony placed in the left half of the frame, large and razor sharp: the left side of the colony is vivid healthy orange-gold with a few bright orange fish, and it abruptly turns ghostly stark white (bleached) toward the right side of the colony, a dramatic split between color and white. Deep dark navy-blue water background with soft bokeh, strong sunlight from above as rim light, very high contrast, saturated orange and gold against darkness. The right half of the frame is clean, dark blue and empty. Absolutely no text, no letters, no numbers, no logos, no watermark, no divers.
+
+## Text overlay (added with PIL via tools/thumb_v02.py, NOT by the image model)
+Text: "84%" (Anton, yellow #FFCC00, 300 px) / "ALREADY HIT" (Anton, white, 120 px), black stroke + soft shadow, right-aligned over a darkened right side.
+Rationale: title = the scenario (all reefs vanish); thumbnail = the real stakes (the twist). Does not repeat the title.
+Source of the number (same as description): NOAA NESDIS (2 Jun 2026): bleaching-level heat stress impacted 84% of the world's coral reef area, early 2023–mid 2025; ICRI (23 Apr 2025): "84% of the world's coral reefs impacted".
+Measured text extent: x 553–1191, y 100–543; bottom-right duration-badge zone (x 1190–1280, y 670–720) has no text.

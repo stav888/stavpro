@@ -1,0 +1,12 @@
+Scene 10 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a healthy brown-gold coral colony in the foreground and a stark white bleached colony right behind it, side by side, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Those algae also give corals much of their color. When corals are badly stressed, they can expel the algae, and the colony turns stark white. That's coral bleaching.
+
+KEN BURNS: slow pan right
+CLAIMS: C4
+ON-SCREEN SOURCE: -

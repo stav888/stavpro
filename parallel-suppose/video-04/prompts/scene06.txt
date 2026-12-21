@@ -1,0 +1,12 @@
+Scene 06 — 0: Intro (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S06.jpg
+
+EXACT PROMPT:
+Silhouette of reeds against a glowing dawn sky over calm water, soft mist, quiet atmosphere, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+And stay to the end, because this what-if is already being tested.
+
+KEN BURNS: slow tilt up to the sky
+CLAIMS: -
+ON-SCREEN SOURCE: -

@@ -1,0 +1,12 @@
+Scene 06 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S06.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Ground-level view of a vast cleared tropical landscape of bare reddish soil and stumps at midday, empty horizon, harsh light, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+On the first day, the canopy is gone.
+
+KEN BURNS: slow pan left to right
+CLAIMS: -
+ON-SCREEN SOURCE: -

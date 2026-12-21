@@ -1,0 +1,12 @@
+Scene 01 — 0: Intro (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Photorealistic cinematic underwater still, 16:9 widescreen, entirely beneath the sea surface. A healthy tropical coral reef at mid-morning, sunlight rays filtering down through clear turquoise water from the upper left. In the center-left third of the frame, a large branching staghorn coral colony in warm golden-amber tones, sharply in focus, with a small school of tiny bright orange reef fish hovering just above it. Foreground bottom-left: softly blurred coral heads and sea fans only. Background: reef slope fading into deep blue water, softly blurred. Absolutely no flowers, no plants on land, no daisies, no grass, no insects. Composition leaves open, darker blue negative space in the lower third for subtitles and in the upper right for a title. Warm golden underwater color grade with turquoise blues, natural light, shallow depth of field, rich fine detail, 35mm documentary film look. No text, no captions, no logos, no watermark, no divers, no people.
+
+NARRATION:
+What if every coral reef on Earth died overnight, and the ocean barely seemed to notice? Picture a bright tropical morning. In a single instant, every reef-building coral on Earth dies.
+
+KEN BURNS: slow zoom in toward the coral (100% to 118%)
+CLAIMS: -
+ON-SCREEN SOURCE: -

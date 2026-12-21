@@ -1,0 +1,12 @@
+Scene 44 — CHAPTER 5: The Human Side (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S44.jpg
+
+EXACT PROMPT:
+An African savanna village at golden hour, round huts, children playing in the distance seen small, warm light, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+In 2025, the WHO African Region was home to about ninety-four percent of malaria cases and ninety-five percent of malaria deaths. Children under five accounted for about seventy-five percent of malaria deaths in that region.
+
+KEN BURNS: slow pan left
+CLAIMS: M21
+ON-SCREEN SOURCE: Source: WHO, Malaria fact sheet (9 Dec 2026)

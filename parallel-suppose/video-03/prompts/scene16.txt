@@ -1,0 +1,12 @@
+Scene 16 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S16.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Rain falling over a wide Amazon river and flooded forest, seen from a boat's height, grey-green tones, soft misty morning light, muted emerald and silver tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And the forest contributes up to fifty percent of the rainfall in the region, according to a 2024 study in Nature.
+
+KEN BURNS: slow pan right
+CLAIMS: A5
+ON-SCREEN SOURCE: Source: Flores et al., Nature (2024)

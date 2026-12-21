@@ -1,0 +1,12 @@
+Scene 08 — CHAPTER 1: Day 1 (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S08.jpg
+
+EXACT PROMPT:
+Macro of a female mosquito on a leaf, slender body and long legs, soft evening light, dark blurred background, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Only female mosquitoes bite people and animals, the CDC explains, because they need blood to produce eggs.
+
+KEN BURNS: slow zoom in
+CLAIMS: M4
+ON-SCREEN SOURCE: Source: CDC, About Mosquitoes

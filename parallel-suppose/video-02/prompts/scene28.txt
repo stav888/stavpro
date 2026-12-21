@@ -1,0 +1,12 @@
+Scene 28 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a small group of reef fish swimming away over crumbling dead coral toward open blue water, cold desaturated grey-green color grade, murky water, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So in our scenario, the fish wouldn't all vanish on day one. Many would fade as the structure crumbled. That's what the Seychelles study suggests, though every reef is different.
+
+KEN BURNS: slow pan right
+CLAIMS: C9
+ON-SCREEN SOURCE: -

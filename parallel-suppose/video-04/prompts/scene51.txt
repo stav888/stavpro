@@ -1,0 +1,12 @@
+Scene 51 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S51.jpg
+
+EXACT PROMPT:
+A community worker releasing mosquitoes from a small container on a tropical street, seen from behind, warm daylight, no readable text, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+It releases Aedes aegypti carrying Wolbachia, which blocks viruses like dengue and Zika inside the mosquito, so it is less able to pass them on. The method does not reduce mosquito numbers.
+
+KEN BURNS: slow pan left
+CLAIMS: M26
+ON-SCREEN SOURCE: Source: World Mosquito Program

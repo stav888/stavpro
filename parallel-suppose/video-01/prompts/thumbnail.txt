@@ -1,0 +1,12 @@
+# Thumbnail (thumbnail.png 1280x720, preview thumbnail_small.png 168x94)
+## Background image prompt (GenerateImage, 16:9; asset 2112c3dedd3b…, saved as frames/thumb_bg.jpg)
+Photorealistic extreme macro photograph, 16:9 widescreen. A single honeybee perched on a vivid yellow wildflower, placed in the left half of the frame, large and razor sharp, the rear half of the bee's body dissolving into fine glowing golden dust particles drifting away to the right, as if it is vanishing. Deep near-black dark green background with soft bokeh, strong warm rim light on the bee, very high contrast, saturated yellow and amber against darkness. The right half of the frame is clean, dark and empty. Anatomically correct honeybee with six legs and two pairs of wings. Absolutely no text, no letters, no numbers, no logos, no watermark.
+
+## Text overlay (added with PIL via tools/thumb_v01.py, NOT by the image model)
+Text: "WE'RE NEXT?" — Anton (SIL OFL), white 'WE'RE' + yellow (#FFCC00) 'NEXT?', black stroke + soft shadow, right-aligned over a darkened right side.
+Rationale: complements the title (title = the scenario; thumbnail = the stakes, echoing Wilson's 'humans might not last' prediction, phrased as a question).
+
+## Update 2026-12-10 07:4x (SEO review): text block repositioned
+- "WE'RE NEXT?" moved 70px up and 30px left (tools/thumb_v01.py: top y 95 -> 25; right margin 50 -> 80px).
+- Measured text extent (1280x720): right edge x≈1176, bottom edge y≈593. Bottom-right duration-badge zone (x 1190–1280, y 670–720 = 90x50) has 0 text pixels. Even a 120x100 corner zone is clear.
+- Previous version kept as thumbnail_prev.png / thumbnail_small_prev.png.

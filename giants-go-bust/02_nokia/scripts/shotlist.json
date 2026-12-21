@@ -1,0 +1,1018 @@
+[
+ {
+  "id": "S01",
+  "chapter": "HOOK",
+  "start_est": 0,
+  "dur_est": 4.6,
+  "narration": "The iPhone didn't kill Nokia, at least not on its own.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A colossal mountain of thousands of identical small candy-bar mobile phones with softly glowing blank screens, piled like a hillside at dusk, and at its foot one single sleek black glass touchscreen phone standing upright like a monolith, tiny silhouetted figure far below looking up, teal fog and amber light",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A colossal mountain of thousands of identical small candy-bar mobile phones with softly glowing blank screens, piled like a hillside at dusk, and at its foot one single sleek black glass touchscreen phone standing upright like a monolith, tiny silhouetted figure far below looking up, teal fog and amber light.",
+  "image": "frames/raw/S01.jpg (not generated yet)"
+ },
+ {
+  "id": "S02",
+  "chapter": "HOOK",
+  "start_est": 4.6,
+  "dur_est": 8.8,
+  "narration": "In two thousand seven, Nokia sold about four hundred thirty-five million phones, roughly thirty-eight percent of every phone sold on Earth.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "A vast dark plain at dusk covered by hundreds of thousands of tiny glowing amber phone screens stretching to the horizon like a galaxy, a small silhouetted figure standing on a ridge seen from behind, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vast dark plain at dusk covered by hundreds of thousands of tiny glowing amber phone screens stretching to the horizon like a galaxy, a small silhouetted figure standing on a ridge seen from behind, teal sky.",
+  "image": "frames/raw/S02.jpg (not generated yet)"
+ },
+ {
+  "id": "S03",
+  "chapter": "HOOK",
+  "start_est": 13.4,
+  "dur_est": 7.5,
+  "narration": "Just four years later, its own chief executive told employees the company was \"standing on a burning platform.\"",
+  "tags": [
+   "S7",
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A silhouetted executive seen from behind standing at the edge of a burning offshore oil platform at night, flames and thick smoke, dark freezing teal sea below, amber firelight",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted executive seen from behind standing at the edge of a burning offshore oil platform at night, flames and thick smoke, dark freezing teal sea below, amber firelight.",
+  "image": "frames/raw/S03.jpg (not generated yet)"
+ },
+ {
+  "id": "S04",
+  "chapter": "HOOK",
+  "start_est": 20.9,
+  "dur_est": 10.8,
+  "narration": "And in two thousand fourteen, Nokia sold its entire phone business to Microsoft for five point four four billion euros, about seven point two billion dollars.",
+  "tags": [
+   "S19",
+   "S20",
+   "S27"
+  ],
+  "motion": "slow pan left",
+  "scene": "Two dark silhouettes shaking hands across a long table inside a glass skyscraper at dusk, a small model of a mobile phone factory with tiny glowing windows sitting between them, city lights amber and teal behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two dark silhouettes shaking hands across a long table inside a glass skyscraper at dusk, a small model of a mobile phone factory with tiny glowing windows sitting between them, city lights amber and teal behind.",
+  "image": "frames/raw/S04.jpg (not generated yet)"
+ },
+ {
+  "id": "S05",
+  "chapter": "HOOK",
+  "start_est": 31.7,
+  "dur_est": 5.0,
+  "narration": "So what really happened to the biggest phone maker in the world?",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A single glowing candy-bar mobile phone lying in the dark on a wooden table, its screen flickering and cracked, a question-mark shaped shadow cast by a lamp, teal background",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single glowing candy-bar mobile phone lying in the dark on a wooden table, its screen flickering and cracked, a question-mark shaped shadow cast by a lamp, teal background.",
+  "image": "frames/raw/S05.jpg (not generated yet)"
+ },
+ {
+  "id": "S06",
+  "chapter": "HOOK",
+  "start_est": 36.7,
+  "dur_est": 7.5,
+  "narration": "The answer has a software problem, a culture of fear, and a bet that nobody could take back.",
+  "tags": [
+   "S7",
+   "S9",
+   "S10"
+  ],
+  "motion": "slow pan right",
+  "scene": "Three glowing symbolic objects on a dark table: a circuit board, a tight cluster of silhouetted figures huddled in fear, and a chess piece falling, amber light and teal shadows, a lit crossroads feeling",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Three glowing symbolic objects on a dark table: a circuit board, a tight cluster of silhouetted figures huddled in fear, and a chess piece falling, amber light and teal shadows, a lit crossroads feeling.",
+  "image": "frames/raw/S06.jpg (not generated yet)"
+ },
+ {
+  "id": "S07",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 44.2,
+  "dur_est": 9.6,
+  "narration": "Nokia's story starts long before phones. In eighteen sixty-five, a Finnish mining engineer named Fredrik Idestam set up a wood-pulp mill in Tampere.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A 19th-century Finnish riverside wood-pulp mill with a water wheel and stacked logs, timber buildings by rushing rapids at golden dusk, snow on the banks, tiny silhouetted workers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A 19th-century Finnish riverside wood-pulp mill with a water wheel and stacked logs, timber buildings by rushing rapids at golden dusk, snow on the banks, tiny silhouetted workers.",
+  "image": "frames/raw/S07.jpg (not generated yet)"
+ },
+ {
+  "id": "S08",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 53.8,
+  "dur_est": 5.8,
+  "narration": "A few years later he opened a second mill near a town called Nokia.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "A second old timber mill beside a wide calm river in a small Finnish town, hydropower sluice gates, mist and amber lantern light, teal forest behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A second old timber mill beside a wide calm river in a small Finnish town, hydropower sluice gates, mist and amber lantern light, teal forest behind.",
+  "image": "frames/raw/S08.jpg (not generated yet)"
+ },
+ {
+  "id": "S09",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 59.6,
+  "dur_est": 5.8,
+  "narration": "Over the next century the Nokia group grew into paper, cables, rubber and electronics.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A collage-like wide scene of an industrial yard: stacks of paper rolls, spools of thick electric cable, black rubber boots on a shelf and early electronic equipment racks, warm amber factory light, teal shadows, workers as silhouettes",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A collage-like wide scene of an industrial yard: stacks of paper rolls, spools of thick electric cable, black rubber boots on a shelf and early electronic equipment racks, warm amber factory light, teal shadows, workers as silhouettes.",
+  "image": "frames/raw/S09.jpg (not generated yet)"
+ },
+ {
+  "id": "S10",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 65.4,
+  "dur_est": 10.9,
+  "narration": "By the early nineteen nineties, it was in trouble. Finland was in a recession, and Nokia was losing money in several of its businesses, including televisions.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan right",
+  "scene": "A grey, frozen early-1990s Scandinavian city street in recession, shuttered factory gates, an old cathode-ray television stacked in dusty piles in a warehouse, amber window glow, teal snow",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A grey, frozen early-1990s Scandinavian city street in recession, shuttered factory gates, an old cathode-ray television stacked in dusty piles in a warehouse, amber window glow, teal snow.",
+  "image": "frames/raw/S10.jpg (not generated yet)"
+ },
+ {
+  "id": "S11",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 76.3,
+  "dur_est": 6.2,
+  "narration": "In nineteen ninety-two, Jorma Ollila became chief executive and made telecommunications the company's sole focus.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A lone silhouetted businessman seen from behind in a corner office window overlooking a Nordic harbor at dawn, a large wall map of telecom towers glowing amber, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A lone silhouetted businessman seen from behind in a corner office window overlooking a Nordic harbor at dawn, a large wall map of telecom towers glowing amber, teal sky.",
+  "image": "frames/raw/S11.jpg (not generated yet)"
+ },
+ {
+  "id": "S12",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 82.5,
+  "dur_est": 10.4,
+  "narration": "The timing was perfect. On July first, nineteen ninety-one, Finland's prime minister made the first phone call on a GSM network, using a Nokia prototype.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "Two anonymous silhouettes in an old 1990s Helsinki street holding a chunky early digital mobile phone up to the sky, antenna towers in the background, amber street lamps, teal winter dusk",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two anonymous silhouettes in an old 1990s Helsinki street holding a chunky early digital mobile phone up to the sky, antenna towers in the background, amber street lamps, teal winter dusk.",
+  "image": "frames/raw/S12.jpg (not generated yet)"
+ },
+ {
+  "id": "S13",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 92.9,
+  "dur_est": 7.9,
+  "narration": "Between nineteen ninety-six and two thousand one, Nokia's revenue rose from six point five billion euros to thirty-one billion.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A steeply climbing glowing amber staircase of coins and bars rising out of a dark teal valley toward a bright horizon, tiny silhouetted figure climbing, symbolizing explosive growth, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A steeply climbing glowing amber staircase of coins and bars rising out of a dark teal valley toward a bright horizon, tiny silhouetted figure climbing, symbolizing explosive growth, no numbers.",
+  "image": "frames/raw/S13.jpg (not generated yet)"
+ },
+ {
+  "id": "S14",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 100.8,
+  "dur_est": 7.5,
+  "narration": "In nineteen ninety-eight it took the top spot from Motorola, and it would hold it for fourteen years.",
+  "tags": [
+   "S18"
+  ],
+  "motion": "slow pan right",
+  "scene": "A grand podium on a stage with a glowing gold trophy handed from a rival's silhouette to another silhouette, crowd as dark silhouettes, spotlight amber against teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A grand podium on a stage with a glowing gold trophy handed from a rival's silhouette to another silhouette, crowd as dark silhouettes, spotlight amber against teal.",
+  "image": "frames/raw/S14.jpg (not generated yet)"
+ },
+ {
+  "id": "S15",
+  "chapter": "CHAPTER 1: FROM PULP MILL TO PHONE GIANT",
+  "start_est": 108.3,
+  "dur_est": 12.9,
+  "narration": "Its tough little Nokia 1100, launched in two thousand three, went on to sell about two hundred fifty million units, which Guinness World Records lists as the biggest-selling mobile phone ever.",
+  "tags": [
+   "S24",
+   "S28"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A rugged small unmarked candy-bar mobile phone with a plain blank grey screen standing upright on a rock in a dusty African-style market at sunset, thousands of similar phones glimmering in the haze behind, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A rugged small unmarked candy-bar mobile phone with a plain blank grey screen standing upright on a rock in a dusty African-style market at sunset, thousands of similar phones glimmering in the haze behind, amber and teal.",
+  "image": "frames/raw/S15.jpg (not generated yet)"
+ },
+ {
+  "id": "S16",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 121.2,
+  "dur_est": 13.3,
+  "narration": "Now look at the peak. In two thousand seven, according to the research firm Gartner, Nokia sold four hundred thirty-five million phones and held thirty-seven point eight percent of the global market.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A towering glass-and-steel corporate headquarters at golden hour on a Nordic coastline, every window glowing amber above a calm teal sea, a crowd of tiny silhouettes in the plaza below, epic scale and confidence",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A towering glass-and-steel corporate headquarters at golden hour on a Nordic coastline, every window glowing amber above a calm teal sea, a crowd of tiny silhouettes in the plaza below, epic scale and confidence.",
+  "image": "frames/raw/S16.jpg (not generated yet)"
+ },
+ {
+  "id": "S17",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 134.5,
+  "dur_est": 5.8,
+  "narration": "In the fourth quarter alone, that share passed forty percent for the first time.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A rocket-like glowing amber line chart bar made of light rising past a dashed horizontal glowing line, floating over a dark teal conference room, tiny silhouettes watching, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A rocket-like glowing amber line chart bar made of light rising past a dashed horizontal glowing line, floating over a dark teal conference room, tiny silhouettes watching, no numbers.",
+  "image": "frames/raw/S17.jpg (not generated yet)"
+ },
+ {
+  "id": "S18",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 140.3,
+  "dur_est": 6.7,
+  "narration": "A second firm, Strategy Analytics, counted slightly higher, at thirty-eight point eight percent for the year.",
+  "tags": [
+   "S3"
+  ],
+  "motion": "slow pan right",
+  "scene": "Two translucent glowing amber bars side by side with almost the same height inside a dark teal analyst's office, silhouettes of two analysts looking at them from behind, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two translucent glowing amber bars side by side with almost the same height inside a dark teal analyst's office, silhouettes of two analysts looking at them from behind, no numbers.",
+  "image": "frames/raw/S18.jpg (not generated yet)"
+ },
+ {
+  "id": "S19",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 147.0,
+  "dur_est": 7.5,
+  "narration": "Different firms count slightly differently, but the picture is the same. Nokia's own numbers were just as strong.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A bright warm amber city skyline at night reflected in teal water with tiny glowing phone screens in the windows, calm and confident mood, no signs",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bright warm amber city skyline at night reflected in teal water with tiny glowing phone screens in the windows, calm and confident mood, no signs.",
+  "image": "frames/raw/S19.jpg (not generated yet)"
+ },
+ {
+  "id": "S20",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 154.5,
+  "dur_est": 10.0,
+  "narration": "Net sales for two thousand seven hit fifty-one point one billion euros. And its handset unit made an operating margin of about twenty percent.",
+  "tags": [
+   "S4",
+   "S11"
+  ],
+  "motion": "slow pan left",
+  "scene": "A heavy vault door opening slowly on stacks of glowing amber gold coins and ingots in a dark teal vault, a lone silhouetted figure standing at the door, rich confident mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A heavy vault door opening slowly on stacks of glowing amber gold coins and ingots in a dark teal vault, a lone silhouetted figure standing at the door, rich confident mood.",
+  "image": "frames/raw/S20.jpg (not generated yet)"
+ },
+ {
+  "id": "S21",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 164.5,
+  "dur_est": 8.8,
+  "narration": "But there was a crack in the picture. In North America, Nokia's share was only about ten percent, according to a Gartner analyst.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A wide aerial view of a vast bright-lit American suburban landscape at dusk, tiny almost invisible small amber glow of a single phone shop in a mall at the corner, huge teal darkness elsewhere, sense of an unreached market",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wide aerial view of a vast bright-lit American suburban landscape at dusk, tiny almost invisible small amber glow of a single phone shop in a mall at the corner, huge teal darkness elsewhere, sense of an unreached market.",
+  "image": "frames/raw/S21.jpg (not generated yet)"
+ },
+ {
+  "id": "S22",
+  "chapter": "CHAPTER 2: THE PEAK",
+  "start_est": 173.3,
+  "dur_est": 4.6,
+  "narration": "And North America was exactly where Apple was about to launch.",
+  "tags": [
+   "S5"
+  ],
+  "motion": "slow pan right",
+  "scene": "A silhouetted crowd waiting in a long line outside a modern glass-fronted store at dawn in a big American city, anticipation, amber lights on a teal sidewalk, seen from behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted crowd waiting in a long line outside a modern glass-fronted store at dawn in a big American city, anticipation, amber lights on a teal sidewalk, seen from behind.",
+  "image": "frames/raw/S22.jpg (not generated yet)"
+ },
+ {
+  "id": "S23",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 177.9,
+  "dur_est": 10.0,
+  "narration": "On January ninth, two thousand seven, Apple introduced the iPhone. Steve Jobs said it was \"literally five years ahead of any other mobile phone.\"",
+  "tags": [
+   "S5"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A dark stage at a tech keynote with a single sleek glass slab smartphone glowing on a pedestal in a spotlight, a lone silhouetted presenter seen from behind, audience as silhouettes, amber spotlight against teal darkness",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dark stage at a tech keynote with a single sleek glass slab smartphone glowing on a pedestal in a spotlight, a lone silhouetted presenter seen from behind, audience as silhouettes, amber spotlight against teal darkness.",
+  "image": "frames/raw/S23.jpg (not generated yet)"
+ },
+ {
+  "id": "S24",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 187.9,
+  "dur_est": 8.3,
+  "narration": "That was a marketing claim, of course. It went on sale on June twenty-ninth, starting at four hundred ninety-nine dollars.",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow pan left",
+  "scene": "A sleek all-glass touchscreen smartphone in a window display at night, a line of silhouetted customers waiting outside a modern store, rain on pavement reflecting amber and teal lights",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A sleek all-glass touchscreen smartphone in a window display at night, a line of silhouetted customers waiting outside a modern store, rain on pavement reflecting amber and teal lights.",
+  "image": "frames/raw/S24.jpg (not generated yet)"
+ },
+ {
+  "id": "S25",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 196.2,
+  "dur_est": 8.8,
+  "narration": "Researchers who studied Nokia argue that its leaders did see the threat coming. But Nokia did not have an answer ready.",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A tall chess king silhouette looking at a distant bright rising dawn on a chessboard, the king standing still and hesitating, amber and teal, symbolizing leaders who saw the threat but could not move",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A tall chess king silhouette looking at a distant bright rising dawn on a chessboard, the king standing still and hesitating, amber and teal, symbolizing leaders who saw the threat but could not move.",
+  "image": "frames/raw/S25.jpg (not generated yet)"
+ },
+ {
+  "id": "S26",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 205.0,
+  "dur_est": 5.4,
+  "narration": "Android arrived soon after, and by two thousand ten it was growing fast.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A fast-growing wave of many different unmarked touchscreen phones in all shapes rising over a field of old candy-bar phones at dawn, teal mist, amber sunrise",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A fast-growing wave of many different unmarked touchscreen phones in all shapes rising over a field of old candy-bar phones at dawn, teal mist, amber sunrise.",
+  "image": "frames/raw/S26.jpg (not generated yet)"
+ },
+ {
+  "id": "S27",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 210.4,
+  "dur_est": 10.0,
+  "narration": "Gartner counted Android at twenty-two point seven percent of smartphone sales that year, up from just three point nine percent in two thousand nine.",
+  "tags": [
+   "S14"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Three glowing teal and amber ribbons of light of different sizes growing from small to large across a dark plain, one ribbon exploding upward, tiny silhouettes watching, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Three glowing teal and amber ribbons of light of different sizes growing from small to large across a dark plain, one ribbon exploding upward, tiny silhouettes watching, no numbers.",
+  "image": "frames/raw/S27.jpg (not generated yet)"
+ },
+ {
+  "id": "S28",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 220.4,
+  "dur_est": 7.1,
+  "narration": "Nokia's own smartphone platform, Symbian, was still the biggest by Gartner's count, with thirty-seven point six percent.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "An old but sturdy fortress-like phone tower made of thousands of stacked candy-bar phones glowing amber, still the tallest structure on a teal plain, rivals' towers growing nearby",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An old but sturdy fortress-like phone tower made of thousands of stacked candy-bar phones glowing amber, still the tallest structure on a teal plain, rivals' towers growing nearby.",
+  "image": "frames/raw/S28.jpg (not generated yet)"
+ },
+ {
+  "id": "S29",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 227.5,
+  "dur_est": 10.9,
+  "narration": "But a year earlier it had held forty-six point nine. Another firm, Canalys, said Android had already passed Symbian in the final quarter of the year.",
+  "tags": [
+   "S14",
+   "S15"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A fortress wall made of old phones with a visible crack widening, a rival structure of glass rising beside it, amber and teal, dusk",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A fortress wall made of old phones with a visible crack widening, a rival structure of glass rising beside it, amber and teal, dusk.",
+  "image": "frames/raw/S29.jpg (not generated yet)"
+ },
+ {
+  "id": "S30",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 238.4,
+  "dur_est": 9.2,
+  "narration": "Nokia was still number one in phones overall, with about twenty-nine percent of the market, down from thirty-eight in two thousand seven.",
+  "tags": [
+   "S2",
+   "S14"
+  ],
+  "motion": "slow pan right",
+  "scene": "A wide shot of a clearly still-huge amber glowing empire of phones, but its edges slowly crumbling into dark teal dust like an hourglass, silhouettes watching",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wide shot of a clearly still-huge amber glowing empire of phones, but its edges slowly crumbling into dark teal dust like an hourglass, silhouettes watching.",
+  "image": "frames/raw/S30.jpg (not generated yet)"
+ },
+ {
+  "id": "S31",
+  "chapter": "CHAPTER 3: THE PHONE THAT CHANGED THE RULES",
+  "start_est": 247.6,
+  "dur_est": 4.6,
+  "narration": "The leader was sliding, and it still looked like a leader.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A proud old lion silhouette standing on a rocky cliff in the setting sun, its mane glowing amber, while the cliff edge slowly crumbles into teal mist",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A proud old lion silhouette standing on a rocky cliff in the setting sun, its mane glowing amber, while the cliff edge slowly crumbles into teal mist.",
+  "image": "frames/raw/S31.jpg (not generated yet)"
+ },
+ {
+  "id": "S32",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 252.2,
+  "dur_est": 12.1,
+  "narration": "Why couldn't such a huge company respond? The usual explanations are that its technology fell behind, that it got complacent, or that its leaders never saw the iPhone coming.",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow pan left",
+  "scene": "A silhouetted figure standing alone in a vast empty corporate hallway with many closed identical doors, amber light spilling from under them, teal dusk through floor-to-ceiling windows, question mark mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted figure standing alone in a vast empty corporate hallway with many closed identical doors, amber light spilling from under them, teal dusk through floor-to-ceiling windows, question mark mood.",
+  "image": "frames/raw/S32.jpg (not generated yet)"
+ },
+ {
+  "id": "S33",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 264.3,
+  "dur_est": 7.1,
+  "narration": "Two professors, Quy Huy and Timo Vuori, studied the question with seventy-six interviews inside and around Nokia.",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Two silhouetted university professors seen from behind, one writing on a large blackboard covered in unreadable sketches of interviews and diagrams, amber desk lamp, teal night windows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two silhouetted university professors seen from behind, one writing on a large blackboard covered in unreadable sketches of interviews and diagrams, amber desk lamp, teal night windows.",
+  "image": "frames/raw/S33.jpg (not generated yet)"
+ },
+ {
+  "id": "S34",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 271.4,
+  "dur_est": 9.2,
+  "narration": "Their conclusion was different. They argued that Nokia lost because of fear. Top managers feared the market and the next quarter's numbers.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "Many tiny silhouetted figures inside a huge dark open-plan office, each with a long shadow stretching toward a single distant glowing office at the top, a feeling of dread, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Many tiny silhouetted figures inside a huge dark open-plan office, each with a long shadow stretching toward a single distant glowing office at the top, a feeling of dread, amber and teal.",
+  "image": "frames/raw/S34.jpg (not generated yet)"
+ },
+ {
+  "id": "S35",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 280.6,
+  "dur_est": 5.0,
+  "narration": "Middle managers feared the top managers, who some described as \"extremely temperamental.\"",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A giant looming silhouette of a shouting executive made of dark smoke towering over a small meeting table of small silhouettes sitting still, amber-lit table, teal darkness",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A giant looming silhouette of a shouting executive made of dark smoke towering over a small meeting table of small silhouettes sitting still, amber-lit table, teal darkness.",
+  "image": "frames/raw/S35.jpg (not generated yet)"
+ },
+ {
+  "id": "S36",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 285.6,
+  "dur_est": 7.9,
+  "narration": "One middle manager recalled that the information did not flow upwards, and said, \"Top management was directly lied to.\"",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow pan left",
+  "scene": "A single small silhouette whispering at the end of a long table while a giant ear-shaped empty chair is at the head, rows of figures looking down, a feeling of silence, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single small silhouette whispering at the end of a long table while a giant ear-shaped empty chair is at the head, rows of figures looking down, a feeling of silence, amber light, teal shadows.",
+  "image": "frames/raw/S36.jpg (not generated yet)"
+ },
+ {
+  "id": "S37",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 293.5,
+  "dur_est": 9.6,
+  "narration": "The same manager remembered being told to move the data points on a chart to the right before it went to the executives.",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A silhouetted employee quietly sliding the dots on a glowing amber scatter chart to the right on a large monitor in a dark teal office at night, a boss silhouette waiting behind, no numbers or labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted employee quietly sliding the dots on a glowing amber scatter chart to the right on a large monitor in a dark teal office at night, a boss silhouette waiting behind, no numbers or labels.",
+  "image": "frames/raw/S37.jpg (not generated yet)"
+ },
+ {
+  "id": "S38",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 303.1,
+  "dur_est": 10.0,
+  "narration": "That is one study, built on interviews, and not everyone agrees on the cause. But it echoes what the company's own chief executive wrote at the time.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A balance scale with a thick bundle of interview folders on one side and a lone question mark shaped shadow on the other, amber lamp light, teal background",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A balance scale with a thick bundle of interview folders on one side and a lone question mark shaped shadow on the other, amber lamp light, teal background.",
+  "image": "frames/raw/S38.jpg (not generated yet)"
+ },
+ {
+  "id": "S39",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 313.1,
+  "dur_est": 11.7,
+  "narration": "In his two thousand eleven memo, he said that Nokia had \"lacked accountability and leadership,\" and that \"we're not collaborating internally.\" On software, he was just as blunt.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A silhouetted CEO seen from behind addressing a large dark auditorium of tiny staff, one amber spotlight from above, a spill of papers on the floor, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted CEO seen from behind addressing a large dark auditorium of tiny staff, one amber spotlight from above, a spill of papers on the floor, teal shadows.",
+  "image": "frames/raw/S39.jpg (not generated yet)"
+ },
+ {
+  "id": "S40",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 324.8,
+  "dur_est": 10.8,
+  "narration": "Its newer platform, MeeGo, was moving so slowly that by the end of two thousand eleven there might be only one MeeGo product on the market.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A half-built futuristic glass phone prototype on a workbench in a dim engineering lab, an engineer silhouette staring at a slow progress indicator on a big dark screen, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A half-built futuristic glass phone prototype on a workbench in a dim engineering lab, an engineer silhouette staring at a slow progress indicator on a big dark screen, amber lamp, teal shadows.",
+  "image": "frames/raw/S40.jpg (not generated yet)"
+ },
+ {
+  "id": "S41",
+  "chapter": "CHAPTER 4: THE FEAR INSIDE",
+  "start_est": 335.6,
+  "dur_est": 5.0,
+  "narration": "And Symbian, he wrote, was an \"increasingly difficult environment\" to develop in.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "An old clunky heavy mechanical machine of gears and rust inside a lab, dim amber light, tiny engineers silhouettes struggling to push a lever, teal shadow",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An old clunky heavy mechanical machine of gears and rust inside a lab, dim amber light, tiny engineers silhouettes struggling to push a lever, teal shadow.",
+  "image": "frames/raw/S41.jpg (not generated yet)"
+ },
+ {
+  "id": "S42",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 340.6,
+  "dur_est": 8.8,
+  "narration": "In September two thousand ten, Nokia put Stephen Elop, a Canadian who had come from Microsoft, in charge as chief executive.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A silhouetted foreign executive in a dark suit seen from behind stepping off a plane onto a snowy Finnish airport tarmac at dawn, amber lights, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted foreign executive in a dark suit seen from behind stepping off a plane onto a snowy Finnish airport tarmac at dawn, amber lights, teal sky.",
+  "image": "frames/raw/S42.jpg (not generated yet)"
+ },
+ {
+  "id": "S43",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 349.4,
+  "dur_est": 5.0,
+  "narration": "He was the first person from outside Finland to run the company.",
+  "tags": [
+   "S8",
+   "S29"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A lone silhouette standing at a snowy crossroads with Nordic fir forests on all sides and a road leading away, amber streetlamp, teal dusk, sense of newcomer",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A lone silhouette standing at a snowy crossroads with Nordic fir forests on all sides and a road leading away, amber streetlamp, teal dusk, sense of newcomer.",
+  "image": "frames/raw/S43.jpg (not generated yet)"
+ },
+ {
+  "id": "S44",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 354.4,
+  "dur_est": 7.1,
+  "narration": "On February eighth, two thousand eleven, he sent employees a memo that was leaked to the press.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "An old internal-mail style glowing envelope floating through a dark corporate hallway toward a pile of glowing computer screens, silhouettes gather as it goes viral, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An old internal-mail style glowing envelope floating through a dark corporate hallway toward a pile of glowing computer screens, silhouettes gather as it goes viral, amber and teal.",
+  "image": "frames/raw/S44.jpg (not generated yet)"
+ },
+ {
+  "id": "S45",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 361.5,
+  "dur_est": 12.1,
+  "narration": "The BBC verified that it was genuine. It told the story of a man on a burning oil platform who jumped into freezing water rather than stay and burn.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A dramatic painting of a man in a hard hat standing at the edge of a burning oil platform at night with flames behind him, black icy ocean below, stars, amber fire against deep teal sea",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dramatic painting of a man in a hard hat standing at the edge of a burning oil platform at night with flames behind him, black icy ocean below, stars, amber fire against deep teal sea.",
+  "image": "frames/raw/S45.jpg (not generated yet)"
+ },
+ {
+  "id": "S46",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 373.6,
+  "dur_est": 5.0,
+  "narration": "Then Elop wrote: \"Nokia, our platform is burning.\" The memo was brutal.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan right",
+  "scene": "A tall wall of flames with a glowing amber platform edge and dark teal water below, a single silhouetted figure poised to jump, dramatic night",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A tall wall of flames with a glowing amber platform edge and dark teal water below, a single silhouetted figure poised to jump, dramatic night.",
+  "image": "frames/raw/S46.jpg (not generated yet)"
+ },
+ {
+  "id": "S47",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 378.6,
+  "dur_est": 7.9,
+  "narration": "\"The first iPhone shipped in 2007, and we still don't have a product that is close to their experience.\"",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A cracked glass smartphone prototype face-down on a dark desk next to a tiny glowing candy-bar phone, an empty chair, amber desk lamp, teal shadows, tense mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A cracked glass smartphone prototype face-down on a dark desk next to a tiny glowing candy-bar phone, an empty chair, amber desk lamp, teal shadows, tense mood.",
+  "image": "frames/raw/S47.jpg (not generated yet)"
+ },
+ {
+  "id": "S48",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 386.5,
+  "dur_est": 10.4,
+  "narration": "And it named the real fight: \"Our competitors aren't taking our market share with devices; they are taking our market share with an entire ecosystem.\"",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan left",
+  "scene": "An enormous glowing ecosystem tree of connected light-orbs with thousands of tiny app-like glowing nodes, a small rival phone silhouette standing beside it looking up, teal night amber glow",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An enormous glowing ecosystem tree of connected light-orbs with thousands of tiny app-like glowing nodes, a small rival phone silhouette standing beside it looking up, teal night amber glow.",
+  "image": "frames/raw/S48.jpg (not generated yet)"
+ },
+ {
+  "id": "S49",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 396.9,
+  "dur_est": 11.2,
+  "narration": "Elop also wrote that Apple's share in the three-hundred-dollar-plus price range had risen from twenty-five percent in two thousand eight to sixty-one percent in two thousand ten.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A dark table-top diorama: a small amber glowing tower growing taller and taller while a smaller teal tower collapses beside it, symbolizing the share swing, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dark table-top diorama: a small amber glowing tower growing taller and taller while a smaller teal tower collapses beside it, symbolizing the share swing, no numbers.",
+  "image": "frames/raw/S49.jpg (not generated yet)"
+ },
+ {
+  "id": "S50",
+  "chapter": "CHAPTER 5: THE BURNING PLATFORM",
+  "start_est": 408.1,
+  "dur_est": 5.0,
+  "narration": "That figure comes from the memo itself, not from an independent count.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan right",
+  "scene": "A hand-drawn style quiet internal-memo desk with a lit lamp and a pile of paper, a magnifying glass over an amber glowing statistic that has no digits, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A hand-drawn style quiet internal-memo desk with a lit lamp and a pile of paper, a magnifying glass over an amber glowing statistic that has no digits, teal shadows.",
+  "image": "frames/raw/S50.jpg (not generated yet)"
+ },
+ {
+  "id": "S51",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 413.1,
+  "dur_est": 10.4,
+  "narration": "Three days later, on February eleventh, Elop announced the answer. Nokia would make Windows Phone its main smartphone platform, and Symbian would be wound down.",
+  "tags": [
+   "S10",
+   "S11"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A grand press-conference stage in London with two dark silhouettes shaking hands under a spotlight, a wall of blank screens behind them, press photographers' flashes, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A grand press-conference stage in London with two dark silhouettes shaking hands under a spotlight, a wall of blank screens behind them, press photographers' flashes, amber and teal.",
+  "image": "frames/raw/S51.jpg (not generated yet)"
+ },
+ {
+  "id": "S52",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 423.5,
+  "dur_est": 4.2,
+  "narration": "Nokia's shares fell fourteen percent that day. Why not Android?",
+  "tags": [
+   "S10",
+   "S11"
+  ],
+  "motion": "slow pan left",
+  "scene": "A glowing amber stock ticker line plunging off a cliff edge of light in a dark teal trading room, silhouetted traders with hands on heads from behind, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A glowing amber stock ticker line plunging off a cliff edge of light in a dark teal trading room, silhouetted traders with hands on heads from behind, no numbers.",
+  "image": "frames/raw/S52.jpg (not generated yet)"
+ },
+ {
+  "id": "S53",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 427.7,
+  "dur_est": 8.8,
+  "narration": "Years later, Elop said Nokia feared that one manufacturer would come to dominate Android, and he suspected it would be Samsung.",
+  "tags": [
+   "S13"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A fork in a rainy road at dusk, one path leading toward a crowded hill dominated by one huge looming shadow, the other toward a small lonely hill with a single warm light, a silhouetted traveller seen from behind, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A fork in a rainy road at dusk, one path leading toward a crowded hill dominated by one huge looming shadow, the other toward a small lonely hill with a single warm light, a silhouetted traveller seen from behind, amber and teal.",
+  "image": "frames/raw/S53.jpg (not generated yet)"
+ },
+ {
+  "id": "S54",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 436.5,
+  "dur_est": 10.8,
+  "narration": "Whether that was the right call is still argued. The Guardian's reporter noted it is impossible to know. Some analysts warned about the risk right away.",
+  "tags": [
+   "S13"
+  ],
+  "motion": "slow pan right",
+  "scene": "A scale of justice on a dark desk, with one pan holding a crowded miniature city and the other a single small glowing lantern, lit by an amber lamp, teal shadows, ambiguous balance",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A scale of justice on a dark desk, with one pan holding a crowded miniature city and the other a single small glowing lantern, lit by an amber lamp, teal shadows, ambiguous balance.",
+  "image": "frames/raw/S54.jpg (not generated yet)"
+ },
+ {
+  "id": "S55",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 447.3,
+  "dur_est": 12.5,
+  "narration": "One predicted Nokia's smartphone sales would fall about twenty percent for the rest of that year, and another expected developers to abandon Symbian. Gartner's numbers show how fast Symbian shrank.",
+  "tags": [
+   "S12"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A row of silhouetted analysts in a dark trading room raising their hands in alarm, amber lamps, teal screens glowing behind them",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of silhouetted analysts in a dark trading room raising their hands in alarm, amber lamps, teal screens glowing behind them.",
+  "image": "frames/raw/S55.jpg (not generated yet)"
+ },
+ {
+  "id": "S56",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 459.8,
+  "dur_est": 10.0,
+  "narration": "Its share of smartphones dropped from twenty-seven point seven percent to eight point six in a single year, while Android grew past fifty-six percent.",
+  "tags": [
+   "S17"
+  ],
+  "motion": "slow pan left",
+  "scene": "A great old tree whose leaves are falling quickly in autumn winds on a teal hillside at dusk while a younger bright tree beside it grows rapidly, amber sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A great old tree whose leaves are falling quickly in autumn winds on a teal hillside at dusk while a younger bright tree beside it grows rapidly, amber sky.",
+  "image": "frames/raw/S56.jpg (not generated yet)"
+ },
+ {
+  "id": "S57",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 469.8,
+  "dur_est": 10.4,
+  "narration": "Then came the milestone. In the first quarter of two thousand twelve, Samsung overtook Nokia as the world's top phone maker, ending its fourteen-year run.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A stadium podium at night with a new silhouetted winner taking the top step from an old champion silhouette who steps down, crowd silhouettes, amber spotlights against teal, glittering confetti",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A stadium podium at night with a new silhouetted winner taking the top step from an old champion silhouette who steps down, crowd silhouettes, amber spotlights against teal, glittering confetti.",
+  "image": "frames/raw/S57.jpg (not generated yet)"
+ },
+ {
+  "id": "S58",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 480.2,
+  "dur_est": 6.7,
+  "narration": "Strategy Analytics counted ninety-three point five million Samsung phones against eighty-two point seven million from Nokia.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "Two stacks of identical glowing phones side by side in a warehouse, one slightly taller than the other, silhouetted counters walking between them, amber lights, teal dusk",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two stacks of identical glowing phones side by side in a warehouse, one slightly taller than the other, silhouetted counters walking between them, amber lights, teal dusk.",
+  "image": "frames/raw/S58.jpg (not generated yet)"
+ },
+ {
+  "id": "S59",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 486.9,
+  "dur_est": 9.6,
+  "narration": "Gartner's figures differed, at twenty point seven percent for Samsung and nineteen point eight for Nokia, but both agreed on who was first.",
+  "tags": [
+   "S16",
+   "S17",
+   "S18"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Two side-by-side glowing amber bars on a dim teal board, almost equal, a silhouetted analyst frowning at them, no numbers or labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two side-by-side glowing amber bars on a dim teal board, almost equal, a silhouetted analyst frowning at them, no numbers or labels.",
+  "image": "frames/raw/S59.jpg (not generated yet)"
+ },
+ {
+  "id": "S60",
+  "chapter": "CHAPTER 6: THE BET",
+  "start_est": 496.5,
+  "dur_est": 6.2,
+  "narration": "The same quarter, Nokia reported an operating loss of one point three four billion euros.",
+  "tags": [
+   "S18"
+  ],
+  "motion": "slow pan left",
+  "scene": "A glowing red-amber warning lamp flashing over a dark empty factory floor with idle machines, a lone silhouetted guard walking away, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A glowing red-amber warning lamp flashing over a dark empty factory floor with idle machines, a lone silhouetted guard walking away, teal shadows.",
+  "image": "frames/raw/S60.jpg (not generated yet)"
+ },
+ {
+  "id": "S61",
+  "chapter": "CHAPTER 7: THE SALE",
+  "start_est": 502.7,
+  "dur_est": 10.5,
+  "narration": "In September two thousand thirteen, Nokia agreed to sell its devices and services business to Microsoft. The deal closed on April twenty-fifth, two thousand fourteen.",
+  "tags": [
+   "S19"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A silhouetted board of directors at a long polished meeting table in a glass skyscraper at dusk, a handshake of two silhouettes at the end of the table, city lights amber and teal behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted board of directors at a long polished meeting table in a glass skyscraper at dusk, a handshake of two silhouettes at the end of the table, city lights amber and teal behind.",
+  "image": "frames/raw/S61.jpg (not generated yet)"
+ },
+ {
+  "id": "S62",
+  "chapter": "CHAPTER 7: THE SALE",
+  "start_est": 513.2,
+  "dur_est": 9.6,
+  "narration": "Microsoft paid about three point seven nine billion euros for the phone business and one point six five billion to license Nokia's patents.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "Two giant weighing scales in a dark vault, one holding a modern glowing smartphone factory model, the other a stack of glowing patent scrolls, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two giant weighing scales in a dark vault, one holding a modern glowing smartphone factory model, the other a stack of glowing patent scrolls, amber light, teal shadows.",
+  "image": "frames/raw/S62.jpg (not generated yet)"
+ },
+ {
+  "id": "S63",
+  "chapter": "CHAPTER 7: THE SALE",
+  "start_est": 522.8,
+  "dur_est": 7.1,
+  "narration": "That is five point four four billion euros in total, or roughly seven point two billion dollars.",
+  "tags": [
+   "S20",
+   "S27"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A stack of glowing euro-coin towers beside a larger glowing tower, a silhouette of an accountant at a desk, amber light, teal darkness, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A stack of glowing euro-coin towers beside a larger glowing tower, a silhouette of an accountant at a desk, amber light, teal darkness, no numbers.",
+  "image": "frames/raw/S63.jpg (not generated yet)"
+ },
+ {
+  "id": "S64",
+  "chapter": "CHAPTER 7: THE SALE",
+  "start_est": 529.9,
+  "dur_est": 7.5,
+  "narration": "About twenty-five thousand people moved from Nokia to Microsoft. Elop went with them. It did not work out.",
+  "tags": [
+   "S19",
+   "S21"
+  ],
+  "motion": "slow pan left",
+  "scene": "A long line of silhouetted employees carrying cardboard boxes walking across a bridge from a Nordic factory campus to a distant glass building across the water, dusk, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long line of silhouetted employees carrying cardboard boxes walking across a bridge from a Nordic factory campus to a distant glass building across the water, dusk, amber and teal.",
+  "image": "frames/raw/S64.jpg (not generated yet)"
+ },
+ {
+  "id": "S65",
+  "chapter": "CHAPTER 7: THE SALE",
+  "start_est": 537.4,
+  "dur_est": 14.6,
+  "narration": "In July two thousand fifteen, Microsoft announced up to seven thousand eight hundred job cuts, mostly in its phone business, and a write-off of about seven point six billion dollars related to the Nokia deal.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "An enormous glowing amber cube dissolving into dust and ash over a dark teal landscape, silhouetted executives watching from a balcony, a sense of huge loss",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An enormous glowing amber cube dissolving into dust and ash over a dark teal landscape, silhouetted executives watching from a balcony, a sense of huge loss.",
+  "image": "frames/raw/S65.jpg (not generated yet)"
+ },
+ {
+  "id": "S66",
+  "chapter": "CHAPTER 7: THE SALE",
+  "start_est": 552.0,
+  "dur_est": 5.4,
+  "narration": "That is more than the seven point two billion dollars it had paid.",
+  "tags": [
+   "S22"
+  ],
+  "motion": "slow pan right",
+  "scene": "A ledger book burning at the edges on a desk beside a stack of unsold phones, amber flames, teal shadows, silhouette of an accountant seen from behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A ledger book burning at the edges on a desk beside a stack of unsold phones, amber flames, teal shadows, silhouette of an accountant seen from behind.",
+  "image": "frames/raw/S66.jpg (not generated yet)"
+ },
+ {
+  "id": "S67",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 557.4,
+  "dur_est": 8.8,
+  "narration": "So what killed Nokia? Not one phone. Nokia had scale, profits, and, by Elop's own account, some brilliant sources of innovation.",
+  "tags": [
+   "S4",
+   "S7"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A single candy-bar phone silhouette on a pedestal inside an otherwise empty museum hall, amber spotlight, teal marble floor, a few visitors as small silhouettes",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single candy-bar phone silhouette on a pedestal inside an otherwise empty museum hall, amber spotlight, teal marble floor, a few visitors as small silhouettes.",
+  "image": "frames/raw/S67.jpg (not generated yet)"
+ },
+ {
+  "id": "S68",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 566.2,
+  "dur_est": 5.8,
+  "narration": "What it lacked was a competitive software platform and the speed to build one.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan left",
+  "scene": "A massive glowing amber trophy cabinet filled with phone silhouettes and gears, but one empty shelf with a dark teal glow where the software platform should be, silhouette seen from behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A massive glowing amber trophy cabinet filled with phone silhouettes and gears, but one empty shelf with a dark teal glow where the software platform should be, silhouette seen from behind.",
+  "image": "frames/raw/S68.jpg (not generated yet)"
+ },
+ {
+  "id": "S69",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 572.0,
+  "dur_est": 6.2,
+  "narration": "And according to one study, it lacked a place where people could tell the truth.",
+  "tags": [
+   "S9"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A silhouetted figure whispering into a dark empty corridor, the whisper turning into amber light that never reaches a closed door at the end, teal darkness",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted figure whispering into a dark empty corridor, the whisper turning into amber light that never reaches a closed door at the end, teal darkness.",
+  "image": "frames/raw/S69.jpg (not generated yet)"
+ },
+ {
+  "id": "S70",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 578.2,
+  "dur_est": 6.2,
+  "narration": "When it finally acted, it bet on a platform that Microsoft itself later scaled back.",
+  "tags": [
+   "S10",
+   "S12",
+   "S17",
+   "S22"
+  ],
+  "motion": "slow pan right",
+  "scene": "A silhouetted traveller walking away from a sinking small ship toward a tiny distant lighthouse in the rain, amber lantern, teal sea, melancholic",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted traveller walking away from a sinking small ship toward a tiny distant lighthouse in the rain, amber lantern, teal sea, melancholic.",
+  "image": "frames/raw/S70.jpg (not generated yet)"
+ },
+ {
+  "id": "S71",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 584.4,
+  "dur_est": 9.6,
+  "narration": "But the name did not die. Nokia kept the networks business. After buying Alcatel-Lucent in two thousand sixteen, it focused on telecom infrastructure.",
+  "tags": [
+   "S25"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A vast glowing network of fiber-optic cables and transmission towers across a Nordic landscape at blue hour, amber lights, teal snow, quiet, powerful, no signs",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vast glowing network of fiber-optic cables and transmission towers across a Nordic landscape at blue hour, amber lights, teal snow, quiet, powerful, no signs.",
+  "image": "frames/raw/S71.jpg (not generated yet)"
+ },
+ {
+  "id": "S72",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 594.0,
+  "dur_est": 12.1,
+  "narration": "In its report for the third quarter of two thousand twenty-six, its net sales to AI and cloud customers more than doubled. Nokia survived by becoming a different company.",
+  "tags": [
+   "S23"
+  ],
+  "motion": "slow pan left",
+  "scene": "A modern data-center hall with endless rows of glowing amber server racks and fiber cables disappearing into teal darkness, tiny silhouetted technician far down the aisle, no labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modern data-center hall with endless rows of glowing amber server racks and fiber cables disappearing into teal darkness, tiny silhouetted technician far down the aisle, no labels.",
+  "image": "frames/raw/S72.jpg (not generated yet)"
+ },
+ {
+  "id": "S73",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 606.1,
+  "dur_est": 12.1,
+  "narration": "If you enjoyed this story, subscribe to Giants Go Bust. We tell the rise and fall of companies that looked unstoppable, and we check the legends against the sources.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A calm wide landscape of a Nordic lake at golden hour with a lone fir tree growing, a phoenix-like glowing amber bird rising from the water into a teal sky, quiet strong ending feeling",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A calm wide landscape of a Nordic lake at golden hour with a lone fir tree growing, a phoenix-like glowing amber bird rising from the water into a teal sky, quiet strong ending feeling.",
+  "image": "frames/raw/S73.jpg (not generated yet)"
+ },
+ {
+  "id": "S74",
+  "chapter": "CHAPTER 8: WHAT REALLY KILLED A GIANT",
+  "start_est": 618.2,
+  "dur_est": 4.6,
+  "narration": "Thanks for watching, and I'll see you in the next one.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A closing shot of a silhouetted figure walking along a lakeside path at twilight toward a glowing amber horizon, teal sky, gentle outro mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closing shot of a silhouetted figure walking along a lakeside path at twilight toward a glowing amber horizon, teal sky, gentle outro mood.",
+  "image": "frames/raw/S74.jpg (not generated yet)"
+ }
+]

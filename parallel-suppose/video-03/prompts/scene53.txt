@@ -1,0 +1,12 @@
+Scene 53 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S53.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A dried-up Amazon riverbed with stranded boats on cracked mud, low water, hazy sky, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+In 2024, the World Meteorological Organization reported, the Amazon Basin was gripped by severe drought.
+
+KEN BURNS: slow zoom in
+CLAIMS: A27
+ON-SCREEN SOURCE: Source: WMO, State of Global Water Resources 2024

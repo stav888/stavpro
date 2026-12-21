@@ -1,0 +1,12 @@
+Scene 30 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S30.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Real wildlife telephoto photograph of a wild Amazon river dolphin (boto) breaking the surface of murky brown river water, only its long thin beak, small eye, rounded melon forehead and part of its grey-pink wrinkled skin visible, natural water splashes and droplets, green forest on the far bank softly out of focus, soft morning light, National Geographic style, not cartoonish, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Then there's life. The Amazon is home to jaguars, harpy eagles, sloths, and thousands of birds and butterflies. Many of them depend on the forest in ways scientists are still mapping.
+
+KEN BURNS: slow zoom in
+CLAIMS: A9
+ON-SCREEN SOURCE: Source: WWF, The Amazon

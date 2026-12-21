@@ -1,0 +1,12 @@
+Scene 45 — CHAPTER 6: The Long View (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+A fossil coral embedded in grey limestone rock, dramatic side lighting on a dark background, no labels, warm museum light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+But corals themselves are far older. The British Geological Survey says the oldest known corals lived during the Cambrian, more than five hundred million years ago.
+
+KEN BURNS: slow zoom in
+CLAIMS: C20
+ON-SCREEN SOURCE: Source: British Geological Survey

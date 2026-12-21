@@ -1,0 +1,12 @@
+Scene 23 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a colorful parrotfish biting at a dead algae-covered coral surface, white scrape marks visible, cold desaturated grey-green color grade, murky water, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Over the longer run, reef scientists describe a balance between reef growth and bioerosion, the wearing away of limestone by living things. On a reef with no living coral, that balance can only tip one way.
+
+KEN BURNS: slow zoom in
+CLAIMS: C8b
+ON-SCREEN SOURCE: -

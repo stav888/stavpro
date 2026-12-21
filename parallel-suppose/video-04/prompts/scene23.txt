@@ -1,0 +1,12 @@
+Scene 23 — CHAPTER 3: The First Year (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S23.jpg
+
+EXACT PROMPT:
+A mosquito on a purple wildflower, proboscis in the bloom, macro detail, warm sunlight, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Mosquitoes visit flowers. A 2025 review mapped seventy-four mosquito species feeding on nectar from one hundred forty-five plant species.
+
+KEN BURNS: slow zoom in
+CLAIMS: M9
+ON-SCREEN SOURCE: Source: Herreros-Moya et al., Environmental Entomology (2025)

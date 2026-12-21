@@ -1,0 +1,12 @@
+Scene 36 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Close-up of white coral sand on a tropical beach, tiny coral fragments and shell pieces, warm light, very shallow depth of field, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Reefs also help build beaches. Much of the sand on beaches near coral reefs is made of broken-down coral skeletons.
+
+KEN BURNS: slow zoom in
+CLAIMS: C14
+ON-SCREEN SOURCE: -

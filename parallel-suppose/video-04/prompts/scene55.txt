@@ -1,0 +1,12 @@
+Scene 55 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S55.jpg
+
+EXACT PROMPT:
+An empty glass mosquito cage in a laboratory, clean and quiet, cool light, clean cool laboratory light, soft blue and white tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+But Target Malaria also says engineered gene drive mosquitoes do not currently exist in the wild, and have not been released anywhere in the world.
+
+KEN BURNS: slow pan right
+CLAIMS: M29
+ON-SCREEN SOURCE: Source: Target Malaria, FAQ

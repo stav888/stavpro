@@ -1,0 +1,12 @@
+Scene 02 — 0: Intro (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a wide reef where every coral colony has suddenly turned stark white, while colorful reef fish still swim calmly above them, sun rays from above, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The fish are still there. The waves still break.
+
+KEN BURNS: slow pan left to right
+CLAIMS: -
+ON-SCREEN SOURCE: -

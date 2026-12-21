@@ -1,0 +1,12 @@
+Scene 36 — CHAPTER 4: The Arctic Debate (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S36.jpg
+
+EXACT PROMPT:
+A fluffy shorebird chick walking across Arctic tundra among moss and small flowers, soft light, cool Arctic summer light, pale gold sun low on the horizon, muted greens and greys. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+A 2024 study of chicks of four Arctic shorebird species found that two insect groups, crane flies and non-biting midges, on average made up more than half of a chick's diet.
+
+KEN BURNS: slow pan right
+CLAIMS: M16
+ON-SCREEN SOURCE: Source: Zhemchuzhnikov et al., Food Webs (2024)

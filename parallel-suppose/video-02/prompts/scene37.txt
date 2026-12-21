@@ -1,0 +1,12 @@
+Scene 37 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a large colorful parrotfish with beak-like teeth feeding on coral rock, macro side view, warm golden underwater color grade with turquoise blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Some reef creatures even make sand. Parrotfish bite and scrape algae off rocks and dead coral, grind up the skeleton, and pass it out as sand.
+
+KEN BURNS: slow zoom in
+CLAIMS: C14
+ON-SCREEN SOURCE: -

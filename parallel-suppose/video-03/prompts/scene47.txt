@@ -1,0 +1,12 @@
+Scene 47 — CHAPTER 5: The People (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S47.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A reservoir with very low water, cracked dry lakebed and stranded tree stumps, a dam wall in the distance, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The same agency notes that droughts and low water can lower reservoirs and limit hydropower.
+
+KEN BURNS: slow zoom out
+CLAIMS: A22
+ON-SCREEN SOURCE: Source: U.S. EIA, Brazil

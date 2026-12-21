@@ -1,0 +1,12 @@
+Scene 12 — CHAPTER 1: Day 1 (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S12.jpg
+
+EXACT PROMPT:
+Close-up of a black and white striped Aedes mosquito resting on a leaf, sharp detail, soft natural light, blurred background, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+And Arizona State University's Ask A Biologist says less than three percent, about ninety species, are known to transmit disease, mostly from three groups: Aedes, Anopheles and Culex.
+
+KEN BURNS: slow zoom in
+CLAIMS: M3
+ON-SCREEN SOURCE: Source: ASU Ask A Biologist, Mosquito Species

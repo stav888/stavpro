@@ -1,0 +1,24 @@
+{
+  "model": "krea/krea-2/medium-turbo",
+  "lora": {
+    "id": "vwfhk77u8",
+    "strength": 0.85
+  },
+  "size": "768x1376",
+  "units_per_image": 2,
+  "img01": "0b0ca4c6-181a-49dc-8d4d-7c01e0dc3cb6",
+  "img02": "bbbc7f12-ea8f-440a-b75c-d009386ec81b",
+  "img03": "a9e88c8f-7d6b-498a-b9e5-722f4b44f0de",
+  "img04": "eba0543a-2aa2-4a08-ae41-7588cece5ba8",
+  "img05": "e3d319b1-3971-4899-8c5c-e6a78c258dac",
+  "img06": "6a84aa12-18de-40ee-bcef-67983ca31e13",
+  "img07": "b9e33bcd-36e7-413c-859f-5a6201438677",
+  "img08": "dbc6e9e0-9617-4b86-9ea4-c8c67760667b",
+  "img09": "ed91dca6-18df-4a60-b1fe-c9fca017b91c",
+  "img10": "afa0311e-33fb-4a3e-8a85-df5b822a2ea9",
+  "retries": [],
+  "batches": "5 + 5 with Promise.allSettled",
+  "balance_before": 5386.43,
+  "balance_after": 5366.43,
+  "units_this_run": 20
+}

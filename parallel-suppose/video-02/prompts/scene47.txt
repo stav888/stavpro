@@ -1,0 +1,12 @@
+Scene 47 — CHAPTER 6: The Long View (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+A primordial shallow sea at dawn with simple early reef mounds under clear water, a barren rocky shore, atmospheric haze, no animals on land, soft dawn haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Later, a different group, the scleractinian corals, evolved during the Triassic and replaced them.
+
+KEN BURNS: slow zoom out
+CLAIMS: C21
+ON-SCREEN SOURCE: -

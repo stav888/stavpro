@@ -1,0 +1,12 @@
+Scene 11 — CHAPTER 1: Day 1 (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S11.jpg (v2 regenerated: v1 had no visible mosquito, kept in frames/rejected/S11_v1_no_mosquito.jpg)
+
+EXACT PROMPT:
+Macro close-up of a single small brown mosquito in sharp focus, clearly visible, resting on rough tree bark in a forest, the mosquito placed in the upper center of the frame, small and easily overlooked, dappled light, shallow depth of field, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+The Institut Pasteur says that of the roughly three thousand five hundred described species, approximately fifteen percent bite humans.
+
+KEN BURNS: slow zoom in
+CLAIMS: M2
+ON-SCREEN SOURCE: Source: Institut Pasteur (2025)

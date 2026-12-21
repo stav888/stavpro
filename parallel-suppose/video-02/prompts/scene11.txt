@@ -1,0 +1,12 @@
+Scene 11 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a pale coral colony with faint patches of returning brown-gold color on some branches, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+But bleached doesn't always mean dead. If conditions return to normal, the algae can come back. In our what if, they never do.
+
+KEN BURNS: slow zoom out
+CLAIMS: C5
+ON-SCREEN SOURCE: -

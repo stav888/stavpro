@@ -1,0 +1,12 @@
+Scene 32 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Low-angle view of a powerful wave curling and breaking over a shallow reef crest, spray backlit by the sun, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+A global analysis published in 2014 found that coral reefs reduce wave energy by an average of ninety-seven percent. The reef crests alone dissipate most of that energy, about eighty-six percent.
+
+KEN BURNS: slow zoom out
+CLAIMS: C12
+ON-SCREEN SOURCE: Source: Ferrario et al., Nature Communications (2014)

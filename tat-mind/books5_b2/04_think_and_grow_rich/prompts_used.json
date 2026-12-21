@@ -1,0 +1,135 @@
+[
+ {
+  "scene": 1,
+  "image_file": "scenes/s01.jpg",
+  "clip_file": "clips/c01.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": null,
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man sits on the steps of an old 1930s city brownstone, eyes closed, and a bright glowing golden light bulb shape of pure light floats above his head, illuminating his face in a dusky street."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s01.jpg",
+   "prompt": "The glowing light above his head pulses brighter; streetlamps flicker; leaves blow gently. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 2,
+  "image_file": "scenes/s02.jpg",
+  "clip_file": "clips/c02.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: neat combed brown hair, white shirt with rolled-up sleeves, brown waistcoat, grey trousers as the reference image). Scene: An older gentleman author with a mustache in a 1930s suit sits in a vast library surrounded by towering shelves and portraits of thoughtful people, taking notes in a leather notebook by lamplight."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s02.jpg",
+   "prompt": "Lamp light glows softly; he turns a page; dust motes float in the warm air. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 3,
+  "image_file": "scenes/s03.jpg",
+  "clip_file": "clips/c03.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: neat combed brown hair, white shirt with rolled-up sleeves, brown waistcoat, grey trousers as the reference image). Scene: The young man stands at a window at night gazing at a distant glowing city skyline, a small fierce warm flame shining from his chest, determined expression."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s03.jpg",
+   "prompt": "The flame in his chest burns and flickers; city lights twinkle in the distance. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 4,
+  "image_file": "scenes/s04.jpg",
+  "clip_file": "clips/c04.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: neat combed brown hair, white shirt with rolled-up sleeves, brown waistcoat, grey trousers as the reference image). Scene: The young man sits at a wooden desk at dawn holding up a single sheet of paper covered in soft abstract scribble lines with no readable writing, reading it aloud with conviction, warm morning light."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s04.jpg",
+   "prompt": "Morning light grows across the desk; the paper flutters slightly; his lips move softly. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 5,
+  "image_file": "scenes/s05.jpg",
+  "clip_file": "clips/c05.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: neat combed brown hair, white shirt with rolled-up sleeves, brown waistcoat, grey trousers as the reference image). Scene: The young man sleeps peacefully in bed under a starry window, while above him floats a dreamy glowing image of his goal, a small sunlit house and a thriving workshop, in soft golden mist."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s05.jpg",
+   "prompt": "The dreamy golden vision shimmers and swirls gently; stars twinkle through the window. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 6,
+  "image_file": "scenes/s06.jpg",
+  "clip_file": "clips/c06.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: neat combed brown hair, white shirt with rolled-up sleeves, brown waistcoat, grey trousers as the reference image). Scene: The young man in a mine tunnel swings a pickaxe at the rock wall, and just a little ahead of him a glowing vein of gold shines through the stone, lantern light, determined face."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s06.jpg",
+   "prompt": "The pickaxe swings slowly; the gold vein sparkles; lantern light flickers. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 7,
+  "image_file": "scenes/s07.jpg",
+  "clip_file": "clips/c07.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: neat combed brown hair, white shirt with rolled-up sleeves, brown waistcoat, grey trousers as the reference image). Scene: The young man stands proudly at the top of a hill at sunrise in front of his own small successful workshop, friends cheering beside him, warm golden light flooding the scene."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s07.jpg",
+   "prompt": "Friends wave gently; sunrise light glows; flags of cloth flutter in the breeze. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ }
+]

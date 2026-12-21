@@ -1,0 +1,12 @@
+Scene 12 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S12.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Close-up of thick tropical tree roots spreading across the forest floor into dark moist soil, ferns around, dappled light, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Trees pull water from the soil through their roots and release it into the air through their leaves. That's called transpiration.
+
+KEN BURNS: slow tilt up along the trunk
+CLAIMS: -
+ON-SCREEN SOURCE: -

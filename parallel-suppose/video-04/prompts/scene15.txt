@@ -1,0 +1,12 @@
+Scene 15 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S15.jpg
+
+EXACT PROMPT:
+Close-up of the surface of water in a small pool among reeds, ripples, reflections of green leaves, soft light, cool blue-green water tones, soft diffused light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Mosquitoes begin life in water, as eggs, then larvae and pupae. For two common Aedes species, the CDC says, an egg becomes an adult in seven to ten days.
+
+KEN BURNS: slow pan right
+CLAIMS: M5
+ON-SCREEN SOURCE: Source: CDC, Life Cycle of Aedes Mosquitoes

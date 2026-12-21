@@ -1,0 +1,12 @@
+Scene 50 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S50.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Aerial view of a fragmented Amazon landscape: patches of forest, cleared land, and dry brown areas mixed together, hazy afternoon, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+In 2024, a study in Nature estimated that by 2050, ten to forty-seven percent of Amazonian forests will be exposed to compounding disturbances that may trigger unexpected ecosystem transitions. That's an estimate, not a certainty.
+
+KEN BURNS: slow pan right
+CLAIMS: A23
+ON-SCREEN SOURCE: Source: Flores et al., Nature (2024) — Estimate

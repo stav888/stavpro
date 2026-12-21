@@ -1,0 +1,12 @@
+Scene 12 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a massive ancient rounded boulder coral, several meters wide, now pale, dwarfing a few small fish, deep blue background, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So the corals begin to starve. And the structures they built, some of them over thousands of years, are suddenly without their builders.
+
+KEN BURNS: slow zoom in
+CLAIMS: C4
+ON-SCREEN SOURCE: -

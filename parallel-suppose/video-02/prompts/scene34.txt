@@ -1,0 +1,12 @@
+Scene 34 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Storm waves crashing onto an exposed tropical shore and a seawall, dark clouds, flying spray, palm trees bending, dark stormy grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+NOAA says that without coral reefs, annual damages from coastal flooding are estimated to double, and the costs of storms to triple, worldwide.
+
+KEN BURNS: slow zoom in
+CLAIMS: C13
+ON-SCREEN SOURCE: Source: NOAA Ocean Service, Why are coral reefs important?

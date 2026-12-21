@@ -1,0 +1,12 @@
+Scene 13 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S13.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Heavy tropical rain falling over the Amazon canopy, rain streaks visible, mist, deep green leaves glistening, soft misty morning light, muted emerald and silver tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+NASA explains that this moisture contributes much of the water that falls back on the Amazon in its wet season.
+
+KEN BURNS: slow zoom out
+CLAIMS: A1
+ON-SCREEN SOURCE: Source: NASA Earth Observatory, The Amazon Makes its Own Wet Season (2017)

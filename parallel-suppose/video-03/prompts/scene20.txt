@@ -1,0 +1,12 @@
+Scene 20 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S20.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A single rain shower falling from a cloud over dry-season Amazon forest, shafts of rain visible in sunlight, distant haze, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And in the dry season, researchers say, up to seventy percent of the rainfall in the Amazon comes from moisture the forest itself recycles.
+
+KEN BURNS: slow zoom in
+CLAIMS: A7
+ON-SCREEN SOURCE: Source: Nehemy et al., PNAS (2025)

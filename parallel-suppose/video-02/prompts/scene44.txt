@@ -1,0 +1,12 @@
+Scene 44 — CHAPTER 6: The Long View (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Aerial view of a long reef edge where turquoise shallows meet the deep blue ocean, vast scale, sunlit, bright natural daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The Great Barrier Reef, as we know it, began to take shape about ten thousand years ago, after the last ice age, according to the Great Barrier Reef Foundation. Between four thousand and nine thousand years ago, it went through a major growth phase.
+
+KEN BURNS: slow pan right
+CLAIMS: C19
+ON-SCREEN SOURCE: Source: Great Barrier Reef Foundation

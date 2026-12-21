@@ -1,0 +1,12 @@
+Scene 18 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S18.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Long bands of low white mist flowing like a river above the rainforest canopy toward distant mountains, aerial view, morning light, soft misty morning light, muted emerald and silver tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The moisture doesn't only fall back on the forest. Scientists call these invisible streams of vapor flying rivers.
+
+KEN BURNS: slow pan right following the mist
+CLAIMS: A6
+ON-SCREEN SOURCE: Source: Nehemy et al., PNAS (2025)

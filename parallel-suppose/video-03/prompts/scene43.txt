@@ -1,0 +1,12 @@
+Scene 43 — CHAPTER 5: The People (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S43.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A small riverside community of wooden houses on stilts along an Amazon river, boats tied at the bank, people seen from far away, warm evening light, no readable signs, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So who feels it most? WWF says about forty-seven million people live in the Amazon region, including two point two million Indigenous people.
+
+KEN BURNS: slow pan right
+CLAIMS: A12
+ON-SCREEN SOURCE: Source: WWF, The Amazon

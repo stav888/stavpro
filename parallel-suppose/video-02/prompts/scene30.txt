@@ -1,0 +1,12 @@
+Scene 30 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Aerial view of a tropical coastline with a fishing village and palm trees behind a lagoon and an outer reef line, late afternoon, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Decades on, the damage reaches the shore.
+
+KEN BURNS: slow push in
+CLAIMS: -
+ON-SCREEN SOURCE: -

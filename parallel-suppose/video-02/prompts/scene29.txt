@@ -1,0 +1,12 @@
+Scene 29 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: macro of a tiny young coral colony, the size of a coin, growing on bare rock, soft warm hopeful light, gentle turquoise and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And remember how slowly reefs are built. NOAA says a coral polyp can grow anywhere from one to ten millimeters a year, depending on the species and conditions.
+
+KEN BURNS: slow zoom in
+CLAIMS: C10
+ON-SCREEN SOURCE: Source: NOAA Ocean Service, How stony corals grow

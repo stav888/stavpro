@@ -1,0 +1,10 @@
+Scene 01 — sample frame for video 03 (GenerateImage, aspect_ratio 16:9, generated at 1280x720, upscaled to 1920x1080 with Lanczos)
+Date: 2026-12-17 (Israel time). One generation, no reference image. Raw: research/sample_raw.jpg. Final: sample_frame.png.
+
+EXACT PROMPT (generation #1, used):
+Photorealistic cinematic aerial still, 16:9 widescreen, high above the Amazon rainforest at golden hour just after sunrise. An endless, unbroken canopy of dense tropical rainforest in rich deep emerald and warm gold tones, with soft white mist rising from the treetops and drifting in thin layers between the trees. A wide, calm, winding brown-green Amazon river curves through the forest from the lower left toward the distant horizon, catching warm golden reflections. Low warm sunlight from the right edge, gentle atmospheric haze on the horizon, a few soft cumulus clouds glowing gold. The canopy fills the upper two thirds of the frame; the lower third is calm, slightly darker forest in soft shadow, left as negative space for subtitles; open hazy sky in the upper right left as space for a title. Absolutely no buildings, no roads, no people, no boats, no animals in close-up, no text. Warm golden-hour cinematic color grade, natural light, rich fine detail, 35mm documentary film look, shallow atmospheric depth. No text, no captions, no logos, no watermark.
+
+NARRATION FOR THIS SCENE:
+What if the Amazon rainforest vanished overnight, and the rain went with it?
+
+KEN BURNS (sample_kenburns.mp4): 5 s, 1920x1080 30 fps, slow zoom in 100% -> 112% toward the river bend (center ~0.50, 0.50), upscaled to 3840x2160 first to avoid jitter.

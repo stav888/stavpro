@@ -1,0 +1,566 @@
+{
+  "style_prefix": "Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+  "wpm": 145,
+  "scenes": [
+    {
+      "scene": 1,
+      "section": "HOOK",
+      "start": "0:00",
+      "est_duration_s": 7.6,
+      "narration": "It's nine o'clock on a quiet Monday morning. In a single instant, every insect on Earth dies.",
+      "image_prompt": "A quiet suburban garden at nine in the morning, dewy flowers in the foreground, a honeybee frozen mid-air above a bright yellow flower, soft haze over rooftops behind, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in toward the bee (100% to 118%)",
+      "claim_ids": ""
+    },
+    {
+      "scene": 2,
+      "section": "HOOK",
+      "start": "0:07",
+      "est_duration_s": 8.0,
+      "narration": "Every mosquito, fly, ant and bee. For an hour, you might even enjoy it. No buzzing. No bites.",
+      "image_prompt": "A relaxed family picnic on a green lawn on a sunny summer afternoon, a bowl of fruit and sandwiches on a checkered blanket, nobody swatting at anything, people seen from behind and at a distance, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right with slight zoom in",
+      "claim_ids": ""
+    },
+    {
+      "scene": 3,
+      "section": "HOOK",
+      "start": "0:15",
+      "est_duration_s": 10.5,
+      "narration": "But the biologist E. O. Wilson once doubted that humans could last more than a few months without invertebrates, the group that includes insects.",
+      "image_prompt": "An old wooden desk in a dim university library, an open scientific journal with unreadable blurred text, a wooden specimen drawer of pinned beetles, a brass desk lamp casting warm light, warm tungsten library light, moody. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow push-in toward the specimen drawer",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 4,
+      "section": "HOOK",
+      "start": "0:26",
+      "est_duration_s": 6.0,
+      "narration": "Was he right? Stay to the end, because the twist is already happening.",
+      "image_prompt": "A lone old analog wall clock standing on a post in an empty misty meadow at dawn, dew on the grass, a single beetle on the clock's top edge in silhouette, soft dawn blue and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out from the clock face (118% to 100%)",
+      "claim_ids": ""
+    },
+    {
+      "scene": 5,
+      "section": "THE FIRST HOUR",
+      "start": "0:32",
+      "est_duration_s": 11.8,
+      "narration": "Here's the thing about the first hour: you'd barely notice. The world looks the same. It just goes quiet in the places where it used to hum.",
+      "image_prompt": "A summer meadow at midday with tall grass and wildflowers, completely still, not a single insect visible, heat shimmer, an eerily peaceful atmosphere, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan right across the meadow",
+      "claim_ids": ""
+    },
+    {
+      "scene": 6,
+      "section": "THE FIRST HOUR",
+      "start": "0:43",
+      "est_duration_s": 11.4,
+      "narration": "Start with mosquitoes. Malaria, which is spread by mosquitoes, killed an estimated six hundred and ten thousand people in 2024, according to the World Health Organization.",
+      "image_prompt": "A hospital ward in a rural clinic in sub-Saharan Africa, a child sleeping under a mosquito net in soft window light, a nurse in the background, dignified and calm documentary photograph, soft natural window light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the bed and net",
+      "claim_ids": "C3"
+    },
+    {
+      "scene": 7,
+      "section": "THE FIRST HOUR",
+      "start": "0:55",
+      "est_duration_s": 11.4,
+      "narration": "And scientists have asked what losing them would do. A 2010 Nature feature found that, for mosquitoes, the ecological damage might be smaller than you'd expect.",
+      "image_prompt": "Dusk over a tropical wetland, still water reflecting an orange sky, reeds in silhouette, a heron standing in the shallows, warm dusk. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C4"
+    },
+    {
+      "scene": 8,
+      "section": "THE FIRST HOUR",
+      "start": "1:06",
+      "est_duration_s": 12.6,
+      "narration": "But mosquitoes are a tiny corner of the story. Scientists estimate there are about five and a half million insect species, and only around a million have been named.",
+      "image_prompt": "A wide natural-history museum hall with long glass cases of pinned butterflies and beetles in neat rows, soft overhead light, no readable labels, neutral museum light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow dolly-style zoom in down the aisle",
+      "claim_ids": "C1"
+    },
+    {
+      "scene": 9,
+      "section": "THE FIRST HOUR",
+      "start": "1:19",
+      "est_duration_s": 9.3,
+      "narration": "A commonly cited estimate says ten quintillion individual insects are alive at any moment. That's a one followed by nineteen zeros.",
+      "image_prompt": "Extreme macro photograph of a dense swarm of tiny insects glowing in backlit golden sunlight above a meadow, thousands of specks of light, bokeh, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in (100% to 120%)",
+      "claim_ids": "C2"
+    },
+    {
+      "scene": 10,
+      "section": "THE FIRST HOUR",
+      "start": "1:28",
+      "est_duration_s": 8.5,
+      "narration": "In land ecosystems, one entomologist says, insects eat more biomass than all the vertebrates do. They run the place.",
+      "image_prompt": "A leafcutter ant column carrying green leaf pieces along a forest floor, macro shot, shallow depth of field, rainforest green light, lush green rainforest light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan following the ant column",
+      "claim_ids": "C5"
+    },
+    {
+      "scene": 11,
+      "section": "THE FIRST HOUR",
+      "start": "1:37",
+      "est_duration_s": 16.3,
+      "narration": "How much of the animal world is that? In 1987, Wilson described a hectare of Amazon rainforest near Manaus. About ninety-three percent of its animal tissue was invertebrates, and ants and termites alone made up a third.",
+      "image_prompt": "A hectare of dense Amazon rainforest seen from a low clearing, towering trees, shafts of light and mist, lush green, lush green rainforest light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow tilt up the tree trunks with zoom in",
+      "claim_ids": "C11b"
+    },
+    {
+      "scene": 12,
+      "section": "THE FIRST HOUR",
+      "start": "1:53",
+      "est_duration_s": 13.8,
+      "narration": "In that same talk, he said one leafcutter ant colony can hold over two million workers, and collect about fifty kilograms of leaves a day. More than the average cow, he said.",
+      "image_prompt": "A large leafcutter ant colony mound on a rainforest floor with a dense highway of ants carrying leaf fragments, wide macro, green forest light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan along the ant highway",
+      "claim_ids": "C11b"
+    },
+    {
+      "scene": 13,
+      "section": "THE FIRST HOUR",
+      "start": "2:07",
+      "est_duration_s": 10.5,
+      "narration": "And beetles? Wilson counted about two hundred and ninety thousand described beetle species back then. Seven times the number of all vertebrate species combined.",
+      "image_prompt": "A close-up arrangement of dozens of colorful metallic beetles of many shapes pinned in a wooden museum tray, studio macro lighting, neutral museum macro light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out from one beetle to the whole tray",
+      "claim_ids": "C11b"
+    },
+    {
+      "scene": 14,
+      "section": "THE FIRST DAY",
+      "start": "2:17",
+      "est_duration_s": 5.6,
+      "narration": "Hour twenty-four. The flowers are still blooming. But nobody is coming.",
+      "image_prompt": "A close view of an orchard in full spring bloom, white and pink blossoms in soft morning light, no insects, stillness, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the blossoms",
+      "claim_ids": ""
+    },
+    {
+      "scene": 15,
+      "section": "THE FIRST DAY",
+      "start": "2:23",
+      "est_duration_s": 12.2,
+      "narration": "A major 2007 review found that eighty-seven of the world's leading food crops depend on animal pollination. Honeybees are the most valuable of them, the review says.",
+      "image_prompt": "A farmer's market stall piled with colorful fruits, nuts and vegetables in bright morning light, wooden crates, abundance, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 16,
+      "section": "THE FIRST DAY",
+      "start": "2:35",
+      "est_duration_s": 5.6,
+      "narration": "For some, researchers call pollination essential. Cocoa. Vanilla. Watermelon. Pumpkins. Brazil nuts.",
+      "image_prompt": "A flat-lay of cocoa pods split open, vanilla beans, a sliced watermelon, a pumpkin and Brazil nuts on a dark rustic wooden table, moody food photography, moody warm side light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out from the cocoa pod",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 17,
+      "section": "THE FIRST DAY",
+      "start": "2:41",
+      "est_duration_s": 8.5,
+      "narration": "That review sorted crops by how much they need pollinators. Essential for thirteen crops. Highly important for thirty more.",
+      "image_prompt": "A beekeeper in a white veil seen from behind in a blooming almond orchard at sunrise, small figure in a big landscape, no faces, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan right",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 18,
+      "section": "THE FIRST DAY",
+      "start": "2:49",
+      "est_duration_s": 8.0,
+      "narration": "Almonds, blueberries, cherries and cashews depend heavily on pollinators too. Coffee gets a smaller boost, but it's real.",
+      "image_prompt": "A blueberry farm at sunrise with rows of bushes heavy with berries, an almond branch with fruit in the foreground, golden mist, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan right with slight zoom",
+      "claim_ids": "C16"
+    },
+    {
+      "scene": 19,
+      "section": "THE FIRST DAY",
+      "start": "2:57",
+      "est_duration_s": 9.7,
+      "narration": "Now the twist. Sixty percent of global food production, by volume, comes from crops that don't need animal pollination. Wheat. Rice. Maize.",
+      "image_prompt": "A vast golden wheat field at sunset stretching to the horizon, a combine harvester tiny in the distance, dramatic sky, rich golden sunset. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out revealing the wide field",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 20,
+      "section": "THE FIRST DAY",
+      "start": "3:07",
+      "est_duration_s": 10.5,
+      "narration": "So you wouldn't starve on day one. One analysis of losing all pollinators found global farm production would fall by three to eight percent.",
+      "image_prompt": "A modern grain silo complex beside harvested fields under a clear sky, long shadows, calm and orderly, soft late afternoon light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C7"
+    },
+    {
+      "scene": 21,
+      "section": "THE FIRST DAY",
+      "start": "3:17",
+      "est_duration_s": 14.3,
+      "narration": "And that three to eight percent hides a cost. To make up for it, farmland would need to grow by several times that percentage, especially in the developing world, the same analysis found.",
+      "image_prompt": "An aerial view of patchwork farmland on the edge of a rainforest with a freshly cleared strip, contrast of green and brown, clear daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in with tilt",
+      "claim_ids": "C7"
+    },
+    {
+      "scene": 22,
+      "section": "THE FIRST DAY",
+      "start": "3:32",
+      "est_duration_s": 8.0,
+      "narration": "That sounds small. But the loss lands on fruit, nuts and vegetables, the foods that keep people healthy.",
+      "image_prompt": "A woman's hands holding a basket of fresh mixed vegetables and fruit in a sunlit kitchen, close-up, hands and produce only, warm natural window light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the basket",
+      "claim_ids": "C9"
+    },
+    {
+      "scene": 23,
+      "section": "THE FIRST DAY",
+      "start": "3:40",
+      "est_duration_s": 15.5,
+      "narration": "A 2022 Harvard-led model estimates that today's shortage of pollination already costs about four hundred and twenty-seven thousand lives a year. The range is wide: from eighty-six thousand to nearly seven hundred thousand.",
+      "image_prompt": "A dimly lit empty dinner table with a single plate of plain rice and no fruit or vegetables, quiet and somber mood, overhead view, muted somber light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow top-down push-in",
+      "claim_ids": "C9"
+    },
+    {
+      "scene": 24,
+      "section": "THE FIRST DAY",
+      "start": "3:55",
+      "est_duration_s": 13.0,
+      "narration": "The model also found who loses what. Lost harvests hit lower-income countries hardest. But deaths from poorer diets were higher in richer countries, where chronic disease is more common.",
+      "image_prompt": "A world map style view: a globe seen from above with warm city lights across continents, soft atmosphere, no text, deep blue night with warm city lights. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow rotation-like pan across the globe",
+      "claim_ids": "C9"
+    },
+    {
+      "scene": 25,
+      "section": "THE FIRST WEEK",
+      "start": "4:08",
+      "est_duration_s": 3.1,
+      "narration": "Week one. Now the animals notice.",
+      "image_prompt": "A forest at dawn with mist between tall trees, a songbird perched alone on a branch, quiet, backlit, cool misty dawn. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the bird",
+      "claim_ids": ""
+    },
+    {
+      "scene": 26,
+      "section": "THE FIRST WEEK",
+      "start": "4:11",
+      "est_duration_s": 14.3,
+      "narration": "Birds are the big one. A 2018 study estimated that the world's insect-eating birds consume somewhere between four hundred and five hundred million metric tons of prey a year. Insects, and spiders.",
+      "image_prompt": "A blue tit carrying a caterpillar in its beak on a mossy branch, sharp macro wildlife photograph, soft green background, fresh green light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the beak",
+      "claim_ids": "C10"
+    },
+    {
+      "scene": 27,
+      "section": "THE FIRST WEEK",
+      "start": "4:25",
+      "est_duration_s": 8.5,
+      "narration": "In nesting season, parents feed their chicks protein-rich insects. Scientists would expect hungry nests to be hit first.",
+      "image_prompt": "A nest in a hedge with three open-mouthed hungry chicks looking up, a parent bird perched at the edge, intimate wildlife photograph, soft diffuse light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow push-in toward the chicks",
+      "claim_ids": "C10"
+    },
+    {
+      "scene": 28,
+      "section": "THE FIRST WEEK",
+      "start": "4:34",
+      "est_duration_s": 14.7,
+      "narration": "Wilson predicted that most fish, amphibians, birds and mammals would crash toward extinction at about the same time. That was his judgment in 1987, not a measured result. No one has run this experiment.",
+      "image_prompt": "A perfectly still pond at dusk with lily pads and a bare mossy log, glassy water, melancholic mood, cold desaturated blue-grey color grade, overcast, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan across the pond",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 29,
+      "section": "THE FIRST WEEK",
+      "start": "4:49",
+      "est_duration_s": 13.0,
+      "narration": "Then there's the clean-up crew. In Australia, native dung beetles mostly couldn't handle the dung of introduced cattle. And a cow drops ten to twelve dung pads a day.",
+      "image_prompt": "A herd of cattle grazing on a wide Australian pasture at sunrise, eucalyptus trees, warm light, wide landscape, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C12"
+    },
+    {
+      "scene": 30,
+      "section": "THE FIRST WEEK",
+      "start": "5:02",
+      "est_duration_s": 13.0,
+      "narration": "Left unburied, dung smothers pasture and washes nutrients into waterways. So from 1969 into the mid-nineteen-nineties, Australian scientists imported fifty-three dung beetle species. Twenty-three took hold.",
+      "image_prompt": "A dung beetle rolling a ball of dung on dry soil, macro wildlife photograph, low angle, warm light, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in with slight tilt",
+      "claim_ids": "C12"
+    },
+    {
+      "scene": 31,
+      "section": "THE FIRST WEEK",
+      "start": "5:15",
+      "est_duration_s": 15.1,
+      "narration": "Wilson noted that in tropical forests, ants, termites, mites, bacteria and fungi process most of the dead vegetation. Without the insects, the rot would slow. Wilson's blunt forecast, in his words: the earth would rot.",
+      "image_prompt": "A forest floor thick with piled dead leaves and fallen branches, mushrooms in the foreground, eerie stillness, cold desaturated blue-grey color grade, overcast, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in over the leaf litter",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 32,
+      "section": "THE FIRST WEEK",
+      "start": "5:30",
+      "est_duration_s": 10.5,
+      "narration": "Remember, that's one biologist's prediction from 1987. How fast, or whether it would go that way at all, is the part nobody can say.",
+      "image_prompt": "A researcher in field clothes seen from behind, standing at the edge of a misty forest holding a notebook, small figure in a big landscape, cool diffuse light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 33,
+      "section": "MONTHS TO ONE YEAR",
+      "start": "5:40",
+      "est_duration_s": 9.3,
+      "narration": "Months later, the first growing season arrives. Researchers say animal pollination matters for the majority of wild plants, not just crops.",
+      "image_prompt": "A wild flower meadow in full bloom in early summer, hundreds of flowers, no insects at all, a haunting stillness, bright but slightly flat light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan right",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 34,
+      "section": "MONTHS TO ONE YEAR",
+      "start": "5:50",
+      "est_duration_s": 10.9,
+      "narration": "Wilson thought the bulk of flowering plants would go next, and with them the physical structure of most forests. That's a prediction we can't test.",
+      "image_prompt": "A tall forest canopy seen from below with sunlight breaking through leaves, calm and majestic, wide angle, green dappled light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow tilt up with zoom",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 35,
+      "section": "MONTHS TO ONE YEAR",
+      "start": "6:00",
+      "est_duration_s": 11.4,
+      "narration": "Here's where it gets uncertain. Some plants can self-pollinate or use the wind, so the collapse might be slower. Honestly, nobody knows how much slower.",
+      "image_prompt": "A hillside of tall grasses and conifers swaying in the wind under a stormy sky, dramatic overcast. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan across the swaying grass",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 36,
+      "section": "MONTHS TO ONE YEAR",
+      "start": "6:12",
+      "est_duration_s": 6.4,
+      "narration": "In the supermarket, you'd expect shortages to start with chocolate, nuts, berries and melons.",
+      "image_prompt": "A supermarket produce aisle with a half-empty shelf where the berries and nuts would be, bright fluorescent light, a few customers blurred in the background, cool fluorescent light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C6"
+    },
+    {
+      "scene": 37,
+      "section": "MONTHS TO ONE YEAR",
+      "start": "6:18",
+      "est_duration_s": 11.4,
+      "narration": "Bread and rice would hold up much longer. The danger is more subtle. Diets get poorer, and that Harvard model suggests poorer diets already cost lives.",
+      "image_prompt": "A bakery shelf stacked with fresh bread loaves in warm light, beside a bag of rice, simple and plain, warm bakery light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in",
+      "claim_ids": "C6 C9"
+    },
+    {
+      "scene": 38,
+      "section": "YEARS ONE TO TEN",
+      "start": "6:30",
+      "est_duration_s": 15.9,
+      "narration": "Year one. Remember where Wilson said this: at the opening of an invertebrate exhibit at the National Zoo, in 1987. His few months covered all invertebrates, not just insects, and it was a judgment, not a calculation.",
+      "image_prompt": "A calendar page torn out on a wooden desk beside an open field notebook and a magnifying glass, shallow depth of field, neutral soft light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 39,
+      "section": "YEARS ONE TO TEN",
+      "start": "6:46",
+      "est_duration_s": 8.5,
+      "narration": "Studies that measure only pollinators suggest a slower squeeze on humans. But a slower squeeze is still a squeeze.",
+      "image_prompt": "A rural dirt road leading toward a distant farm under a heavy grey sky, empty, wide cinematic landscape, cold desaturated blue-grey color grade, overcast, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in down the road",
+      "claim_ids": "C7"
+    },
+    {
+      "scene": 40,
+      "section": "YEARS ONE TO TEN",
+      "start": "6:54",
+      "est_duration_s": 8.5,
+      "narration": "Everything that eats insects, and everything that eats those animals, would be under pressure. That's a food web unraveling.",
+      "image_prompt": "An abstract natural food-web visual: a delicate spider web in morning dew with a single broken strand, macro, backlit, cold dew light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the broken strand",
+      "claim_ids": ""
+    },
+    {
+      "scene": 41,
+      "section": "YEARS ONE TO TEN",
+      "start": "7:03",
+      "est_duration_s": 9.7,
+      "narration": "From here we're in educated-guess territory. If Wilson is right, forests might thin, and wind-pollinated grasses and conifers might spread.",
+      "image_prompt": "A thinning forest at the edge of a wide grass plain under a pale sky, dead trees mixed with tall grass, a bleak but beautiful landscape, cold desaturated blue-grey color grade, overcast, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 42,
+      "section": "THE LONG VIEW",
+      "start": "7:12",
+      "est_duration_s": 9.3,
+      "narration": "Zoom out. Insects first appeared about four hundred and seventy-nine million years ago, around when the first land plants did.",
+      "image_prompt": "A prehistoric landscape of early land plants, ferns and moss at the edge of a shallow sea, misty primordial dawn, photorealistic paleo-art, soft primordial green-blue. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out",
+      "claim_ids": "C13"
+    },
+    {
+      "scene": 43,
+      "section": "THE LONG VIEW",
+      "start": "7:22",
+      "est_duration_s": 13.8,
+      "narration": "Researchers estimate they took to the air about four hundred and six million years ago. Entomologist Karl Kjer said it's hard to imagine any land life that hasn't been shaped by them.",
+      "image_prompt": "A giant dragonfly-like ancient insect flying through a Carboniferous swamp forest, shafts of light, photorealistic paleo-art, humid green light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan following the flight",
+      "claim_ids": "C13"
+    },
+    {
+      "scene": 44,
+      "section": "THE LONG VIEW",
+      "start": "7:35",
+      "est_duration_s": 11.4,
+      "narration": "So if every insect vanished, Earth wouldn't just lose a few species. It would lose a partner it has had for nearly half a billion years.",
+      "image_prompt": "Planet Earth seen from space with a thin glowing atmosphere, a dark side with city lights, majestic and quiet, deep space blue. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out from the planet",
+      "claim_ids": "C13"
+    },
+    {
+      "scene": 45,
+      "section": "THE LONG VIEW",
+      "start": "7:47",
+      "est_duration_s": 11.4,
+      "narration": "Wilson put it bluntly: we need invertebrates, but they don't need us. If humans disappeared tomorrow, he wrote, the world would go on with little change.",
+      "image_prompt": "An abandoned overgrown city street slowly reclaimed by green plants and vines, a rusted car, soft hazy sunlight, soft hazy green light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in down the street",
+      "claim_ids": "C11"
+    },
+    {
+      "scene": 46,
+      "section": "THE LONG VIEW",
+      "start": "7:58",
+      "est_duration_s": 15.1,
+      "narration": "Insects have been through worse before. About two hundred and fifty-two million years ago, the Permian extinction was the only known mass extinction of insects. Today's cockroaches and termites probably diversified in its wake.",
+      "image_prompt": "A barren volcanic Permian landscape with ash-filled sky and glowing lava in the distance, a few hardy ferns, dramatic photorealistic paleo-art, ash-grey and ember orange. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in toward the horizon",
+      "claim_ids": "C13"
+    },
+    {
+      "scene": 47,
+      "section": "THE LONG VIEW",
+      "start": "8:13",
+      "est_duration_s": 11.8,
+      "narration": "Could life adapt? Maybe. That's a hypothesis, not a forecast. Life on land has never existed without them, so no one can say what would grow there.",
+      "image_prompt": "A lone sapling growing from cracked grey soil in a desolate landscape, shallow depth of field, hopeful single point of green, cold with a hint of warm backlight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the sapling",
+      "claim_ids": "C13"
+    },
+    {
+      "scene": 48,
+      "section": "THE TWIST",
+      "start": "8:25",
+      "est_duration_s": 8.5,
+      "narration": "So here's the twist. Nobody needs a switch to lose insects. Some of it may already be happening, slowly.",
+      "image_prompt": "A car windshield at dusk on a country road, clean of insects, golden fields beyond, cinematic, warm dusk. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out",
+      "claim_ids": ""
+    },
+    {
+      "scene": 49,
+      "section": "THE TWIST",
+      "start": "8:34",
+      "est_duration_s": 13.8,
+      "narration": "In 2017, German researchers measured flying insect biomass in sixty-three nature reserves. Over twenty-seven years, they estimated a seasonal drop of seventy-six percent, and eighty-two percent in midsummer.",
+      "image_prompt": "A scientist setting up a tent-shaped insect trap in a German nature reserve meadow at dawn, mist, wide shot, small figure, cool dawn light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C14"
+    },
+    {
+      "scene": 50,
+      "section": "THE TWIST",
+      "start": "8:47",
+      "est_duration_s": 14.7,
+      "narration": "That shocked people. But a larger 2020 analysis of one hundred and sixty-six long-term surveys found a mixed picture: land insects down about nine percent per decade, freshwater insects up about eleven.",
+      "image_prompt": "A dramatic aerial view of a river winding through green farmland and forest, half in sunlight, half in shadow, contrast sun and shadow. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in along the river",
+      "claim_ids": "C15"
+    },
+    {
+      "scene": 51,
+      "section": "THE TWIST",
+      "start": "9:02",
+      "est_duration_s": 15.1,
+      "narration": "Trends varied hugely from place to place, and scientists are still working out how far the decline reaches. It isn't a switch. It's more like a dimmer, and no one knows where the dial sits.",
+      "image_prompt": "A close-up of a vintage dimmer dial on a wall in a softly lit room, half turned, warm glow of a lamp beside it, warm lamp light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the dial",
+      "claim_ids": "C15"
+    },
+    {
+      "scene": 52,
+      "section": "THE TWIST",
+      "start": "9:17",
+      "est_duration_s": 10.5,
+      "narration": "One hopeful detail from that 2020 analysis: trends in protected areas tended to be weaker. Where land is protected, the declines can be smaller.",
+      "image_prompt": "A protected wildflower meadow nature reserve at golden hour with a wooden fence and a gate, hopeful warm light, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow pan left to right",
+      "claim_ids": "C15"
+    },
+    {
+      "scene": 53,
+      "section": "THE TWIST",
+      "start": "9:28",
+      "est_duration_s": 9.7,
+      "narration": "That's the real answer to this what if. The first thing you'd notice wouldn't be the mosquitoes. It would be the quiet.",
+      "image_prompt": "A summer evening garden at dusk, silhouettes of tall grass against a deep purple sky, empty dark air, deep silence, deep dusk purple and blue. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "very slow zoom in",
+      "claim_ids": ""
+    },
+    {
+      "scene": 54,
+      "section": "THE TWIST",
+      "start": "9:37",
+      "est_duration_s": 15.9,
+      "narration": "So, the clock one more time. The first hour: quiet. The first day: flowers with no visitors. The first week: birds and rotting dung. The first year: a squeezed food supply. And beyond that, a question mark.",
+      "image_prompt": "A long straight country road leading to the horizon, with old wooden milestone posts along it, the landscape fading from lush green to pale grey in the distance, green to grey gradient. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in along the road",
+      "claim_ids": ""
+    },
+    {
+      "scene": 55,
+      "section": "OUTRO",
+      "start": "9:53",
+      "est_duration_s": 12.6,
+      "narration": "If this timeline made you look at that buzzing fly a little differently, subscribe to Parallel Suppose. We take one huge what-if and follow it, step by step.",
+      "image_prompt": "A common housefly resting on a sunlit window sill, extreme macro, compound eyes sharp, soft golden bokeh behind, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom in on the fly (100% to 125%)",
+      "claim_ids": ""
+    },
+    {
+      "scene": 56,
+      "section": "OUTRO",
+      "start": "10:06",
+      "est_duration_s": 6.8,
+      "narration": "Tell me in the comments what we should break down next. And thanks for watching.",
+      "image_prompt": "A calm sunrise over a green meadow with a wide open sky and a few wildflowers in the foreground, peaceful ending shot, warm sunrise gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark",
+      "ken_burns": "slow zoom out to wide",
+      "claim_ids": ""
+    }
+  ]
+}

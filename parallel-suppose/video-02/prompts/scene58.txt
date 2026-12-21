@@ -1,0 +1,14 @@
+Scene 58 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+A calm tropical sea at sunset seen from a low rocky shore, a single small snorkeler far away floating face-down at the surface in the golden reflection, dark reef shapes visible under the clear shallow water in the foreground, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Let's run the clock once more. Day one: pale reefs, and a quiet change nobody on the beach would see. Weeks and months: algae moving in. Years: the structure crumbling, and fish losing their neighborhoods. Decades: weaker protection for the coast. And beyond that, a question that depends on us.
+
+KEN BURNS: slow zoom out
+CLAIMS: -
+ON-SCREEN SOURCE: -
+
+REGENERATED 2026-12-16: first take (frames/rejected/S58_*.jpg) had a malformed snorkeler silhouette. Previous prompt: View from just below the water surface looking up at a lone snorkeler silhouetted against a sunset sky, a reef below, from far away, warm golden-hour color grade.

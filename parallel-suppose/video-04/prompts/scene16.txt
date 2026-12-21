@@ -1,0 +1,12 @@
+Scene 16 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S16.jpg
+
+EXACT PROMPT:
+A small fish swimming among aquatic plants in a clear shallow pond, sunlight rays, tiny suspended particles, cool blue-green water tones, soft diffused light. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Britannica says that in standing water, mosquito eggs and larvae make up a substantial portion of the biomass, providing food for fish, turtles, amphibians, and the larvae of other insects such as dragonflies.
+
+KEN BURNS: slow pan left
+CLAIMS: M6
+ON-SCREEN SOURCE: Source: Britannica, What purposes do mosquitoes serve in ecosystems?

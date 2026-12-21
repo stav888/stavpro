@@ -1,0 +1,62 @@
+{
+ "book": "Think and Grow Rich",
+ "author": "Napoleon Hill",
+ "style": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos.",
+ "protagonist": "a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers",
+ "captions": [
+  "Desire is the starting point",
+  "Feed your subconscious",
+  "Never quit early"
+ ],
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: thought first",
+   "narration_paragraph": "hook",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man sits on the steps of an old 1930s city brownstone, eyes closed, and a bright glowing golden light bulb shape of pure light floats above his head, illuminating his face in a dusky street.",
+   "animation_prompt": "The glowing light above his head pulses brighter; streetlamps flicker; leaves blow gently. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 2,
+   "name": "Studying success",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: An older gentleman author with a mustache in a 1930s suit sits in a vast library surrounded by towering shelves and portraits of thoughtful people, taking notes in a leather notebook by lamplight.",
+   "animation_prompt": "Lamp light glows softly; he turns a page; dust motes float in the warm air. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 3,
+   "name": "Burning desire",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man stands at a window at night gazing at a distant glowing city skyline, a small fierce warm flame shining from his chest, determined expression.",
+   "animation_prompt": "The flame in his chest burns and flickers; city lights twinkle in the distance. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 4,
+   "name": "Write it down",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man sits at a wooden desk at dawn holding up a single sheet of paper covered in soft abstract scribble lines with no readable writing, reading it aloud with conviction, warm morning light.",
+   "animation_prompt": "Morning light grows across the desk; the paper flutters slightly; his lips move softly. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 5,
+   "name": "Subconscious",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man sleeps peacefully in bed under a starry window, while above him floats a dreamy glowing image of his goal, a small sunlit house and a thriving workshop, in soft golden mist.",
+   "animation_prompt": "The dreamy golden vision shimmers and swirls gently; stars twinkle through the window. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 6,
+   "name": "Three feet from gold",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man in a mine tunnel swings a pickaxe at the rock wall, and just a little ahead of him a glowing vein of gold shines through the stone, lantern light, determined face.",
+   "animation_prompt": "The pickaxe swings slowly; the gold vein sparkles; lantern light flickers. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 7,
+   "name": "Conceive and achieve",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with neat combed brown hair in 1930s style, wearing a white shirt with rolled-up sleeves, a brown waistcoat and grey trousers. Scene: The young man stands proudly at the top of a hill at sunrise in front of his own small successful workshop, friends cheering beside him, warm golden light flooding the scene.",
+   "animation_prompt": "Friends wave gently; sunrise light glows; flags of cloth flutter in the breeze. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  }
+ ]
+}

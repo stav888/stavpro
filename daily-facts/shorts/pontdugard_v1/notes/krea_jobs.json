@@ -1,0 +1,26 @@
+{
+  "model": "krea/krea-2/medium-turbo",
+  "lora": {
+    "id": "vwfhk77u8",
+    "strength": 0.85
+  },
+  "size": "768x1376",
+  "units_per_image": 2,
+  "img01": "2ff6d32c-8eb4-406c-aae8-64f6a46071c3",
+  "img02": "6b4d798c-92d2-4560-9645-f0e27d79986b",
+  "img03": "763aeb84-d5b5-4908-9628-498fd28734b6",
+  "img04": "64faf79d-c5d9-46d2-99cb-02aca3255453",
+  "img05": "0c2a8608-7af3-4a32-8197-c0eb42b39fb1",
+  "img06": "fb1d3443-9f31-4e98-bbf1-0f85cfb8c425",
+  "img07": "f55d70bf-1b6c-4a64-b981-2047957238b2",
+  "img08": "c0767055-aa59-4e16-82b8-e5ce724713a6",
+  "img09": "7e77e4ba-d853-408c-ab2f-015feb00cc40",
+  "img10": "08206963-94c6-4fe0-94f0-b2678e67326f",
+  "retries": [],
+  "failed_submissions": [
+    "img09 and img10 first submits: one got 429 CONCURRENCY_LIMIT_REACHED; 22 units were charged for 10 kept images, so one first-batch job most likely ran but its image was not found in list_files at check time (orphan, 2 units)"
+  ],
+  "balance_before": 5408.43,
+  "balance_after": 5386.43,
+  "units_this_run": 22
+}

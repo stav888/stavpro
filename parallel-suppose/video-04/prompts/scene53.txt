@@ -1,0 +1,12 @@
+Scene 53 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S53.jpg
+
+EXACT PROMPT:
+A researcher in gloves examining a small dish under a microscope in a clean laboratory, cool blue light, no readable text, clean cool laboratory light, soft blue and white tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Another idea is still being tested in the lab: gene drives. Target Malaria explains that a gene drive makes a trait more likely to be passed on, so it can spread through a population over generations.
+
+KEN BURNS: slow zoom in
+CLAIMS: M27
+ON-SCREEN SOURCE: Source: Target Malaria, FAQ

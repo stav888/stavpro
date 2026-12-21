@@ -1,0 +1,12 @@
+Scene 05 — 0: Intro (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S05.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Aerial view of the edge of the Amazon rainforest at golden hour, a winding river disappearing into the distance, mist over the trees, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So what happens next? Let's follow the clock. And stay to the end, because the twist is already underway.
+
+KEN BURNS: slow push in toward the horizon
+CLAIMS: -
+ON-SCREEN SOURCE: -

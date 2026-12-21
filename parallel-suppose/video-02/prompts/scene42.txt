@@ -1,0 +1,12 @@
+Scene 42 — CHAPTER 5: The People (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+An empty weathered wooden jetty reaching over a dull grey-green lagoon, overcast sky, a beached fishing boat, muted overcast grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+None of this would disappear in a single day. But over the years, the losses would stack up: food, income, and a natural seawall.
+
+KEN BURNS: slow push in
+CLAIMS: -
+ON-SCREEN SOURCE: -

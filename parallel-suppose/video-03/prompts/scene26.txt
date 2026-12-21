@@ -1,0 +1,12 @@
+Scene 26 — CHAPTER 3: The First Years (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S26.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Aerial view of a muddy brown Amazon tributary winding through a patchwork of cleared land and remaining forest in eastern Amazonia, dry ochre and brown color grade, harsh sunlight, dusty haze. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+A 2024 study of Amazon rivers found that large-scale deforestation between 2001 and 2020 was linked to significant changes in the sediment in rivers in the eastern basin.
+
+KEN BURNS: slow pan right
+CLAIMS: A16
+ON-SCREEN SOURCE: Source: Earth Surface Dynamics (2024)

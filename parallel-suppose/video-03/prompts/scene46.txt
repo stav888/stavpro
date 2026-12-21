@@ -1,0 +1,12 @@
+Scene 46 — CHAPTER 5: The People (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S46.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A large hydroelectric dam with water flowing through spillways, wide river, green hills, daylight, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Then there's energy. In 2021, hydropower supplied about fifty-five percent of Brazil's electricity, according to the U.S. Energy Information Administration.
+
+KEN BURNS: slow pan left
+CLAIMS: A22
+ON-SCREEN SOURCE: Source: U.S. EIA, Brazil (2021 data)

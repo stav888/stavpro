@@ -1,0 +1,12 @@
+Scene 52 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S52.jpg
+
+EXACT PROMPT:
+Aerial view of a tropical Indonesian city neighborhood with red tiled roofs and trees, morning light, hazy sky, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+In a trial in Yogyakarta, Indonesia, published in the New England Journal of Medicine in 2021, Wolbachia deployments cut dengue cases by seventy-seven point one percent, and hospitalizations for dengue by eighty-six point two percent.
+
+KEN BURNS: slow zoom out
+CLAIMS: M25
+ON-SCREEN SOURCE: Source: Utarini et al., NEJM (2021); World Mosquito Program

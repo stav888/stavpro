@@ -1,0 +1,12 @@
+Scene 19 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S19.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Aerial view of vast green and golden farmland fields in central Brazil, geometric patterns, late afternoon light, no buildings, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+They carry Amazonian moisture to southern and central Brazil, where they support farming in major grain-growing regions.
+
+KEN BURNS: slow pan left
+CLAIMS: A6
+ON-SCREEN SOURCE: Source: Nehemy et al., PNAS (2025)

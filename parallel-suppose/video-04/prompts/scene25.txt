@@ -1,0 +1,12 @@
+Scene 25 — CHAPTER 3: The First Year (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S25.jpg
+
+EXACT PROMPT:
+A small green blunt-leaved orchid flower spike in a northern forest clearing, delicate pale green blossoms, soft light, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+There are real exceptions. A study in PNAS found that Aedes mosquitoes are effective pollinators of the blunt-leaved orchid.
+
+KEN BURNS: slow zoom in
+CLAIMS: M11
+ON-SCREEN SOURCE: Source: Lahondère et al., PNAS (2019)

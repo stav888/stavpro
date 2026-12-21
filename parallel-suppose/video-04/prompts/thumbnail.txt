@@ -1,0 +1,7 @@
+Thumbnail base art (GenerateImage, aspect_ratio 16:9, 1280x720) -> frames/thumb_bg.jpg
+Generated 2026-12-17 (Stage 3A). Asset: 8492f825c2dca6c3695177c575806beed7512f3d5c511f61303af6bf70c3b5d7.jpg
+Text is rendered locally by tools/make_thumb_v04.py (Anton, SIL OFL), not by the image model.
+Variants: thumbnail_634k.png ("634,000 / SAVED?"), thumbnail_pest.png ("NOT JUST / A PEST").
+
+EXACT PROMPT:
+Dramatic photorealistic macro photograph of a single large mosquito in sharp focus, side profile, standing on a thin reed on the LEFT third of the frame, backlit rim light, glowing deep red-orange sunset behind it over a misty wetland; the upper right half of the frame is a smooth dark dusky sky gradient with nothing in it (clean empty space for large text); bottom right corner dark, plain and uncluttered; high contrast, cinematic, rich saturated color, shallow depth of field, 16:9 YouTube thumbnail base art, no text, no letters, no logos, no watermark

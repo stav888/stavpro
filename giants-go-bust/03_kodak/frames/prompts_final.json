@@ -1,0 +1,642 @@
+[
+ {
+  "id": "S01",
+  "prompt": "File: frames/sample_hook.jpg (1920x1080)  (proposed shot S02, hook line 2: 'In nineteen seventy-five, a young Kodak engineer built the world's first portable digital camera...')\nTool: GenerateImage, aspect_ratio 16:9 -> raw 1280x720 JPEG (frames/raw/sample_hook_raw.jpg, sha256 db22bae4e0762e2ba8d8cb32ff7da985868c2b3f10a689caf40eabfa7b25168d), then Real-ESRGAN realesr-general-x4v3 on CPU (videos/02_nokia/tools/esrgan_cpu.py) x4 + Lanczos to 1920x1080, same as videos #1-2.\nCheck: no text, no logos, no faces (one dark out-of-focus silhouette shape at far left, unrecognizable); amber/teal painterly look matches Nokia sample; bottom foreground dark.\nPrompt (first try, accepted):\nCinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bulky homemade 1970s electronic camera prototype the size of a toaster, boxy metal and wood body with exposed circuit boards, a cassette tape recorder mechanism and a cluster of cylindrical batteries on its side, a small old movie-camera lens on the front, sitting on a cluttered 1970s research laboratory workbench beside loose film rolls, cassette tapes, a soldering iron and an old cathode-ray television set glowing faintly with a grainy monochrome image, warm amber desk lamp, deep teal shadows, mysterious and quietly revolutionary mood.",
+  "asset": "db22bae4e0762e2ba8d8cb32ff7da985868c2b3f10a689caf40eabfa7b25168d",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": "approved sample frame reused"
+ },
+ {
+  "id": "S02",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A heavy old vault door standing slightly ajar in darkness, a faint amber glow leaking from inside, teal shadows, secretive mood.",
+  "asset": "3648c5a03177ddc879ca12ca62320b4f857a38b996ecffc895c6b3958cd0939c",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S03",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A sleek compact silver early-2000s consumer digital camera standing upright on a mountain of plain unmarked film boxes with no lettering, the camera brightly lit, the film boxes fading into teal darkness, a lone tiny silhouetted figure seen from behind.",
+  "asset": "976dfd442c186565da71b0ae223095ad12f75940a448615c8ba661720d0af864",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S04",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closed courthouse-like stone building with tall columns at cold blue dawn, wide empty steps, a single amber lamp glowing by the entrance, somber, no inscriptions.",
+  "asset": "d206e720a7540df4283792fd0abd52b7db95d5a0e1e31c56781121126c1fbca4",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S05",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single question-mark-shaped shadow cast by a desk lamp across a dark table holding an old film canister and a small circuit board, teal background.",
+  "asset": "4c9da373d4b5d3b521b91e009f33ed769ca0b2ada65d763f1e338285e814ded9",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S06",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A snowy late-19th-century industrial city in upstate New York at dusk, brick factories along a river with a waterfall, church spires, amber window lights, teal winter sky, tiny distant figures.",
+  "asset": "dfae8bc6abef913d735cf00c420716c46babb908887a064e35070d125f469af1",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S07",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An 1880s wooden box camera with a brass lens and a winding key on top, sitting on a velvet-covered table in a Victorian studio, soft amber light, teal shadows, no markings.",
+  "asset": "48875e0f2187b18359d0035ee9b7703d9c88928726701cc3db58af7529b532d0",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S08",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An 1890s postal counter with brown paper parcels tied with string, a clerk as a silhouette behind the counter, shelves of returned parcels, amber gaslight, teal shadows, plain unprinted parcels.",
+  "asset": "2611cc48cc3607aa85aadc417a4d472758ad230843fae86fb6947dc15554aab4",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S09",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A small simple cardboard box camera from around 1900 on a sunny picnic blanket in a park, children as tiny distant silhouettes playing, warm amber afternoon, teal shade.",
+  "asset": "95db1612a5f655fe74932e67ddb994739ece2ea83c50977a0299e28deec595f1",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S10",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Glowing strips of vintage color slide film hanging to dry in a dark 1930s processing room, frames glowing in rich color, amber safelight, teal shadows.",
+  "asset": "cd531175aecbb4827ba4173223039bc59ff42ec098bcfbeea0eb237c226f9fe0",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S11",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A production line of glass bottles of photo chemicals, stacks of photographic paper and plain unmarked film boxes with no lettering moving along a factory conveyor, amber factory light, teal shadows, workers as silhouettes, no labels.",
+  "asset": "fb802a7658d1eba76339b6a36c0329c07ceddc8c4c3302f343d50c867f3276f2",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S12",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vast American landscape seen from above at golden hour, almost every rooftop and street carrying tiny glowing amber specks like a field of film cameras, a small rival cluster of greenish lights at the edge, teal sky.",
+  "asset": "280b83c443f0dff9cf34aaa6f3b594be72e0a3d24072cc8bb3367b1a9811a3eb",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S13",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A huge 1980s factory complex with dozens of brick buildings and tall chimneys at dawn, thousands of tiny silhouetted workers streaming through the gates, amber sunrise, teal sky.",
+  "asset": "a9699eb42d783ea4e5655fae18b8e9db9d393200a96506f6cf2d3c5c63575aaa",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S14",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A young silhouetted engineer seen from behind entering a 1970s corporate research laboratory with benches of oscilloscopes and circuit boards, amber fluorescent light, teal shadows.",
+  "asset": "a732c98c20d9a49fec254f01afb1a43667b44bbd9a306a253043dfff990290ec",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S15",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A close-up of a small square 1970s silicon image-sensor chip on a circuit board under a desk lamp, tiny grid of sensor elements glinting amber, teal shadows, no markings.",
+  "asset": "dce440ec74c79555c2823a001a1209ef7194fc231b798c4f1d2a256b5769914a",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S16",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A cluttered 1970s workbench covered with circuit boards, wires, a cassette recorder mechanism and batteries, a homemade electronic camera taking shape in the middle, amber lamp, teal darkness.",
+  "asset": "2b8b40e0dedcf6c0f3c1f7c1b349740ebd43bfd6f2ee68df8e771d94a77fbe93",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S17",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A lens being fitted from a small old Super Eight movie camera onto a boxy homemade electronic device, a portable cassette recorder and a row of cylindrical batteries beside it, amber desk lamp.",
+  "asset": "2e7ccbf6cb8b551bbfca6b563b4eba66a5f411c5b6c3000712ab248475a8324a",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S18",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A heavy boxy homemade electronic camera sitting on an old mechanical weighing scale on a workbench, amber light, teal shadows, no numbers or markings on the scale.",
+  "asset": "73a2fdedeaeb4e521d738ffc5aabb8a3b6169cb36bde97505c851f772b62bcc9",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S19",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An old cathode-ray television set in a dark room displaying a coarse grainy black-and-white image made of large visible pixels, a cassette playback unit beside it, amber lamp, teal darkness.",
+  "asset": "3847e4f9c6187f04c42aaf53e4ec128ba0198cc0825e0879710c7d5436d93431",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S20",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A 1970s wood-panelled corporate conference room, a silhouetted engineer seen from behind presenting a boxy homemade camera to a row of silhouetted executives seated around a long table, amber ceiling lights, teal shadows.",
+  "asset": "0a2d579f61da665eec96b87e384af26b4e1ba41859f785f7456b8f2578b32397",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S21",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Silhouetted executives in 1970s suits seen from behind, arms crossed, facing a boxy homemade electronic camera on the conference table, skeptical posture, amber light, teal shadows.",
+  "asset": "98257540d987d7bc1b8bb088a1dd8f6223058599864318f0ebd51977e463b0c7",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S22",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long road stretching into the distance toward a glowing horizon, with small milestone-like stones along it (blank, no markings), a silhouetted engineer pointing far ahead, symbolizing a prediction of fifteen to twenty years, amber sunrise, teal sky.",
+  "asset": "10170499a046244179e8e032ccbee8da6107984de1173d14c900b4c244e071a6",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S23",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A patent document-like sheet with only abstract line drawings of a camera mechanism and no readable writing, lying in an open drawer of a filing cabinet, amber lamp, teal shadows.",
+  "asset": "e178aaf8b1290b980d7e88947fd6473e6c70c0f4b39554e052847a224b0fe24f",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S24",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A boxy homemade electronic camera locked inside a glass display case in a dark archive room, a chain across the case, amber spotlight, teal shadows.",
+  "asset": "a6c7e7acafef40dbd2a38abcabefaf80c7c7dd0b25af4b9509862f6e5f6850e8",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S25",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Tall stacks of plain unmarked film boxes with no lettering and rolls of photographic paper filling a giant warehouse, a crude boxy 1970s homemade electronic prototype with exposed circuit boards and a cassette tape deck dwarfed in the foreground, amber light, teal shadows.",
+  "asset": "a43fdf1bce48278cba95d210e80a3f0de5db1b22fc7fb34b8c160096154faa4d",
+  "reworded": true,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S26",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A boxy homemade electronic camera buried under a pile of plain unmarked film boxes with no lettering in a dark storeroom, only its lens peeking out, amber light, teal shadows.",
+  "asset": "08d536ad191539facc96687f535b868c84053db893d8f8dc2d6db4fa37ac1470",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S27",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A magnifying glass hovering over an old photograph and a small circuit board on a desk, investigative mood, amber lamp, teal shadows, no writing.",
+  "asset": "74199149a653a361ff37832aaf49761f0b322069b1f4ee1ace279d97e3e40631",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S28",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A crude boxy electronic prototype on one side of a table and a polished modern-looking camera on the other, a long road stretching between them into the distance, amber sunrise, teal sky.",
+  "asset": "ba55b83aaed44d77f9a54e6629e4892e62e1615707534fb4695baf76cc5bd4af",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S29",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted engineer working late at a lab bench on circuit boards and small memory cartridges, 1980s computer parts around, amber lamp, teal shadows, no screens with text.",
+  "asset": "ecf59f837c64d1475bf1264f6edef36de5b2aad81463564de284dcecb0709585",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S30",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bulky late-1980s prototype digital camera body with a thick coiled cable running to a large beige external electronics box, on a cluttered 1980s lab bench with a beige computer terminal, amber light, teal shadows, no modern devices.",
+  "asset": "dde8e90cd4e6f1763f1592e98a113712410e6006600ef515ef387df8deef2cd0",
+  "reworded": true,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S31",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Silhouetted marketing executives in suits seen from behind walking away from a digital camera prototype left alone on a conference table, amber light, teal shadows.",
+  "asset": "2f33e942049d3183a6eb3d26c275d1670fe4e7bdb63459ca352681320b4be8ac",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S32",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A sleek professional digital camera sitting alone in a dark storage cabinet, door half closed, a single amber light on it, teal darkness, forgotten.",
+  "asset": "f7961bce3b972922d0135a89bc8942210527e7c07bc3acbc39423dbf76dc79f6",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S33",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bulky early-1990s professional digital camera built onto the body of a 35mm single-lens reflex camera, connected by a thick cable to a portable digital storage unit, on a press photographer's desk, amber light, teal shadows, no logos.",
+  "asset": "6f7a8a7ebccb967e9588fa185a7f3dc8210e7cea373466b81eafb4c1e977df1f",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S34",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted press photographer seen from behind with a bulky professional digital camera rig and shoulder bag in a 1990s stadium tunnel, amber lights, teal shadows.",
+  "asset": "b213dd96e6069bd5ef8f60ba076e10f88a9f461acd7bf8158d666e967adb04ca",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S35",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long glowing amber timeline stretching across a dark teal plain from a boxy 1970s prototype on the left to a professional digital camera on the right, tiny silhouetted figure walking along it.",
+  "asset": "ac2bfa06afd4d47d72b4ec95c8a916bd777f86e72e38ff18818f4fd7c2416686",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S36",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted businessman seen from behind stepping into a grand corporate boardroom for the first time, long table, city skyline at dusk through tall windows, amber light, teal shadows.",
+  "asset": "b8226da9c4ee38d077272b14b370b2dc417380c482bb49d70621b3b3e43744ca",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S37",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Rows of modern digital cameras on store shelves glowing amber, with a stream of glowing coins flowing from them into an old vault, amber and teal, no labels.",
+  "asset": "291ea0df083ebe8e6efd43ccb65a57115ed2e5ca75f17808ef2e3b8c004fd85a",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S38",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A towering stack of gold coins and glowing amber bars in a vault, a silhouetted figure standing proudly beside it, rich warm light, teal shadows, no numbers.",
+  "asset": "f1b50f993d4bd37ff72882071e4f8a752f6ec22f21e5b1572f549ada8227ce62",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S39",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A large Olympic-style stadium at night in 1984 Los Angeles, floodlights blazing amber, a green-tinted rival flag-like banner with no symbols waving, teal sky, crowd as silhouettes.",
+  "asset": "2e92f4fbd594593dd76167e9553ff4bce20dd334d98d941b00906d5013179421",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S40",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two rival walls of film boxes facing each other across a supermarket aisle, one wall yellow, the other green, price-war tension, amber lights, teal shadows, no labels or prices.",
+  "asset": "7ddd0473da379399c69a77707e038b7bb8e542223be5be25a420fcf0382694bb",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S41",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A pile of gold coins shrinking rapidly on a table, a few coins rolling off the edge into darkness, amber light, teal shadows.",
+  "asset": "ae0795e0c69a73dfb32f67ce7b918d471d5ab26cbfd8c9d8c7e430d4dfd1a7b6",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S42",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Long rolls of photographic film unspooling and slipping off the edge of a factory table into a dark teal void, amber light, melancholic.",
+  "asset": "1d686d7fdea8cbc2e80631681a74b240f6cc43a611d07ef7d08f2a1f78d54364",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S43",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of compact early-2000s silver digital cameras lined up on a bright display counter, amber spotlights, teal background, no logos.",
+  "asset": "76ec9928184d731252057ca1ab99547b6ec428c60be2a86850120f141642b57c",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S44",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A compact digital camera sitting in a small printer docking station printing a photo, family photos scattered around, warm home interior, amber light, teal shadows, no logos.",
+  "asset": "edeff0cd7d1e5743241ead420b669f8a59c2204b97a454faf264451cfa38a16f",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S45",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A podium on a stage with a single compact digital camera on the top step glowing gold, rival cameras on lower steps, crowd as silhouettes, amber spotlight, teal darkness.",
+  "asset": "7b296ec5b6b35276fb729ff18b0f0cac61732b9735f8a2716e6de7017bccceac",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S46",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: The same gold-lit podium seen from behind, the winning camera's glow beginning to flicker, long shadows stretching across the stage, amber and teal.",
+  "asset": "ea04189ce2a5c2d4cd827bbd4419c6880f676bce9421f82188de304d5fe7e06d",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S47",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An open, empty antique cash register drawer on a store counter beside a single compact silver digital camera, amber light, teal shadows, no numbers or writing.",
+  "asset": "ad2ddac25388a972a01ca0dc654e03528502b04bfe2b80882ebc42a840efb6a0",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S48",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A clearance bin overflowing with unsold digital cameras in a dim store, a few cameras marked only by blank red discount stickers with no writing, amber light, teal shadows.",
+  "asset": "141dbeac7eac66c50a3c2713d7d9c8b9ca763f26e2cf3aef955b310dfa243000",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S49",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A shrinking island made of stacked plain film boxes in a rising dark teal sea, amber evening light, a lone silhouetted figure standing on top, no labels.",
+  "asset": "63487d05fdf7bddc384c1b3e1ad900c7d054a9c22a74af7c2f331b772e621454",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S50",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A narrow stone bridge guarded by only two stone towers over a deep valley, a silhouetted traveler crossing, symbolizing high barriers to entry, amber sunset, teal mist.",
+  "asset": "7e986f7217efce9dbfdae029ad0f3ac6629bca8c061f61bd6a437826d77a1ca0",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S51",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A table covered with loose electronic building blocks, sensors, lenses and chips, a pair of hands in silhouette assembling a camera from them, amber lamp, teal shadows.",
+  "asset": "5bcfe33eb699a52d677bc4d898adc0abd3b8cf66d8ade7e41b6377d6676a8f7c",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S52",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wide open plain with dozens of roads converging, many small workshops assembling cameras from loose electronic parts, tiny silhouetted workers, amber dawn, teal sky.",
+  "asset": "9594d59c55822240f6f9b157ed3258b9967e109c1cbdc2414e7aaa4bcad60c44",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S53",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A staircase of glowing steps descending into teal darkness, a camera silhouette sliding down, amber light fading.",
+  "asset": "fc3a5b85275cb1175c12793aad5677d7a74e40f4d1ae59d3fbdd3421948670d9",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S54",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A crowd of silhouetted people holding up glowing phone screens to photograph a sunset, phones generic and unmarked, amber sky, teal shadows.",
+  "asset": "c20e9159e841b05e88213213b2b69a60231c5c613910c7041afeb1f975a47605",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S55",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted executive seen from behind standing at a tall office window overlooking a snowy industrial city at dawn, amber sunrise, teal sky.",
+  "asset": "eaad7911c5888868a0838f052408d50583f38f27b4607d592eac3bba80f18c09",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S56",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An abandoned film factory with broken windows and closed gates in winter, empty parking lot, amber light from a single lamp, teal snow, melancholic.",
+  "asset": "8972b029b73e710e18b013b9cb148c019650267a3377cac601adce6f38e8a447",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S57",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single old plain unmarked box of color slide film lying on a dusty shelf in a dim archive, a shaft of amber light, teal shadows, no labels.",
+  "asset": "2355eae96154e6f0a7e34db9c8d36dfd2478488b2fcbd3fe57ec1e8fa37c0bf4",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S58",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of home inkjet printers on a factory line, ink cartridges stacked beside them, amber factory light, teal shadows, no logos.",
+  "asset": "c06b9ea91d4b991088b7289badf1f8b99a21a84e0fd20b9a73757bf45082e5c1",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S59",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Silhouetted businesspeople shaking hands in front of a hospital imaging room with an X-ray light box glowing teal, amber corridor light, no writing.",
+  "asset": "f648bbf70f4a290df7dbf0e05c0d47133446092211729d7c199e03485695a1ab",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S60",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An hourglass filled with glowing golden sand running low, standing on a dark desk beside stacks of paper, amber light, teal shadows.",
+  "asset": "9ac1244d968d6b0f4aa08b633224d722356eefacf92e036bbb0986fd9415c1d0",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S61",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dark corporate headquarters tower before dawn in winter, only a few windows lit amber, snow falling, teal sky, cold and quiet.",
+  "asset": "588cb97ea3daf70d541dc01bd0caec62ad0d23d427cdb8d60b16460db2b51887",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S62",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long dim corridor in a corporate office with closed doors and stacked cardboard boxes, a lone silhouetted figure walking away, amber light, teal shadows.",
+  "asset": "e49eba7e32e5a3b55844c622e06d3c8fd6187ed13f23b2aa517d6ea7b1fc54c3",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S63",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A balance scale tipped heavily to one side by stacks of paper documents, amber light, teal shadows, no writing.",
+  "asset": "e0da859ba4cc3c83aeb13172098aff6e0a44160da0e791af78471b332a7a0e04",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S64",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Glowing circuit-like patent drawings represented as abstract luminous diagrams floating above a table where silhouetted executives bid with raised hands, amber light, teal shadows, no text.",
+  "asset": "e4a5424d3eaffe46bb24bf08f3a3bd1e1fe044cbbbf805d2c887abe8f47dd7d4",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S65",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Shelves of discontinued digital cameras, small pocket video cameras, digital picture frames and inkjet printers covered with dust sheets in a dark warehouse, amber light, teal shadows.",
+  "asset": "1cc30b4615ccc7ddb60f94e675609832f9e8a8b8d347ba0f03dcd9fd82903284",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S66",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modern office lobby at dawn with glass walls, a silhouetted figure walking in toward the light, amber sunrise, teal shadows, a new beginning, no signs.",
+  "asset": "58bdbec1fe2e617fb994570a15a7271780227a3dfafa908fce3eda91bef99626",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S67",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A buried boxy 1970s prototype camera being uncovered from sand by a shaft of light, revealing it intact, amber light, teal shadows.",
+  "asset": "76ea3fa210ee282459bcd236466a89e2855e44907374bd1bf9e449a3825c2d36",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S68",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted executive looking through a telescope toward a distant digital horizon, while behind him shelves of film stretch away, amber light, teal shadows.",
+  "asset": "f9d354ab813356b0fda459bb4472099d89a1710bc18b66311db945dea47884e2",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S69",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A lone golden vault with a heavy open door on a high rocky hill, its warm glow slowly fading into dusk, a crowded busy plain far below, teal sky, no numbers.",
+  "asset": "47492a2bbcbce0ea8d828a85156990e70cbb183fa6ca1aa509377e4ddee88f79",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S70",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A crowd of silhouetted shoppers choosing among many generic digital cameras in a busy electronics store, then glowing phone screens appearing in their hands, amber lights, teal shadows.",
+  "asset": "79e9785b478b928620f97b817897f300aa81bead774fde283ec3309aa1dbd159",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S71",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Streams of glowing coins flowing from many generic digital cameras into an old vault, amber and teal, ironic mood.",
+  "asset": "b56d379111e48fe86b4a46bdc4327d7aa09e1d200d13d5a2c7058a0c5795b6ab",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S72",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A strip of cinema film running through an old film projector, beam of amber light cutting through a dark theater, teal shadows.",
+  "asset": "1ac31fad7e3b2beab74faa7d6ceb977356056851f8fcb464b8affb8c1151d408",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S73",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A film set on a Hollywood soundstage with a large film camera on a dolly, crew as silhouettes, amber spotlights, teal shadows, no logos.",
+  "asset": "259e37d457183d874d2ff1e367be9e50090f049938e2bf57abba5a56f9c9637c",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S74",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Young hobbyist photographers as silhouettes seen from behind holding vintage film cameras in a sunlit city street, warm amber light, teal shadows, revival mood.",
+  "asset": "95a9fb2d1b309c55a8810025fb2c87c151f8678fc17e55ffaa19ab1d4c9186ca",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S75",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Rolls of fresh consumer film on a factory coating machine in a darkroom lit by dim amber safelight, teal shadows, no labels.",
+  "asset": "8ee563f0991d1c96924c01e1582c40df32554ea96dfd662a227287f2d1d76cac",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S76",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modest small stack of coins on a dark desk beside a single roll of film, warm amber lamp, teal shadows, humble mood, no numbers.",
+  "asset": "8bac0b557f178a62058e6fe10cbd02052b138603e14d3236b7eef76246a4f93f",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S77",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modest modern factory building at dusk with warm amber windows, smaller than the huge old complex reflected faintly in a puddle in front, teal sky.",
+  "asset": "5efd9aa9d50078ec21fd1277f928c848c7b95c126f928e3fa10ab274f17e04e7",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S78",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A calm wide landscape of a lake at golden hour with a lone tree, a strip of film unrolling into the sky like a ribbon of light, quiet strong ending feeling.",
+  "asset": "c3a01e6eab39f403ad4d29a9d4f1d6a7a5f154b62e67ceaeb472cd5d06da564d",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S79",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wooden shelf holding a row of old cameras from different eras, from a 19th-century wooden box camera to a 1970s cartridge camera to an early-2000s compact digital camera, warm amber light, teal shadows, no logos.",
+  "asset": "512691c5066acf59dad1a4a43a5311fe16003a4f0084634b857a51fc61848557",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ },
+ {
+  "id": "S80",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closing shot of a silhouetted figure walking along a lakeside path at twilight toward a glowing amber horizon, teal sky, gentle outro mood.",
+  "asset": "9beece7a06af3713d83bb9d332ef74c451986b8b793539e155a4b8c08f1972a8",
+  "reworded": false,
+  "generator": "GenerateImage (Grok), 16:9",
+  "note": ""
+ }
+]

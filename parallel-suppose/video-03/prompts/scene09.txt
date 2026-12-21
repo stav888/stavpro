@@ -1,0 +1,12 @@
+Scene 09 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S09.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+An empty bare branch against a pale sky where a rainforest canopy used to be, a few dry leaves, quiet and still, pale washed-out color grade, faded greens and grey sky. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+On day one, the animals that depend on the canopy, the treetops, the shade and the fruit, would lose their home. The shade is gone too. Sunlight hits the forest floor, and the bare ground begins to heat up.
+
+KEN BURNS: slow pan right
+CLAIMS: -
+ON-SCREEN SOURCE: -

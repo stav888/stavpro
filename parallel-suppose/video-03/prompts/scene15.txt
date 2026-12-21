@@ -1,0 +1,12 @@
+Scene 15 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S15.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A towering rain cloud building over a winding Amazon river, dark base, bright top, forest below, dark stormy grade, heavy grey clouds. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+That moisture primes a natural atmospheric pump, helping to start the persistent rains of the wet season.
+
+KEN BURNS: slow zoom in
+CLAIMS: A2
+ON-SCREEN SOURCE: Source: NASA Earth Observatory, The Amazon Makes its Own Wet Season (2017)

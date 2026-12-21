@@ -1,0 +1,12 @@
+Scene 04 — 0: Intro (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S04.jpg
+
+EXACT PROMPT:
+A mosquito feeding on the nectar of a small wildflower at dusk, delicate wings catching warm light, soft bokeh background, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+But they are also food, they visit flowers, and they shape life in the far north.
+
+KEN BURNS: slow pan left to right
+CLAIMS: -
+ON-SCREEN SOURCE: -

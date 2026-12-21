@@ -1,0 +1,12 @@
+Scene 44 — CHAPTER 5: The People (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S44.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A wooden canoe on a calm Amazon river near the forest edge, fishing nets, seen from behind at a distance, morning mist, soft misty morning light, muted emerald and silver tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Indigenous peoples and local communities rely on the forest and rivers for food, materials and traditional medicines.
+
+KEN BURNS: slow push in
+CLAIMS: A14
+ON-SCREEN SOURCE: Source: WWF, The Amazon

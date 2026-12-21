@@ -1,0 +1,12 @@
+Scene 55 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a pocket of healthy, colorful coral surrounded by paler reef, warm light falling on the healthy patch, soft warm hopeful light, gentle turquoise and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+There is some hope in the data. NOAA says that even during the fourth global event, not all reef areas bleached, even when exposed to high temperatures. Scientists are studying those places to learn what helps corals resist.
+
+KEN BURNS: slow zoom in on the healthy patch
+CLAIMS: C26
+ON-SCREEN SOURCE: -

@@ -1,0 +1,12 @@
+Scene 31 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Ocean swell breaking in white foam on an outer reef crest, a calm turquoise lagoon behind it, seen from a low boat, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Coral reefs are natural barriers against waves, storms and floods.
+
+KEN BURNS: slow zoom in on the break
+CLAIMS: C11
+ON-SCREEN SOURCE: -

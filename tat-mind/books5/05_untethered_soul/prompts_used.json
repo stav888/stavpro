@@ -1,0 +1,135 @@
+[
+ {
+  "scene": 1,
+  "image_file": "scenes/s01.jpg",
+  "clip_file": "clips/c01.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": null,
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short wavy black hair, wearing a soft teal hoodie and grey trousers, calm expression. Scene: The young man sits cross-legged in a dim cozy room, a tiny glowing cartoon-like figure of a chattering little talking shadow sitting on his shoulder whispering in his ear, swirling speech ribbons around his head, golden lamp light."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s01.jpg",
+   "prompt": "The tiny figure's mouth moves as it whispers; ribbons swirl slowly; lamp light flickers. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 2,
+  "image_file": "scenes/s02.jpg",
+  "clip_file": "clips/c02.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: short wavy black hair, soft teal hoodie, grey trousers, calm expression as the reference image). Scene: A cutaway of a small house: the young man calmly sits in an armchair downstairs while an animated noisy roommate shadow figure paces upstairs commenting, many speech ribbons floating through the ceiling."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s02.jpg",
+   "prompt": "The shadow figure paces upstairs; ribbons drift through the air; the young man blinks. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 3,
+  "image_file": "scenes/s03.jpg",
+  "clip_file": "clips/c03.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: short wavy black hair, soft teal hoodie, grey trousers, calm expression as the reference image). Scene: Close view of the young man with his hand cupped behind his ear listening, ribbons of voice flowing past, and behind him a large glowing circle of clear light representing awareness."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s03.jpg",
+   "prompt": "Voice-ribbons flow past; the large circle of light pulses softly behind him. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 4,
+  "image_file": "scenes/s04.jpg",
+  "clip_file": "clips/c04.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: short wavy black hair, soft teal hoodie, grey trousers, calm expression as the reference image). Scene: The young man is tangled in a big storm of thought-swirls of fear and judgment drawn as dark ribbons and lightning, eyes wide, being dragged along a stormy sea in a tiny boat."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s04.jpg",
+   "prompt": "Storm ribbons swirl; the little boat rocks on the waves; lightning flickers softly. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 5,
+  "image_file": "scenes/s05.jpg",
+  "clip_file": "clips/c05.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "sample_frame.png",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man: short wavy black hair, soft teal hoodie, grey trousers, calm expression as the reference image). Scene: The young man sits peacefully on a rock on a calm beach at dusk watching waves of colorful thought-ribbons pass in front of him without touching him, a quiet glow around his body."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s05.jpg",
+   "prompt": "Waves of ribbons flow gently past; his hoodie moves slightly in the breeze; glow pulses. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 6,
+  "image_file": "scenes/s06.jpg",
+  "clip_file": "clips/c06.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "scenes/s05.jpg",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man as the reference image: short wavy black hair, soft teal hoodie, grey trousers, calm expression). He is completely alone, no creature, no little figure on his shoulder. Scene: The young man sitting in a sunlit open meadow, a glowing knot of tangled golden-brown energy in his chest loosening into free-flowing light ribbons rising upward into the sky, smiling with eyes closed, shoulders relaxed."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s06.jpg",
+   "prompt": "The knot slowly unravels into rising ribbons of light; his shoulders relax. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ },
+ {
+  "scene": 7,
+  "image_file": "scenes/s07.jpg",
+  "clip_file": "clips/c07.mp4",
+  "generate_image": {
+   "tool": "built-in GenerateImage",
+   "aspect_ratio": "9:16",
+   "reference_image": "scenes/s05.jpg",
+   "prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (same young man as the reference image: short wavy black hair, soft teal hoodie, grey trousers, calm expression). He is completely alone, no creature, no little figure on his shoulder. Scene: The young man sits on a high mountain peak above the clouds at golden sunrise, deeply calm, the whole sky glowing, life flowing around him like rivers of light."
+  },
+  "generate_video": {
+   "tool": "built-in GenerateVideo",
+   "duration_s": 3,
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "image_path": "scenes/s07.jpg",
+   "prompt": "Clouds roll slowly below; light rivers flow around him; sunrise glow brightens gently. Gentle motion only, static locked-off camera, no zoom, no camera movement, no scene change, no text."
+  }
+ }
+]

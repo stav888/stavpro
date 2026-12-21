@@ -1,0 +1,12 @@
+Scene 18 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a small arc-eyed hawkfish, reddish-brown with a pale ring behind the eye, perched on a branching coral head, macro, warm golden underwater color grade with turquoise blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+One was the arc-eyed hawkfish, which lives closely with coral heads.
+
+KEN BURNS: slow zoom in
+CLAIMS: C7
+ON-SCREEN SOURCE: -

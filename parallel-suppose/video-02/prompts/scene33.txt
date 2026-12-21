@@ -1,0 +1,12 @@
+Scene 33 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+A small coastal town of low houses on a tropical island seen from the water, close to the shoreline, distant view, no readable signs, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+The same study estimated that a hundred million or more people may receive risk reduction benefits from reefs, or bear the costs of protection if reefs are degraded.
+
+KEN BURNS: slow pan right
+CLAIMS: C12
+ON-SCREEN SOURCE: Source: Ferrario et al., Nature Communications (2014)

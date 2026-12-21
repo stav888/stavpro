@@ -1,0 +1,12 @@
+Scene 49 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a real-looking reef with healthy colorful colonies on one side gradually turning into bleached white colonies on the other side, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So here's the twist. Nobody needs a switch to lose coral reefs. In slow motion, the pressure is already here.
+
+KEN BURNS: slow pan right
+CLAIMS: -
+ON-SCREEN SOURCE: -

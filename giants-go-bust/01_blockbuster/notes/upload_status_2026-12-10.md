@@ -1,0 +1,13 @@
+# Blockbuster upload status (10 Dec 2026)
+- 10:42 IST (08:42Z): uploaded via Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO, account youtube_geon-center (verified first: channel Giants Go Bust @giants_go_bust, UCxdE6OnN2tdj81rQg-xKCtA, 0 videos before).
+- Video ID: maNX8RZ3vcs  https://www.youtube.com/watch?v=maNX8RZ3vcs  (Studio: https://studio.youtube.com/video/maNX8RZ3vcs/edit)
+- Source file: final/upload/blockbuster_upload.mp4 (184 MB) via catbox -> Composio sandbox -> upload_local_file s3key. Single upload only.
+- Set at upload: title, description, 17 tags, category 27, privacy private.
+- Thumbnail copy hosted at https://files.catbox.moe/rkh25z.jpg (final/thumbnail.jpg).
+- 10:43 IST: processingStatus=succeeded, uploadStatus=processed, duration PT8M46S, madeForKids=false.
+- 10:43 IST: COMPOSIO_PROXY_EXECUTE (youtube, PUT videos?part=status; proxy resolved to Giants Go Bust, verified by channels?mine) -> API returned privacyStatus=private, publishAt=2026-12-19T16:47:00Z (= 18:47 IST), selfDeclaredMadeForKids=false, containsSyntheticMedia=true. SET OK.
+- Thumbnail: NOT set. YOUTUBE_UPDATE_THUMBNAIL: catbox URL timed out from Composio; with Composio-hosted URL got 403 "channel not verified" (needs phone verification at youtube.com/verify by StavKing). Thumbnail file: final/thumbnail.jpg.
+- Captions (build/subs.srt): not set; no Composio tool for caption upload used. Add in Studio.
+- End screen: Studio only.
+- 10:47 IST check 1 (~5 min after upload): video exists in channel list; processingStatus=succeeded; private; publishAt=2026-12-19T16:47:00Z; madeForKids=false. (GET_VIDEO_DETAILS_BATCH status does not echo containsSyntheticMedia; it was echoed by the PUT response.)
+- 10:55 IST check 2 (~13 min after upload): video still exists, processingStatus=succeeded, uploadStatus=processed, private, publishAt=2026-12-19T16:47:00Z, hasCustomThumbnail=false, caption=false. Channel statistics videoCount still 0 (private videos are not counted). Not deleted.

@@ -1,0 +1,12 @@
+Scene 43 — CHAPTER 6: The Long View (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Very high aerial view of a vast barrier reef system: intricate turquoise reef patterns in deep blue ocean, bright natural daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Now zoom out, far beyond human history.
+
+KEN BURNS: slow zoom out
+CLAIMS: -
+ON-SCREEN SOURCE: -

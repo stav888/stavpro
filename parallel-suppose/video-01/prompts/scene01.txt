@@ -1,0 +1,10 @@
+Scene 01 — sample frame (GenerateImage, aspect_ratio 16:9, generated at 1280x720, upscaled to 1920x1080 with Lanczos)
+Date: 2026-12-09 (Israel time). One generation; no regeneration needed.
+
+EXACT PROMPT:
+Photorealistic cinematic still, 16:9 widescreen. A quiet suburban backyard garden at nine in the morning, soft golden morning sunlight with light haze. In the center-left third of the frame, a honeybee hovers frozen mid-air just above a bright yellow daisy-like flower: anatomically correct honeybee with amber-and-black striped fuzzy abdomen, translucent veined wings in a natural flight position, two antennae, six legs, large dark compound eyes. The bee is sharply in focus; the flowers in the foreground and the hazy rooftops behind are softly blurred with creamy bokeh. Composition leaves open, darker-toned negative space in the lower third for subtitles and in the upper right for a title. Warm golden-hour color grade, natural light, shallow depth of field, rich fine detail, 35mm documentary film look. No text, no captions, no logos, no watermark, no extra insects.
+
+NARRATION FOR THIS SCENE:
+Would you celebrate if every insect on Earth vanished overnight? It's nine o'clock on a quiet Monday morning. In a single instant, every insect on Earth dies.
+
+KEN BURNS: slow zoom in toward the bee, 100% -> 118%, ~8s preview / ~12s in full video.

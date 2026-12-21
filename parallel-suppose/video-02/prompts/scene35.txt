@@ -1,0 +1,12 @@
+Scene 35 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Aerial view of a low island chain with coastal houses, turquoise shallows and a reef line, like the Florida Keys, calm day, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+In the United States, NOAA says, coral reefs prevent about one point eight billion dollars in coastal flood damage every year.
+
+KEN BURNS: slow pan left
+CLAIMS: C13
+ON-SCREEN SOURCE: Source: NOAA Ocean Service, Why are coral reefs important?

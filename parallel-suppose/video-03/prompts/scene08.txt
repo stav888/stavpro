@@ -1,0 +1,12 @@
+Scene 08 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S08.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+A colorful scarlet macaw perched on a branch in the rainforest canopy, lush green leaves, soft light, warm golden-hour cinematic color grade, deep emerald greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+WWF says about one in ten known species on Earth lives in the Amazon biome.
+
+KEN BURNS: slow zoom in
+CLAIMS: A9
+ON-SCREEN SOURCE: Source: WWF, The Amazon

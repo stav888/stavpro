@@ -1,0 +1,69 @@
+{
+ "book": "Psycho-Cybernetics",
+ "author": "Maxwell Maltz",
+ "style": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos.",
+ "protagonist": "a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers",
+ "captions": [
+  "Your self-image sets your limits",
+  "The mind seeks its goal",
+  "Rewrite the picture"
+ ],
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: self-image sets limits",
+   "narration_paragraph": "hook",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: The young woman stands in front of a tall mirror in a warm-lit room; her reflection is smaller and hunched with a heavy grey cloud above it, while she herself stands tall; a thin glowing line marks a low ceiling over her reflection.",
+   "animation_prompt": "Her reflection subtly fidgets and shrinks while the grey cloud drifts slowly; light flickers in the mirror. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 2,
+   "name": "Surgeon's workshop",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: A kind surgeon with round glasses and white coat in a 1950s study, handing a hand mirror to a patient; vintage wooden desk, warm lamp, sketches pinned on the wall without any text.",
+   "animation_prompt": "He gently offers the mirror; the lamp light glows and dust floats in the beam. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 3,
+   "name": "Same person in the mirror",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: Close view of a hand mirror showing a face that looks unsure and sad, while a soft golden outline of a confident person is faint beside it, unreachable.",
+   "animation_prompt": "The faint golden outline flickers and fades in and out; mirror glints. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 4,
+   "name": "Goal-seeking mind",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: A friendly whimsical steam-punk compass-like brain machine of brass gears glowing warm, steering a little paper boat on a small sea toward a lit lighthouse, young woman watching from the shore.",
+   "animation_prompt": "Gears turn slowly; the paper boat bobs on gentle waves toward the lighthouse; lighthouse beam sweeps. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 5,
+   "name": "Imagined feels real",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: The young woman sits with eyes closed in an armchair, a vivid glowing scene of herself on a stage applauded by a crowd shown inside a thought-bubble above her, as warm and vivid as the room itself.",
+   "animation_prompt": "The thought-bubble scene glows and gently shifts; tiny hands clap softly; her chest rises gently. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 6,
+   "name": "Failure script",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: The young woman walks along a path of cracked stones, a dark shadow of a smaller self trailing her and pushing her towards a puddle, grey clouds, but a sliver of golden light far ahead.",
+   "animation_prompt": "Shadow stretches and sways; clouds roll slowly; the golden sliver glimmers. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 7,
+   "name": "Rewrite the picture",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: The young woman paints a new self-portrait on an easel, showing herself tall, radiant and confident in golden light, paintbrush in hand, old grey sketch crumpled on the floor.",
+   "animation_prompt": "Her brush moves gently across the canvas; the painted figure glows brighter; paper curls slightly on the floor. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 8,
+   "name": "Limits move",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young woman with a chestnut bob haircut, freckles, wearing a mustard-yellow cardigan over a white blouse and dark blue trousers. Scene: The young woman stands on a hilltop at golden hour pushing a glowing horizon line upward with her hands like a ceiling lifting, birds flying free, warm light flooding the valley.",
+   "animation_prompt": "The glowing line lifts slowly upward; birds fly across; her hair and cardigan sway. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  }
+ ]
+}

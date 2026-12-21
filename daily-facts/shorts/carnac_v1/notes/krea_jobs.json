@@ -1,0 +1,33 @@
+{
+  "model": "krea/krea-2/medium-turbo",
+  "lora": {
+    "id": "vwfhk77u8",
+    "strength": 0.85
+  },
+  "size": "768x1376",
+  "units_per_image": 2,
+  "img01": "f3c96c21-914b-48bb-9255-edaa6b208f77",
+  "img02": "c6154894-026c-46bc-9b2f-d2b6e54f9e7a",
+  "img03": "603caa54-6efb-4b4a-af76-78a5da4b13c5",
+  "img04": "de2d68ce-288c-4249-bffd-c58685821f10",
+  "img05": "3547f0c0-af5c-40e4-9317-147ae7f11f6b",
+  "img06": "17573228-6b60-4014-a6ea-6942d655af7c",
+  "img07": "225e77fc-a977-410a-9202-90c288e9f682",
+  "img08": "3bb1637c-7f66-4929-9097-9f127496387f",
+  "img09": "c1d955a7-6390-4870-975c-17a47154a1ed",
+  "img10": "3bac2ce8-536b-4cd4-a6ea-7a59fefa6dad",
+  "retries": [
+    {
+      "scene": "img02",
+      "replaced_job": "64bda017-5d6d-4634-ab07-8d648aa78976",
+      "new_job": "93576a65-e820-4180-a594-e9be76e4a825"
+    },
+    {
+      "scene": "img02",
+      "replaced_job": "93576a65-e820-4180-a594-e9be76e4a825",
+      "new_job": "c6154894-026c-46bc-9b2f-d2b6e54f9e7a"
+    }
+  ],
+  "note": "img02 v1 and v2 showed metal-looking axes/picks, which contradicts line 2; v3 has empty hands and is used.",
+  "batches": "5 + 5 with Promise.allSettled"
+}

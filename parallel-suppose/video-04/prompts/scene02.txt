@@ -1,0 +1,12 @@
+Scene 02 — 0: Intro (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S02.jpg
+
+EXACT PROMPT:
+A calm wetland pond at blue hour, still water reflecting a fading orange sky, reeds along the banks, thin mist, peaceful and empty, deep blue night grade with soft warm lights. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Imagine a summer evening with no whine and no bites.
+
+KEN BURNS: slow push in across the water
+CLAIMS: -
+ON-SCREEN SOURCE: -

@@ -1,0 +1,12 @@
+Scene 54 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a large field of pale table corals with fading colors, somber mood, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Looking ahead, the Intergovernmental Panel on Climate Change reported in 2018 that the majority, seventy to ninety percent, of today's warm-water coral reefs are projected to disappear even if global warming is held to one and a half degrees. These are projections, not certainties.
+
+KEN BURNS: slow zoom out
+CLAIMS: C25
+ON-SCREEN SOURCE: Source: IPCC Special Report on 1.5 degrees C (2018). Projection

@@ -1,0 +1,12 @@
+Scene 16 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: wide view of a degraded reef with patches of leafy green macroalgae over dead coral, cold desaturated grey-green color grade, murky water, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+At Jarvis, surveys in 2016 showed very high coral mortality. And by 2017, the cover of larger algae had grown by about as much as the coral cover lost in 2016.
+
+KEN BURNS: slow pan right
+CLAIMS: C6
+ON-SCREEN SOURCE: Source: NOAA Fisheries (2017)

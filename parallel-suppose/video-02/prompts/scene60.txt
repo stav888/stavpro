@@ -1,0 +1,12 @@
+Scene 60 — CHAPTER 8: What Now? (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+High aerial view of a tranquil turquoise lagoon with scattered reef patches, lots of open space, bright natural daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Tell me in the comments which what-if we should break down next. And thanks for watching.
+
+KEN BURNS: slow zoom out
+CLAIMS: -
+ON-SCREEN SOURCE: -

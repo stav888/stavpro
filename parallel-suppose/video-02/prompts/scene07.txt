@@ -1,0 +1,12 @@
+Scene 07 — CHAPTER 1: The First Day (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: extreme macro of golden-brown coral tissue with tiny speckled dots of color, soft light, abstract but realistic, warm golden underwater color grade with turquoise blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Most of them host microscopic algae, called zooxanthellae, inside their tissues. It's a partnership.
+
+KEN BURNS: slow zoom in
+CLAIMS: C2
+ON-SCREEN SOURCE: -

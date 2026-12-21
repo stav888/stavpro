@@ -1,0 +1,12 @@
+Scene 04 — 0: Intro (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+A calm tropical beach at sunrise seen from the wet sand, gentle waves, a line of white surf on a distant reef on the horizon, palm silhouettes at the edge, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So what happens next? Let's follow the clock. And stay to the end, because the twist is already underway.
+
+KEN BURNS: slow push in toward the horizon
+CLAIMS: -
+ON-SCREEN SOURCE: -

@@ -1,0 +1,12 @@
+Scene 53 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a sunlit, very shallow hot reef flat with shimmering light at the surface and pale corals, pale washed-out cool color grade, bleached whites and muted blues. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And NOAA's Derek Manzello put it this way: we are now in the era where reefs will bleach on a near-annual basis.
+
+KEN BURNS: slow zoom in
+CLAIMS: C24
+ON-SCREEN SOURCE: Source: NOAA (June 2026)

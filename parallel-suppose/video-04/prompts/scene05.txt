@@ -1,0 +1,12 @@
+Scene 05 — 0: Intro (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S05.jpg
+
+EXACT PROMPT:
+Wide view of a misty marsh at sunrise, reeds and still pools of water, golden light breaking through haze, moody dusk color grade, deep teal blues and warm amber highlights. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+So what would really happen? Let's follow the clock, from day one to one year.
+
+KEN BURNS: slow zoom out
+CLAIMS: -
+ON-SCREEN SOURCE: -

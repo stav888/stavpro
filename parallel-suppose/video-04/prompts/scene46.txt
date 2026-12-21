@@ -1,0 +1,12 @@
+Scene 46 — CHAPTER 5: The Human Side (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S46.jpg
+
+EXACT PROMPT:
+Close-up of a black and white Aedes aegypti mosquito on a green leaf, sharp detail, soft daylight, soft natural macro lighting, muted greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+Dengue is spread mainly by the Aedes aegypti mosquito. In 2024, WHO recorded a historic high of over fourteen point six million reported cases and more than twelve thousand reported deaths.
+
+KEN BURNS: slow zoom in
+CLAIMS: M23, M24
+ON-SCREEN SOURCE: Source: WHO, Dengue and severe dengue fact sheet

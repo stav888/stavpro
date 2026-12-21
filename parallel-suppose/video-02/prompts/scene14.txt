@@ -1,0 +1,12 @@
+Scene 14 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Aerial view of a tiny flat remote uninhabited desert island in the central Pacific ocean, ringed by a narrow fringing reef, no buildings, deep blue ocean all around, bright natural daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+When NOAA scientists surveyed Jarvis Island in the central Pacific, after a catastrophic bleaching event in 2014 and 2015,
+
+KEN BURNS: slow zoom in
+CLAIMS: C6
+ON-SCREEN SOURCE: -

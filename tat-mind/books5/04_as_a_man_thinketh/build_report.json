@@ -1,0 +1,71 @@
+{
+ "out": "/workspace/TAT_MIND_uploads/books5/04_as_a_man_thinketh.mp4",
+ "duration": 52.033333,
+ "integrated": "I:         -15.6 LUFS",
+ "true_peak": "Peak:       -3.3 dBFS",
+ "music_gain_db": -29.3,
+ "segments": [
+  {
+   "scene": 1,
+   "start": 0.0,
+   "len": 7.1
+  },
+  {
+   "scene": 2,
+   "start": 7.1,
+   "len": 7.1
+  },
+  {
+   "scene": 3,
+   "start": 14.21,
+   "len": 7.1
+  },
+  {
+   "scene": 4,
+   "start": 21.31,
+   "len": 5.33
+  },
+  {
+   "scene": 5,
+   "start": 26.64,
+   "len": 5.33
+  },
+  {
+   "scene": 6,
+   "start": 31.97,
+   "len": 5.33
+  },
+  {
+   "scene": 7,
+   "start": 37.3,
+   "len": 7.37
+  },
+  {
+   "scene": 8,
+   "start": 44.66,
+   "len": 7.37
+  }
+ ],
+ "captions": [
+  [
+   "Every thought is a seed",
+   1.55,
+   8.05
+  ],
+  [
+   "Life is the harvest",
+   21.36,
+   27.86
+  ],
+  [
+   "Tend your garden",
+   37.35,
+   43.85
+  ]
+ ],
+ "para_starts": [
+  1.5,
+  21.31,
+  37.3
+ ]
+}

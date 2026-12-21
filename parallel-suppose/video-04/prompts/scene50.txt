@@ -1,0 +1,12 @@
+Scene 50 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S50.jpg
+
+EXACT PROMPT:
+Macro of mosquitoes inside a clear container in a lab, soft light, blurred background, clean cool laboratory light, soft blue and white tones. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+One method uses Wolbachia, bacteria that the World Mosquito Program says occur naturally in about fifty percent of insect species.
+
+KEN BURNS: slow zoom in
+CLAIMS: M26
+ON-SCREEN SOURCE: Source: World Mosquito Program, How it works

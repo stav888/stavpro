@@ -1,0 +1,12 @@
+Scene 59 — CHAPTER 7: What Now? (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S59.jpg
+
+EXACT PROMPT:
+A mosquito net over a bed beside an open window at sunrise, soft warm light, hopeful mood, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+For people, the prize would be enormous: malaria and dengue with no mosquitoes to carry them. But science is taking a narrower path, aimed at the dangerous few.
+
+KEN BURNS: slow push in
+CLAIMS: -
+ON-SCREEN SOURCE: -

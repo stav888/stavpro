@@ -1,0 +1,12 @@
+Scene 57 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: generated 2026-12-17 (frames/raw/S57.jpg, 1280x720; Lanczos -> frames/hd 1920x1080 + frames/master 2560x1440; see frames/raw_map.txt)
+
+EXACT PROMPT:
+Pristine untouched Amazon rainforest with a winding river, lush canopy, soft morning mist, soft warm hopeful light, fresh greens and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And the 2024 Nature study found that large remote areas, about fifty-three percent of the biome, had low transition potential, mostly where protected areas and Indigenous territories are. There, the study notes, deforestation and fire are among the lowest in the Amazon.
+
+KEN BURNS: slow pan left
+CLAIMS: A24, A25
+ON-SCREEN SOURCE: Source: Flores et al., Nature (2024)

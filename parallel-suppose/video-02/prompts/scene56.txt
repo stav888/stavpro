@@ -1,0 +1,12 @@
+Scene 56 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: young coral colonies, small and brightly colored, growing on an old reef structure, soft warm hopeful light, gentle turquoise and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And bleached reefs can recover, if they're given enough time between heat waves. The Reef Authority notes that even a severely affected reef can recover over time, as surviving corals grow and new coral larvae settle.
+
+KEN BURNS: slow zoom in
+CLAIMS: C27
+ON-SCREEN SOURCE: -

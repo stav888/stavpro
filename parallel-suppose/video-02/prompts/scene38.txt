@@ -1,0 +1,12 @@
+Scene 38 — CHAPTER 4: Decades on the Coast (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Small wooden fishing boats on a calm tropical lagoon at dawn, fishers seen from behind at a distance, warm golden-hour color grade. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+And then there's food. NOAA says coral reef fisheries provide an average of one point five seven million tons of seafood every year to more than six million people around the world.
+
+KEN BURNS: slow pan right
+CLAIMS: C15
+ON-SCREEN SOURCE: Source: NOAA Ocean Service, Why are coral reefs important?

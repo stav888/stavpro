@@ -1,0 +1,14 @@
+Scene 01 — sample frame for video 02 (GenerateImage, aspect_ratio 16:9, generated at 1280x720, upscaled to 1920x1080 with Lanczos)
+Date: 2026-12-16 (Israel time). Two generations: #1 used video-01/sample_frame.png as a reference image and copied its yellow daisies into the underwater foreground (rejected, kept as research/sample_raw.jpg). #2 without reference image = final sample_frame.png (raw: research/sample_raw_v2.jpg).
+
+EXACT PROMPT (generation #2, used):
+Photorealistic cinematic underwater still, 16:9 widescreen, entirely beneath the sea surface. A healthy tropical coral reef at mid-morning, sunlight rays filtering down through clear turquoise water from the upper left. In the center-left third of the frame, a large branching staghorn coral colony in warm golden-amber tones, sharply in focus, with a small school of tiny bright orange reef fish hovering just above it. Foreground bottom-left: softly blurred coral heads and sea fans only. Background: reef slope fading into deep blue water, softly blurred. Absolutely no flowers, no plants on land, no daisies, no grass, no insects. Composition leaves open, darker blue negative space in the lower third for subtitles and in the upper right for a title. Warm golden underwater color grade with turquoise blues, natural light, shallow depth of field, rich fine detail, 35mm documentary film look. No text, no captions, no logos, no watermark, no divers, no people.
+
+REJECTED PROMPT (generation #1, with video 1 sample as reference):
+Photorealistic cinematic underwater still, 16:9 widescreen. A healthy tropical coral reef at mid-morning, sunlight rays filtering down through clear turquoise water from the upper left. In the center-left third of the frame, a large branching staghorn and table coral colony in warm amber, gold and soft pink tones, sharply in focus, with a small school of tiny orange anthias fish hovering just above it. The reef slope in the foreground and the deep blue water behind are softly blurred with gentle bokeh. Composition leaves open, darker blue negative space in the lower third for subtitles and in the upper right for a title. Warm golden underwater color grade with turquoise blues, natural light, shallow depth of field, rich fine detail, 35mm documentary film look. No text, no captions, no logos, no watermark, no divers, no people.
+
+NARRATION FOR THIS SCENE:
+What if every coral reef on Earth died overnight, and the ocean barely seemed to notice? Picture a bright tropical morning. In a single instant, every reef-building coral on Earth dies.
+
+KEN BURNS (sample_kenburns.mp4): 8 s, 1920x1080 30 fps, slow zoom in 100% -> 118% toward the coral (center ~0.36, 0.55), upscaled to 3840x2160 first to avoid jitter.
+ffmpeg: -vf "scale=3840:2160:flags=lanczos,zoompan=z='1+0.18*on/239':x='(iw-iw/zoom)*0.36':y='(ih-ih/zoom)*0.55':d=240:s=1920x1080:fps=30"

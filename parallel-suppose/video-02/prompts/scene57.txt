@@ -1,0 +1,12 @@
+Scene 57 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: wide reef at golden hour, half in warm light and half in blue shadow, soft warm hopeful light, gentle turquoise and gold. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+So the real answer to this what if isn't only about an imaginary overnight switch. It's about how much time reefs get to recover.
+
+KEN BURNS: slow pan left
+CLAIMS: -
+ON-SCREEN SOURCE: -

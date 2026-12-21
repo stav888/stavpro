@@ -1,0 +1,12 @@
+Scene 19 — CHAPTER 2: Weeks to Months (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+underwater photograph, entirely beneath the sea surface: a sparse reef scene with only a few scattered fish over algae-covered rock, cold desaturated grey-green color grade, murky water, eerie stillness. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+Some had returned to normal levels by 2017. Others were still depleted.
+
+KEN BURNS: slow pan left
+CLAIMS: C7
+ON-SCREEN SOURCE: -

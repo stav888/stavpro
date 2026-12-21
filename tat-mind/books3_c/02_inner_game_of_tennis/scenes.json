@@ -1,0 +1,62 @@
+{
+ "book": "The Inner Game of Tennis",
+ "author": "Timothy Gallwey",
+ "style": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos.",
+ "protagonist": "a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket",
+ "captions": [
+  "Trying is the problem",
+  "Quiet Self One",
+  "Trust Self Two"
+ ],
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: trying too hard",
+   "narration_paragraph": "hook",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: On a sunlit grass tennis court at golden hour, the young man is mid-point, body tight, shoulders hunched, jaw clenched, gripping a wooden tennis racket too hard; behind his right shoulder stands a translucent cooler blue-gray ghostly double of the same young man, mouth open as if scolding, pointing at him; a yellow tennis ball veers awkwardly off to the side; no text anywhere.",
+   "animation_prompt": "The ghostly double flickers and leans in; the tennis ball drifts slightly off course; his shirt moves. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 2,
+   "name": "Two selves on the court",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: The young man stands at the baseline of a warm clay tennis court, a translucent blue-gray critic-double of himself at his left shoulder pointing and lecturing, while a warmer golden afterimage of the same young man stands to his right, relaxed, racket ready, natural and calm; late-afternoon light, no text.",
+   "animation_prompt": "The blue critic-double gestures sharply; the golden afterimage breathes calmly; court shadows shift. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 3,
+   "name": "Self One the critic",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: A closer view of the young man on the court, shoulders raised and muscles tight, eyes worried; the translucent critic-double looms just behind him, scolding silently, its mouth open, a harsh expression; the real young man looks smaller under the pressure, warm court colors, no text.",
+   "animation_prompt": "The critic-double's mouth moves as if talking; the young man's shoulders tighten slightly. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 4,
+   "name": "Self Two already knows",
+   "narration_paragraph": "p1",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: The young man plays a beautiful fluid forehand on a grass court, body relaxed, eyes calmly on a glowing yellow tennis ball, no ghostly double present, his movement graceful and easy, golden sunlight, a sense of natural skill.",
+   "animation_prompt": "The ball floats toward the racket; his shirt and hair move with the swing's follow-through. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 5,
+   "name": "Grabbing the racket",
+   "narration_paragraph": "p2",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: On the tennis court, the translucent blue-gray critic-double is grabbing the wooden racket out of the young man's hands as he tenses and hesitates; the yellow ball is about to arrive; the mood is strained, warm late light, anatomically correct hands, no text.",
+   "animation_prompt": "The ghostly hands tug the racket; the young man tightens; the ball inches closer. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 6,
+   "name": "Watch the ball",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: The young man stands still and relaxed on the court, eyes softly focused on a single glowing yellow tennis ball hanging in the air before him; the critic-double has faded to a faint wisp far behind him; calm attention, warm light, quiet mood.",
+   "animation_prompt": "The glowing ball rotates slowly; the faint wisp dissolves a little more; his breath lifts his chest gently. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  },
+  {
+   "scene": 7,
+   "name": "The best game appears",
+   "narration_paragraph": "p3",
+   "image_prompt": "Warm hand-drawn storybook illustration, soft watercolor and colored-pencil texture, warm golden palette, gentle glowing light, vertical 9:16 composition, absolutely no text, no letters, no words, no logos. Main character (keep identical in every scene): a young man with short tousled chestnut-brown hair, wearing a white tennis polo, cream shorts, and white sneakers, often holding a wooden tennis racket. Scene: The young man plays freely on a sunlit tennis court at golden hour, no critic-double anywhere, a peaceful almost-smile, body loose and graceful mid-rally, trees beyond the fence, long warm shadows, a feeling of ease.",
+   "animation_prompt": "He completes a smooth swing; leaves in the trees rustle; golden light shimmers on the grass. Lightweight GenerateVideo clip (shortest/cheapest setting), image-to-video from the scene still, gentle motion only, no camera zoom, no scene change."
+  }
+ ]
+}

@@ -1,0 +1,1344 @@
+[
+ {
+  "id": "S01",
+  "chapter": "HOOK",
+  "start_est": 0,
+  "dur_est": 10.9,
+  "narration": "The story of Kodak's fall is famous. In nineteen seventy-five, a young Kodak engineer built the world's first portable digital camera, and the company buried it to protect its film.",
+  "tags": [
+   "S8",
+   "S7"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A bulky homemade 1970s electronic camera prototype the size of a toaster, boxy metal body with exposed circuit boards, a cassette mechanism and cylindrical batteries, small lens on the front, on a dark laboratory bench, film rolls scattered around it, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bulky homemade 1970s electronic camera prototype the size of a toaster, boxy metal body with exposed circuit boards, a cassette mechanism and cylindrical batteries, small lens on the front, on a dark laboratory bench, film rolls scattered around it, amber lamp, teal shadows.",
+  "image": "frames/raw/S01.jpg",
+  "from_v1": [
+   "S01",
+   "S02"
+  ]
+ },
+ {
+  "id": "S02",
+  "chapter": "HOOK",
+  "start_est": 10.9,
+  "dur_est": 3.6,
+  "narration": "That's the legend. But it leaves out one awkward fact.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A heavy old vault door standing slightly ajar in darkness, a faint amber glow leaking from inside, teal shadows, secretive mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A heavy old vault door standing slightly ajar in darkness, a faint amber glow leaking from inside, teal shadows, secretive mood.",
+  "image": "frames/raw/S02.jpg",
+  "from_v1": [
+   "S03"
+  ]
+ },
+ {
+  "id": "S03",
+  "chapter": "HOOK",
+  "start_est": 14.5,
+  "dur_est": 6.2,
+  "narration": "By two thousand five, Kodak was the number one seller of digital cameras in the United States.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A sleek compact silver early-2000s consumer digital camera standing upright on a mountain of plain unmarked film boxes with no lettering, the camera brightly lit, the film boxes fading into teal darkness, a lone tiny silhouetted figure seen from behind",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A sleek compact silver early-2000s consumer digital camera standing upright on a mountain of plain unmarked film boxes with no lettering, the camera brightly lit, the film boxes fading into teal darkness, a lone tiny silhouetted figure seen from behind.",
+  "image": "frames/raw/S03.jpg",
+  "from_v1": [
+   "S04"
+  ]
+ },
+ {
+  "id": "S04",
+  "chapter": "HOOK",
+  "start_est": 20.7,
+  "dur_est": 4.0,
+  "narration": "And in January two thousand twelve, it filed for bankruptcy anyway.",
+  "tags": [
+   "S9",
+   "S10"
+  ],
+  "motion": "slow pan left",
+  "scene": "A closed courthouse-like stone building with tall columns at cold blue dawn, wide empty steps, a single amber lamp glowing by the entrance, somber, no inscriptions",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closed courthouse-like stone building with tall columns at cold blue dawn, wide empty steps, a single amber lamp glowing by the entrance, somber, no inscriptions.",
+  "image": "frames/raw/S04.jpg",
+  "from_v1": [
+   "S05"
+  ]
+ },
+ {
+  "id": "S05",
+  "chapter": "HOOK",
+  "start_est": 24.7,
+  "dur_est": 8.4,
+  "narration": "So what really killed Kodak? The answer is stranger than the legend, and it starts with a camera the size of a toaster.",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A single question-mark-shaped shadow cast by a desk lamp across a dark table holding an old film canister and a small circuit board, teal background",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single question-mark-shaped shadow cast by a desk lamp across a dark table holding an old film canister and a small circuit board, teal background.",
+  "image": "frames/raw/S05.jpg",
+  "from_v1": [
+   "S06"
+  ]
+ },
+ {
+  "id": "S06",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 33.1,
+  "dur_est": 11.7,
+  "narration": "Kodak's story begins in Rochester, New York. In eighteen eighty-eight, George Eastman's company began selling the Kodak camera, with a slogan that became famous: \"You press the button, we do the rest.\"",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow pan right",
+  "scene": "A snowy late-19th-century industrial city in upstate New York at dusk, brick factories along a river with a waterfall, church spires, amber window lights, teal winter sky, tiny distant figures",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A snowy late-19th-century industrial city in upstate New York at dusk, brick factories along a river with a waterfall, church spires, amber window lights, teal winter sky, tiny distant figures.",
+  "image": "frames/raw/S06.jpg",
+  "from_v1": [
+   "S07",
+   "S08"
+  ]
+ },
+ {
+  "id": "S07",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 44.8,
+  "dur_est": 3.3,
+  "narration": "The camera came already loaded with one hundred exposures.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "An 1880s wooden box camera with a brass lens and a winding key on top, sitting on a velvet-covered table in a Victorian studio, soft amber light, teal shadows, no markings",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An 1880s wooden box camera with a brass lens and a winding key on top, sitting on a velvet-covered table in a Victorian studio, soft amber light, teal shadows, no markings.",
+  "image": "frames/raw/S07.jpg",
+  "from_v1": [
+   "S09"
+  ]
+ },
+ {
+  "id": "S08",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 48.1,
+  "dur_est": 10.2,
+  "narration": "When the roll was finished, the customer mailed the whole camera back to Rochester for processing, and it came back with prints and a fresh roll of film.",
+  "tags": [
+   "S1"
+  ],
+  "motion": "slow pan left",
+  "scene": "An 1890s postal counter with brown paper parcels tied with string, a clerk as a silhouette behind the counter, shelves of returned parcels, amber gaslight, teal shadows, plain unprinted parcels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An 1890s postal counter with brown paper parcels tied with string, a clerk as a silhouette behind the counter, shelves of returned parcels, amber gaslight, teal shadows, plain unprinted parcels.",
+  "image": "frames/raw/S08.jpg",
+  "from_v1": [
+   "S10"
+  ]
+ },
+ {
+  "id": "S09",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 58.3,
+  "dur_est": 5.1,
+  "narration": "In nineteen hundred came the one-dollar Brownie, which created a mass market for photography.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A small simple cardboard box camera from around 1900 on a sunny picnic blanket in a park, children as tiny distant silhouettes playing, warm amber afternoon, teal shade",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A small simple cardboard box camera from around 1900 on a sunny picnic blanket in a park, children as tiny distant silhouettes playing, warm amber afternoon, teal shade.",
+  "image": "frames/raw/S09.jpg",
+  "from_v1": [
+   "S11"
+  ]
+ },
+ {
+  "id": "S10",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 63.4,
+  "dur_est": 5.1,
+  "narration": "In nineteen thirty-five, Kodak introduced Kodachrome, the first commercially successful color film for amateurs.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow pan right",
+  "scene": "Glowing strips of vintage color slide film hanging to dry in a dark 1930s processing room, frames glowing in rich color, amber safelight, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Glowing strips of vintage color slide film hanging to dry in a dark 1930s processing room, frames glowing in rich color, amber safelight, teal shadows.",
+  "image": "frames/raw/S10.jpg",
+  "from_v1": [
+   "S12"
+  ]
+ },
+ {
+  "id": "S11",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 68.5,
+  "dur_est": 4.4,
+  "narration": "Kodak made money at every step, from the film to the prints.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A production line of glass bottles of photo chemicals, stacks of photographic paper and plain unmarked film boxes with no lettering moving along a factory conveyor, amber factory light, teal shadows, workers as silhouettes, no labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A production line of glass bottles of photo chemicals, stacks of photographic paper and plain unmarked film boxes with no lettering moving along a factory conveyor, amber factory light, teal shadows, workers as silhouettes, no labels.",
+  "image": "frames/raw/S11.jpg",
+  "from_v1": [
+   "S13"
+  ]
+ },
+ {
+  "id": "S12",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 72.9,
+  "dur_est": 13.5,
+  "narration": "In a nineteen seventy-nine ruling, a federal appeals court noted that since nineteen fifty-two, Kodak's share of film sales in the United States had always been above eighty-two percent by units, and above eighty-eight percent by revenue.",
+  "tags": [
+   "S12"
+  ],
+  "motion": "slow pan left",
+  "scene": "A vast American landscape seen from above at golden hour, almost every rooftop and street carrying tiny glowing amber specks like a field of film cameras, a small rival cluster of greenish lights at the edge, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A vast American landscape seen from above at golden hour, almost every rooftop and street carrying tiny glowing amber specks like a field of film cameras, a small rival cluster of greenish lights at the edge, teal sky.",
+  "image": "frames/raw/S12.jpg",
+  "from_v1": [
+   "S14"
+  ]
+ },
+ {
+  "id": "S13",
+  "chapter": "CHAPTER 1: \"YOU PRESS THE BUTTON\"",
+  "start_est": 86.4,
+  "dur_est": 5.5,
+  "narration": "In nineteen eighty-eight, Kodak's worldwide workforce peaked at one hundred forty-five thousand three hundred people.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A huge 1980s factory complex with dozens of brick buildings and tall chimneys at dawn, thousands of tiny silhouetted workers streaming through the gates, amber sunrise, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A huge 1980s factory complex with dozens of brick buildings and tall chimneys at dawn, thousands of tiny silhouetted workers streaming through the gates, amber sunrise, teal sky.",
+  "image": "frames/raw/S13.jpg",
+  "from_v1": [
+   "S15"
+  ]
+ },
+ {
+  "id": "S14",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 91.9,
+  "dur_est": 4.4,
+  "narration": "In nineteen seventy-three, a young electrical engineer named Steven Sasson joined Kodak.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A young silhouetted engineer seen from behind entering a 1970s corporate research laboratory with benches of oscilloscopes and circuit boards, amber fluorescent light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A young silhouetted engineer seen from behind entering a 1970s corporate research laboratory with benches of oscilloscopes and circuit boards, amber fluorescent light, teal shadows.",
+  "image": "frames/raw/S14.jpg",
+  "from_v1": [
+   "S16"
+  ]
+ },
+ {
+  "id": "S15",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 96.3,
+  "dur_est": 14.6,
+  "narration": "Soon afterward, he was given what The New York Times later called a seemingly unimportant task: to see whether there was any practical use for a new kind of sensor, the charge-coupled device, which turns light into an electrical signal.",
+  "tags": [
+   "S8",
+   "S7"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A close-up of a small square 1970s silicon image-sensor chip on a circuit board under a desk lamp, tiny grid of sensor elements glinting amber, teal shadows, no markings",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A close-up of a small square 1970s silicon image-sensor chip on a circuit board under a desk lamp, tiny grid of sensor elements glinting amber, teal shadows, no markings.",
+  "image": "frames/raw/S15.jpg",
+  "from_v1": [
+   "S17"
+  ]
+ },
+ {
+  "id": "S16",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 110.9,
+  "dur_est": 4.4,
+  "narration": "By December nineteen seventy-five, he had built a working camera around it.",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow pan left",
+  "scene": "A cluttered 1970s workbench covered with circuit boards, wires, a cassette recorder mechanism and batteries, a homemade electronic camera taking shape in the middle, amber lamp, teal darkness",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A cluttered 1970s workbench covered with circuit boards, wires, a cassette recorder mechanism and batteries, a homemade electronic camera taking shape in the middle, amber lamp, teal darkness.",
+  "image": "frames/raw/S16.jpg",
+  "from_v1": [
+   "S18"
+  ]
+ },
+ {
+  "id": "S17",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 115.3,
+  "dur_est": 7.3,
+  "narration": "It had a lens taken from a used Super Eight movie camera, a portable cassette recorder and sixteen nickel-cadmium batteries.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A lens being fitted from a small old Super Eight movie camera onto a boxy homemade electronic device, a portable cassette recorder and a row of cylindrical batteries beside it, amber desk lamp",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A lens being fitted from a small old Super Eight movie camera onto a boxy homemade electronic device, a portable cassette recorder and a row of cylindrical batteries beside it, amber desk lamp.",
+  "image": "frames/raw/S17.jpg",
+  "from_v1": [
+   "S19"
+  ]
+ },
+ {
+  "id": "S18",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 122.6,
+  "dur_est": 10.9,
+  "narration": "It weighed about eight pounds. It took black and white pictures of just one hundred by one hundred pixels, and recording each one onto the cassette tape took twenty-three seconds.",
+  "tags": [
+   "S13",
+   "S7",
+   "S8"
+  ],
+  "motion": "slow pan right",
+  "scene": "A heavy boxy homemade electronic camera sitting on an old mechanical weighing scale on a workbench, amber light, teal shadows, no numbers or markings on the scale",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A heavy boxy homemade electronic camera sitting on an old mechanical weighing scale on a workbench, amber light, teal shadows, no numbers or markings on the scale.",
+  "image": "frames/raw/S18.jpg",
+  "from_v1": [
+   "S20"
+  ]
+ },
+ {
+  "id": "S19",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 133.5,
+  "dur_est": 4.7,
+  "narration": "To see the picture, you played the tape back on a television set.",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "An old cathode-ray television set in a dark room displaying a coarse grainy black-and-white image made of large visible pixels, a cassette playback unit beside it, amber lamp, teal darkness",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An old cathode-ray television set in a dark room displaying a coarse grainy black-and-white image made of large visible pixels, a cassette playback unit beside it, amber lamp, teal darkness.",
+  "image": "frames/raw/S19.jpg",
+  "from_v1": [
+   "S21"
+  ]
+ },
+ {
+  "id": "S20",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 138.2,
+  "dur_est": 7.6,
+  "narration": "In nineteen seventy-six, Sasson demonstrated it to groups of Kodak executives. He remembered that they didn't ask him how it worked.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan left",
+  "scene": "A 1970s wood-panelled corporate conference room, a silhouetted engineer seen from behind presenting a boxy homemade camera to a row of silhouetted executives seated around a long table, amber ceiling lights, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A 1970s wood-panelled corporate conference room, a silhouetted engineer seen from behind presenting a boxy homemade camera to a row of silhouetted executives seated around a long table, amber ceiling lights, teal shadows.",
+  "image": "frames/raw/S20.jpg",
+  "from_v1": [
+   "S22"
+  ]
+ },
+ {
+  "id": "S21",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 145.8,
+  "dur_est": 8.7,
+  "narration": "Instead, he said, they asked him \"why anybody would want to take a picture this way when there was nothing wrong with conventional photography.\"",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Silhouetted executives in 1970s suits seen from behind, arms crossed, facing a boxy homemade electronic camera on the conference table, skeptical posture, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Silhouetted executives in 1970s suits seen from behind, arms crossed, facing a boxy homemade electronic camera on the conference table, skeptical posture, amber light, teal shadows.",
+  "image": "frames/raw/S21.jpg",
+  "from_v1": [
+   "S23"
+  ]
+ },
+ {
+  "id": "S22",
+  "chapter": "CHAPTER 2: THE TOASTER WITH A LENS",
+  "start_est": 154.5,
+  "dur_est": 8.4,
+  "narration": "Asked how long it would take for digital photography to compete with film, he used Moore's law and estimated fifteen to twenty years.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan right",
+  "scene": "A long road stretching into the distance toward a glowing horizon, with small milestone-like stones along it (blank, no markings), a silhouetted engineer pointing far ahead, symbolizing a prediction of fifteen to twenty years, amber sunrise, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long road stretching into the distance toward a glowing horizon, with small milestone-like stones along it (blank, no markings), a silhouetted engineer pointing far ahead, symbolizing a prediction of fifteen to twenty years, amber sunrise, teal sky.",
+  "image": "frames/raw/S22.jpg",
+  "from_v1": [
+   "S24"
+  ]
+ },
+ {
+  "id": "S23",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 162.9,
+  "dur_est": 9.8,
+  "narration": "Part of the legend is true. Kodak patented the invention, and the patent was issued in nineteen seventy-eight, but it did not put the camera into production.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A patent document-like sheet with only abstract line drawings of a camera mechanism and no readable writing, lying in an open drawer of a filing cabinet, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A patent document-like sheet with only abstract line drawings of a camera mechanism and no readable writing, lying in an open drawer of a filing cabinet, amber lamp, teal shadows.",
+  "image": "frames/raw/S23.jpg",
+  "from_v1": [
+   "S25",
+   "S26"
+  ]
+ },
+ {
+  "id": "S24",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 172.7,
+  "dur_est": 6.2,
+  "narration": "Sasson was not allowed to talk about it publicly or show the prototype to anyone outside Kodak.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan left",
+  "scene": "A boxy homemade electronic camera locked inside a glass display case in a dark archive room, a chain across the case, amber spotlight, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A boxy homemade electronic camera locked inside a glass display case in a dark archive room, a chain across the case, amber spotlight, teal shadows.",
+  "image": "frames/raw/S24.jpg",
+  "from_v1": [
+   "S27"
+  ]
+ },
+ {
+  "id": "S25",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 178.9,
+  "dur_est": 6.9,
+  "narration": "He later recalled that proposing photography without film \"was not popular\" inside a company built on film and paper.",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Tall stacks of plain unmarked film boxes with no lettering and rolls of photographic paper filling a giant warehouse, a crude boxy 1970s homemade electronic prototype with exposed circuit boards and a cassette tape deck dwarfed in the foreground, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Tall stacks of plain unmarked film boxes with no lettering and rolls of photographic paper filling a giant warehouse, a crude boxy 1970s homemade electronic prototype with exposed circuit boards and a cassette tape deck dwarfed in the foreground, amber light, teal shadows.",
+  "image": "frames/raw/S25.jpg",
+  "from_v1": [
+   "S28"
+  ],
+  "reworded": true
+ },
+ {
+  "id": "S26",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 185.8,
+  "dur_est": 4.4,
+  "narration": "But the legend says Kodak buried digital. The record is more complicated.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A boxy homemade electronic camera buried under a pile of plain unmarked film boxes with no lettering in a dark storeroom, only its lens peeking out, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A boxy homemade electronic camera buried under a pile of plain unmarked film boxes with no lettering in a dark storeroom, only its lens peeking out, amber light, teal shadows.",
+  "image": "frames/raw/S26.jpg",
+  "from_v1": [
+   "S29"
+  ]
+ },
+ {
+  "id": "S27",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 190.2,
+  "dur_est": 6.9,
+  "narration": "The fact-checking site Snopes rated the claim that Kodak hid the invention as a mixture of truth and falsehood.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A magnifying glass hovering over an old photograph and a small circuit board on a desk, investigative mood, amber lamp, teal shadows, no writing",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A magnifying glass hovering over an old photograph and a small circuit board on a desk, investigative mood, amber lamp, teal shadows, no writing.",
+  "image": "frames/raw/S27.jpg",
+  "from_v1": [
+   "S30"
+  ]
+ },
+ {
+  "id": "S28",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 197.1,
+  "dur_est": 8.7,
+  "narration": "It noted that the device was not ready or practical for the market, and that no real market for it existed in nineteen seventy-five.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow pan left",
+  "scene": "A crude boxy electronic prototype on one side of a table and a polished modern-looking camera on the other, a long road stretching between them into the distance, amber sunrise, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A crude boxy electronic prototype on one side of a table and a polished modern-looking camera on the other, a long road stretching between them into the distance, amber sunrise, teal sky.",
+  "image": "frames/raw/S28.jpg",
+  "from_v1": [
+   "S31"
+  ]
+ },
+ {
+  "id": "S29",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 205.8,
+  "dur_est": 5.8,
+  "narration": "And Sasson said Kodak let him keep working on digital cameras, image compression and memory cards.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A silhouetted engineer working late at a lab bench on circuit boards and small memory cartridges, 1980s computer parts around, amber lamp, teal shadows, no screens with text",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted engineer working late at a lab bench on circuit boards and small memory cartridges, 1980s computer parts around, amber lamp, teal shadows, no screens with text.",
+  "image": "frames/raw/S29.jpg",
+  "from_v1": [
+   "S32"
+  ]
+ },
+ {
+  "id": "S30",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 211.6,
+  "dur_est": 4.7,
+  "narration": "In nineteen eighty-nine, Sasson and a colleague built a digital single-lens reflex camera.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A bulky late-1980s prototype digital camera body with a thick coiled cable running to a large beige external electronics box, on a cluttered 1980s lab bench with a beige computer terminal, amber light, teal shadows, no modern devices",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bulky late-1980s prototype digital camera body with a thick coiled cable running to a large beige external electronics box, on a cluttered 1980s lab bench with a beige computer terminal, amber light, teal shadows, no modern devices.",
+  "image": "frames/raw/S30.jpg",
+  "from_v1": [
+   "S33"
+  ],
+  "reworded": true
+ },
+ {
+  "id": "S31",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 216.3,
+  "dur_est": 8.7,
+  "narration": "According to Sasson, he was told that Kodak could sell the camera, but wouldn't, because it would eat away at the company's film sales.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "Silhouetted marketing executives in suits seen from behind walking away from a digital camera prototype left alone on a conference table, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Silhouetted marketing executives in suits seen from behind walking away from a digital camera prototype left alone on a conference table, amber light, teal shadows.",
+  "image": "frames/raw/S31.jpg",
+  "from_v1": [
+   "S34"
+  ]
+ },
+ {
+  "id": "S32",
+  "chapter": "CHAPTER 3: THE LEGEND AND THE RECORD",
+  "start_est": 225.0,
+  "dur_est": 3.6,
+  "narration": "\"That camera never saw the light of day,\" he said.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow pan left",
+  "scene": "A sleek professional digital camera sitting alone in a dark storage cabinet, door half closed, a single amber light on it, teal darkness, forgotten",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A sleek professional digital camera sitting alone in a dark storage cabinet, door half closed, a single amber light on it, teal darkness, forgotten.",
+  "image": "frames/raw/S32.jpg",
+  "from_v1": [
+   "S35"
+  ]
+ },
+ {
+  "id": "S33",
+  "chapter": "CHAPTER 4: KODAK GOES DIGITAL",
+  "start_est": 228.6,
+  "dur_est": 9.1,
+  "narration": "But Kodak did sell digital cameras. In nineteen ninety-one, it announced a professional digital camera system that turned a conventional Nikon into an electronic camera.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A bulky early-1990s professional digital camera built onto the body of a 35mm single-lens reflex camera, connected by a thick cable to a portable digital storage unit, on a press photographer's desk, amber light, teal shadows, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A bulky early-1990s professional digital camera built onto the body of a 35mm single-lens reflex camera, connected by a thick cable to a portable digital storage unit, on a press photographer's desk, amber light, teal shadows, no logos.",
+  "image": "frames/raw/S33.jpg",
+  "from_v1": [
+   "S36",
+   "S37"
+  ]
+ },
+ {
+  "id": "S34",
+  "chapter": "CHAPTER 4: KODAK GOES DIGITAL",
+  "start_est": 237.7,
+  "dur_est": 5.8,
+  "narration": "It sold for about twenty thousand dollars and was aimed mainly at photojournalists and government surveillance.",
+  "tags": [
+   "S8"
+  ],
+  "motion": "slow pan right",
+  "scene": "A silhouetted press photographer seen from behind with a bulky professional digital camera rig and shoulder bag in a 1990s stadium tunnel, amber lights, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted press photographer seen from behind with a bulky professional digital camera rig and shoulder bag in a 1990s stadium tunnel, amber lights, teal shadows.",
+  "image": "frames/raw/S34.jpg",
+  "from_v1": [
+   "S38"
+  ]
+ },
+ {
+  "id": "S35",
+  "chapter": "CHAPTER 4: KODAK GOES DIGITAL",
+  "start_est": 243.5,
+  "dur_est": 5.5,
+  "narration": "Sasson later pointed out that this was eighteen years later, close to his own prediction.",
+  "tags": [
+   "S6"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A long glowing amber timeline stretching across a dark teal plain from a boxy 1970s prototype on the left to a professional digital camera on the right, tiny silhouetted figure walking along it",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long glowing amber timeline stretching across a dark teal plain from a boxy 1970s prototype on the left to a professional digital camera on the right, tiny silhouetted figure walking along it.",
+  "image": "frames/raw/S35.jpg",
+  "from_v1": [
+   "S39"
+  ]
+ },
+ {
+  "id": "S36",
+  "chapter": "CHAPTER 4: KODAK GOES DIGITAL",
+  "start_est": 249.0,
+  "dur_est": 9.5,
+  "narration": "In nineteen ninety-three, Kodak's board brought in George Fisher, the first outsider ever to lead the company, and Kodak began a gradual shift toward digital technology.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "A silhouetted businessman seen from behind stepping into a grand corporate boardroom for the first time, long table, city skyline at dusk through tall windows, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted businessman seen from behind stepping into a grand corporate boardroom for the first time, long table, city skyline at dusk through tall windows, amber light, teal shadows.",
+  "image": "frames/raw/S36.jpg",
+  "from_v1": [
+   "S40"
+  ]
+ },
+ {
+  "id": "S37",
+  "chapter": "CHAPTER 4: KODAK GOES DIGITAL",
+  "start_est": 258.5,
+  "dur_est": 16.4,
+  "narration": "The old patent turned out to be valuable, too. Until it expired in the United States in two thousand seven, The New York Times reported, it helped earn billions of dollars for Kodak, because most digital camera makers had to pay to use the technology.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Rows of modern digital cameras on store shelves glowing amber, with a stream of glowing coins flowing from them into an old vault, amber and teal, no labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Rows of modern digital cameras on store shelves glowing amber, with a stream of glowing coins flowing from them into an old vault, amber and teal, no labels.",
+  "image": "frames/raw/S37.jpg",
+  "from_v1": [
+   "S41"
+  ]
+ },
+ {
+  "id": "S38",
+  "chapter": "CHAPTER 4: KODAK GOES DIGITAL",
+  "start_est": 274.9,
+  "dur_est": 11.3,
+  "narration": "And film still looked healthy. Under Fisher, Kodak's annual revenue peaked at sixteen billion dollars in nineteen ninety-six, and its profits peaked at two point five billion dollars in nineteen ninety-nine.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "A towering stack of gold coins and glowing amber bars in a vault, a silhouetted figure standing proudly beside it, rich warm light, teal shadows, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A towering stack of gold coins and glowing amber bars in a vault, a silhouetted figure standing proudly beside it, rich warm light, teal shadows, no numbers.",
+  "image": "frames/raw/S38.jpg",
+  "from_v1": [
+   "S42",
+   "S43"
+  ]
+ },
+ {
+  "id": "S39",
+  "chapter": "CHAPTER 5: CRACKS IN THE FILM EMPIRE",
+  "start_est": 286.2,
+  "dur_est": 9.5,
+  "narration": "The first big crack came from a rival. Fujifilm, from Japan, won the bidding to become the official film of the nineteen eighty-four Los Angeles Olympics.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A large Olympic-style stadium at night in 1984 Los Angeles, floodlights blazing amber, a green-tinted rival flag-like banner with no symbols waving, teal sky, crowd as silhouettes",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A large Olympic-style stadium at night in 1984 Los Angeles, floodlights blazing amber, a green-tinted rival flag-like banner with no symbols waving, teal sky, crowd as silhouettes.",
+  "image": "frames/raw/S39.jpg",
+  "from_v1": [
+   "S44",
+   "S45"
+  ]
+ },
+ {
+  "id": "S40",
+  "chapter": "CHAPTER 5: CRACKS IN THE FILM EMPIRE",
+  "start_est": 295.7,
+  "dur_est": 7.6,
+  "narration": "Its share of the American market rose from ten percent in the early nineteen nineties to seventeen percent in nineteen ninety-seven.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "Two rival walls of film boxes facing each other across a supermarket aisle, one wall yellow, the other green, price-war tension, amber lights, teal shadows, no labels or prices",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Two rival walls of film boxes facing each other across a supermarket aisle, one wall yellow, the other green, price-war tension, amber lights, teal shadows, no labels or prices.",
+  "image": "frames/raw/S40.jpg",
+  "from_v1": [
+   "S46"
+  ]
+ },
+ {
+  "id": "S41",
+  "chapter": "CHAPTER 5: CRACKS IN THE FILM EMPIRE",
+  "start_est": 303.3,
+  "dur_est": 8.4,
+  "narration": "Then came a price war. In nineteen ninety-seven, Kodak's net earnings fell from one point two nine billion dollars to just five million.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A pile of gold coins shrinking rapidly on a table, a few coins rolling off the edge into darkness, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A pile of gold coins shrinking rapidly on a table, a few coins rolling off the edge into darkness, amber light, teal shadows.",
+  "image": "frames/raw/S41.jpg",
+  "from_v1": [
+   "S47"
+  ]
+ },
+ {
+  "id": "S42",
+  "chapter": "CHAPTER 5: CRACKS IN THE FILM EMPIRE",
+  "start_est": 311.7,
+  "dur_est": 4.0,
+  "narration": "And in two thousand one, Kodak's film sales began to fall.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "Long rolls of photographic film unspooling and slipping off the edge of a factory table into a dark teal void, amber light, melancholic",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Long rolls of photographic film unspooling and slipping off the edge of a factory table into a dark teal void, amber light, melancholic.",
+  "image": "frames/raw/S42.jpg",
+  "from_v1": [
+   "S48"
+  ]
+ },
+ {
+  "id": "S43",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 315.7,
+  "dur_est": 3.3,
+  "narration": "Kodak fought back with digital cameras of its own.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A row of compact early-2000s silver digital cameras lined up on a bright display counter, amber spotlights, teal background, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of compact early-2000s silver digital cameras lined up on a bright display counter, amber spotlights, teal background, no logos.",
+  "image": "frames/raw/S43.jpg",
+  "from_v1": [
+   "S49"
+  ]
+ },
+ {
+  "id": "S44",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 319.0,
+  "dur_est": 5.1,
+  "narration": "It launched the EasyShare line of digital cameras, made for easy sharing and printing.",
+  "tags": [
+   "S11",
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "A compact digital camera sitting in a small printer docking station printing a photo, family photos scattered around, warm home interior, amber light, teal shadows, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A compact digital camera sitting in a small printer docking station printing a photo, family photos scattered around, warm home interior, amber light, teal shadows, no logos.",
+  "image": "frames/raw/S44.jpg",
+  "from_v1": [
+   "S50"
+  ]
+ },
+ {
+  "id": "S45",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 324.1,
+  "dur_est": 5.8,
+  "narration": "By two thousand five, Kodak ranked number one in the United States in digital camera sales.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A podium on a stage with a single compact digital camera on the top step glowing gold, rival cameras on lower steps, crowd as silhouettes, amber spotlight, teal darkness",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A podium on a stage with a single compact digital camera on the top step glowing gold, rival cameras on lower steps, crowd as silhouettes, amber spotlight, teal darkness.",
+  "image": "frames/raw/S45.jpg",
+  "from_v1": [
+   "S51"
+  ]
+ },
+ {
+  "id": "S46",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 329.9,
+  "dur_est": 6.2,
+  "narration": "So the company that supposedly buried the digital camera was now America's top seller of digital cameras.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "The same gold-lit podium seen from behind, the winning camera's glow beginning to flicker, long shadows stretching across the stage, amber and teal",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: The same gold-lit podium seen from behind, the winning camera's glow beginning to flicker, long shadows stretching across the stage, amber and teal.",
+  "image": "frames/raw/S46.jpg",
+  "from_v1": [
+   "S52"
+  ]
+ },
+ {
+  "id": "S47",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 336.1,
+  "dur_est": 3.3,
+  "narration": "But being number one did not pay the bills.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "An open, empty antique cash register drawer on a store counter beside a single compact silver digital camera, amber light, teal shadows, no numbers or writing",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An open, empty antique cash register drawer on a store counter beside a single compact silver digital camera, amber light, teal shadows, no numbers or writing.",
+  "image": "frames/raw/S47.jpg",
+  "from_v1": [
+   "S53"
+  ]
+ },
+ {
+  "id": "S48",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 339.4,
+  "dur_est": 9.5,
+  "narration": "Digital cameras had low profit margins because of fierce competition, and cheaper rivals from Asia undercut Kodak's prices. Many digital cameras were sold at a loss.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "A clearance bin overflowing with unsold digital cameras in a dim store, a few cameras marked only by blank red discount stickers with no writing, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A clearance bin overflowing with unsold digital cameras in a dim store, a few cameras marked only by blank red discount stickers with no writing, amber light, teal shadows.",
+  "image": "frames/raw/S48.jpg",
+  "from_v1": [
+   "S54",
+   "S55"
+  ]
+ },
+ {
+  "id": "S49",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 348.9,
+  "dur_est": 4.0,
+  "narration": "Meanwhile, the film business, where Kodak earned high margins, kept shrinking.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A shrinking island made of stacked plain film boxes in a rising dark teal sea, amber evening light, a lone silhouetted figure standing on top, no labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A shrinking island made of stacked plain film boxes in a rising dark teal sea, amber evening light, a lone silhouetted figure standing on top, no labels.",
+  "image": "frames/raw/S49.jpg",
+  "from_v1": [
+   "S56"
+  ]
+ },
+ {
+  "id": "S50",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 352.9,
+  "dur_est": 10.9,
+  "narration": "That was the real trap. According to Willy Shih, a former Kodak vice president, only Fujifilm and Agfa had the expertise and scale to seriously challenge Kodak in color film.",
+  "tags": [
+   "S16"
+  ],
+  "motion": "slow pan right",
+  "scene": "A narrow stone bridge guarded by only two stone towers over a deep valley, a silhouetted traveler crossing, symbolizing high barriers to entry, amber sunset, teal mist",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A narrow stone bridge guarded by only two stone towers over a deep valley, a silhouetted traveler crossing, symbolizing high barriers to entry, amber sunset, teal mist.",
+  "image": "frames/raw/S50.jpg",
+  "from_v1": [
+   "S57"
+  ]
+ },
+ {
+  "id": "S51",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 363.8,
+  "dur_est": 9.8,
+  "narration": "Digital cameras were different. As he explained, a good engineer could buy the building blocks and put together a camera, so there were few barriers to entry.",
+  "tags": [
+   "S16"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A table covered with loose electronic building blocks, sensors, lenses and chips, a pair of hands in silhouette assembling a camera from them, amber lamp, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A table covered with loose electronic building blocks, sensors, lenses and chips, a pair of hands in silhouette assembling a camera from them, amber lamp, teal shadows.",
+  "image": "frames/raw/S51.jpg",
+  "from_v1": [
+   "S58"
+  ]
+ },
+ {
+  "id": "S52",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 373.6,
+  "dur_est": 4.7,
+  "narration": "Kodak had traded a business with a few competitors for one with dozens.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A wide open plain with dozens of roads converging, many small workshops assembling cameras from loose electronic parts, tiny silhouetted workers, amber dawn, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wide open plain with dozens of roads converging, many small workshops assembling cameras from loose electronic parts, tiny silhouetted workers, amber dawn, teal sky.",
+  "image": "frames/raw/S52.jpg",
+  "from_v1": [
+   "S59"
+  ]
+ },
+ {
+  "id": "S53",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 378.3,
+  "dur_est": 13.5,
+  "narration": "The lead did not last. By two thousand seven, Kodak had fallen to number four in American digital camera sales, and by two thousand ten it was seventh, with seven percent, according to the research firm IDC.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A staircase of glowing steps descending into teal darkness, a camera silhouette sliding down, amber light fading",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A staircase of glowing steps descending into teal darkness, a camera silhouette sliding down, amber light fading.",
+  "image": "frames/raw/S53.jpg",
+  "from_v1": [
+   "S60"
+  ]
+ },
+ {
+  "id": "S54",
+  "chapter": "CHAPTER 6: NUMBER ONE, AND LOSING MONEY",
+  "start_est": 391.8,
+  "dur_est": 5.1,
+  "narration": "Meanwhile, more and more pictures were being taken on phones instead of dedicated cameras.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "A crowd of silhouetted people holding up glowing phone screens to photograph a sunset, phones generic and unmarked, amber sky, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A crowd of silhouetted people holding up glowing phone screens to photograph a sunset, phones generic and unmarked, amber sky, teal shadows.",
+  "image": "frames/raw/S54.jpg",
+  "from_v1": [
+   "S61"
+  ]
+ },
+ {
+  "id": "S55",
+  "chapter": "CHAPTER 7: THE LAST BETS",
+  "start_est": 396.9,
+  "dur_est": 5.5,
+  "narration": "In two thousand five, Antonio Perez, who had joined Kodak from Hewlett-Packard, became chief executive.",
+  "tags": [
+   "S2",
+   "S10"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A silhouetted executive seen from behind standing at a tall office window overlooking a snowy industrial city at dawn, amber sunrise, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted executive seen from behind standing at a tall office window overlooking a snowy industrial city at dawn, amber sunrise, teal sky.",
+  "image": "frames/raw/S55.jpg",
+  "from_v1": [
+   "S62"
+  ]
+ },
+ {
+  "id": "S56",
+  "chapter": "CHAPTER 7: THE LAST BETS",
+  "start_est": 402.4,
+  "dur_est": 10.6,
+  "narration": "In total, thirteen film plants and one hundred thirty photo finishing labs were closed, and fifty thousand employees were laid off between two thousand four and two thousand seven.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "An abandoned film factory with broken windows and closed gates in winter, empty parking lot, amber light from a single lamp, teal snow, melancholic",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An abandoned film factory with broken windows and closed gates in winter, empty parking lot, amber light from a single lamp, teal snow, melancholic.",
+  "image": "frames/raw/S56.jpg",
+  "from_v1": [
+   "S63"
+  ]
+ },
+ {
+  "id": "S57",
+  "chapter": "CHAPTER 7: THE LAST BETS",
+  "start_est": 413.0,
+  "dur_est": 4.0,
+  "narration": "In two thousand nine, Kodak stopped selling Kodachrome, after seventy-four years.",
+  "tags": [
+   "S11"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A single old plain unmarked box of color slide film lying on a dusty shelf in a dim archive, a shaft of amber light, teal shadows, no labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A single old plain unmarked box of color slide film lying on a dusty shelf in a dim archive, a shaft of amber light, teal shadows, no labels.",
+  "image": "frames/raw/S57.jpg",
+  "from_v1": [
+   "S64"
+  ]
+ },
+ {
+  "id": "S58",
+  "chapter": "CHAPTER 7: THE LAST BETS",
+  "start_est": 417.0,
+  "dur_est": 9.1,
+  "narration": "Perez bet on printers instead, spending hundreds of millions of dollars to build a printer ink business, even though that market was crowded with competitors.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "A row of home inkjet printers on a factory line, ink cartridges stacked beside them, amber factory light, teal shadows, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A row of home inkjet printers on a factory line, ink cartridges stacked beside them, amber factory light, teal shadows, no logos.",
+  "image": "frames/raw/S58.jpg",
+  "from_v1": [
+   "S65"
+  ]
+ },
+ {
+  "id": "S59",
+  "chapter": "CHAPTER 7: THE LAST BETS",
+  "start_est": 426.1,
+  "dur_est": 10.9,
+  "narration": "Kodak sold off businesses to pay its debts, including its Health Group in two thousand seven, and received eight hundred thirty-eight million dollars from patent licensing in two thousand ten.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Silhouetted businesspeople shaking hands in front of a hospital imaging room with an X-ray light box glowing teal, amber corridor light, no writing",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Silhouetted businesspeople shaking hands in front of a hospital imaging room with an X-ray light box glowing teal, amber corridor light, no writing.",
+  "image": "frames/raw/S59.jpg",
+  "from_v1": [
+   "S66"
+  ]
+ },
+ {
+  "id": "S60",
+  "chapter": "CHAPTER 7: THE LAST BETS",
+  "start_est": 437.0,
+  "dur_est": 4.4,
+  "narration": "By two thousand eleven, Kodak was rapidly using up its cash reserves.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "An hourglass filled with glowing golden sand running low, standing on a dark desk beside stacks of paper, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: An hourglass filled with glowing golden sand running low, standing on a dark desk beside stacks of paper, amber light, teal shadows.",
+  "image": "frames/raw/S60.jpg",
+  "from_v1": [
+   "S67"
+  ]
+ },
+ {
+  "id": "S61",
+  "chapter": "CHAPTER 8: BANKRUPTCY",
+  "start_est": 441.4,
+  "dur_est": 6.9,
+  "narration": "In the early morning hours of January nineteenth, two thousand twelve, Eastman Kodak filed for Chapter Eleven bankruptcy protection.",
+  "tags": [
+   "S11",
+   "S9"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A dark corporate headquarters tower before dawn in winter, only a few windows lit amber, snow falling, teal sky, cold and quiet",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A dark corporate headquarters tower before dawn in winter, only a few windows lit amber, snow falling, teal sky, cold and quiet.",
+  "image": "frames/raw/S61.jpg",
+  "from_v1": [
+   "S68"
+  ]
+ },
+ {
+  "id": "S62",
+  "chapter": "CHAPTER 8: BANKRUPTCY",
+  "start_est": 448.3,
+  "dur_est": 7.3,
+  "narration": "The New York Times noted that since two thousand four, the company had reported only one full year of profit.",
+  "tags": [
+   "S10"
+  ],
+  "motion": "slow pan right",
+  "scene": "A long dim corridor in a corporate office with closed doors and stacked cardboard boxes, a lone silhouetted figure walking away, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A long dim corridor in a corporate office with closed doors and stacked cardboard boxes, a lone silhouetted figure walking away, amber light, teal shadows.",
+  "image": "frames/raw/S62.jpg",
+  "from_v1": [
+   "S69"
+  ]
+ },
+ {
+  "id": "S63",
+  "chapter": "CHAPTER 8: BANKRUPTCY",
+  "start_est": 455.6,
+  "dur_est": 7.6,
+  "narration": "Kodak said it had about five point one billion dollars in assets and nearly six point eight billion dollars in debts.",
+  "tags": [
+   "S10"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "A balance scale tipped heavily to one side by stacks of paper documents, amber light, teal shadows, no writing",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A balance scale tipped heavily to one side by stacks of paper documents, amber light, teal shadows, no writing.",
+  "image": "frames/raw/S63.jpg",
+  "from_v1": [
+   "S70"
+  ]
+ },
+ {
+  "id": "S64",
+  "chapter": "CHAPTER 8: BANKRUPTCY",
+  "start_est": 463.2,
+  "dur_est": 10.9,
+  "narration": "During the bankruptcy, Kodak sold many of its patents for about five hundred twenty-five million dollars to a group of companies that included Apple, Google, Facebook, Amazon, Microsoft and Samsung.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan left",
+  "scene": "Glowing circuit-like patent drawings represented as abstract luminous diagrams floating above a table where silhouetted executives bid with raised hands, amber light, teal shadows, no text",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Glowing circuit-like patent drawings represented as abstract luminous diagrams floating above a table where silhouetted executives bid with raised hands, amber light, teal shadows, no text.",
+  "image": "frames/raw/S64.jpg",
+  "from_v1": [
+   "S71"
+  ]
+ },
+ {
+  "id": "S65",
+  "chapter": "CHAPTER 8: BANKRUPTCY",
+  "start_est": 474.1,
+  "dur_est": 6.6,
+  "narration": "It announced that it would stop making digital cameras, pocket video cameras, digital picture frames and inkjet printers.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "Shelves of discontinued digital cameras, small pocket video cameras, digital picture frames and inkjet printers covered with dust sheets in a dark warehouse, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Shelves of discontinued digital cameras, small pocket video cameras, digital picture frames and inkjet printers covered with dust sheets in a dark warehouse, amber light, teal shadows.",
+  "image": "frames/raw/S65.jpg",
+  "from_v1": [
+   "S72"
+  ]
+ },
+ {
+  "id": "S66",
+  "chapter": "CHAPTER 8: BANKRUPTCY",
+  "start_est": 480.7,
+  "dur_est": 8.4,
+  "narration": "On September third, two thousand thirteen, Kodak announced that it had emerged from bankruptcy as a technology company focused on imaging for business.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "A modern office lobby at dawn with glass walls, a silhouetted figure walking in toward the light, amber sunrise, teal shadows, a new beginning, no signs",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modern office lobby at dawn with glass walls, a silhouetted figure walking in toward the light, amber sunrise, teal shadows, a new beginning, no signs.",
+  "image": "frames/raw/S66.jpg",
+  "from_v1": [
+   "S73"
+  ]
+ },
+ {
+  "id": "S67",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 489.1,
+  "dur_est": 3.3,
+  "narration": "So what really killed Kodak? Not a buried camera.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A buried boxy 1970s prototype camera being uncovered from sand by a shaft of light, revealing it intact, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A buried boxy 1970s prototype camera being uncovered from sand by a shaft of light, revealing it intact, amber light, teal shadows.",
+  "image": "frames/raw/S67.jpg",
+  "from_v1": [
+   "S74"
+  ]
+ },
+ {
+  "id": "S68",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 492.4,
+  "dur_est": 5.5,
+  "narration": "Kodak saw digital coming, sold digital cameras, and for a time led the American market.",
+  "tags": [
+   "S2",
+   "S8"
+  ],
+  "motion": "slow pan left",
+  "scene": "A silhouetted executive looking through a telescope toward a distant digital horizon, while behind him shelves of film stretch away, amber light, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A silhouetted executive looking through a telescope toward a distant digital horizon, while behind him shelves of film stretch away, amber light, teal shadows.",
+  "image": "frames/raw/S68.jpg",
+  "from_v1": [
+   "S75"
+  ]
+ },
+ {
+  "id": "S69",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 497.9,
+  "dur_est": 7.3,
+  "narration": "What it could not replace was the profit. Film had been a business with few real rivals and high margins.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A lone golden vault with a heavy open door on a high rocky hill, its warm glow slowly fading into dusk, a crowded busy plain far below, teal sky, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A lone golden vault with a heavy open door on a high rocky hill, its warm glow slowly fading into dusk, a crowded busy plain far below, teal sky, no numbers.",
+  "image": "frames/raw/S69.jpg",
+  "from_v1": [
+   "S76",
+   "S77"
+  ]
+ },
+ {
+  "id": "S70",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 505.2,
+  "dur_est": 6.9,
+  "narration": "Digital cameras were a business with many rivals and thin margins, and then phones began to replace cameras altogether.",
+  "tags": [
+   "S2",
+   "S16"
+  ],
+  "motion": "slow pan right",
+  "scene": "A crowd of silhouetted shoppers choosing among many generic digital cameras in a busy electronics store, then glowing phone screens appearing in their hands, amber lights, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A crowd of silhouetted shoppers choosing among many generic digital cameras in a busy electronics store, then glowing phone screens appearing in their hands, amber lights, teal shadows.",
+  "image": "frames/raw/S70.jpg",
+  "from_v1": [
+   "S78"
+  ]
+ },
+ {
+  "id": "S71",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 512.1,
+  "dur_est": 5.8,
+  "narration": "Kodak's own patent even earned it billions from the very cameras that were replacing its film.",
+  "tags": [
+   "S7"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Streams of glowing coins flowing from many generic digital cameras into an old vault, amber and teal, ironic mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Streams of glowing coins flowing from many generic digital cameras into an old vault, amber and teal, ironic mood.",
+  "image": "frames/raw/S71.jpg",
+  "from_v1": [
+   "S79"
+  ]
+ },
+ {
+  "id": "S72",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 517.9,
+  "dur_est": 3.6,
+  "narration": "But the name did not disappear, and neither did film.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A strip of cinema film running through an old film projector, beam of amber light cutting through a dark theater, teal shadows",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A strip of cinema film running through an old film projector, beam of amber light cutting through a dark theater, teal shadows.",
+  "image": "frames/raw/S72.jpg",
+  "from_v1": [
+   "S80"
+  ]
+ },
+ {
+  "id": "S73",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 521.5,
+  "dur_est": 6.2,
+  "narration": "In February two thousand fifteen, Kodak signed motion picture film supply deals with six major Hollywood studios.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow zoom-in",
+  "scene": "A film set on a Hollywood soundstage with a large film camera on a dolly, crew as silhouettes, amber spotlights, teal shadows, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A film set on a Hollywood soundstage with a large film camera on a dolly, crew as silhouettes, amber spotlights, teal shadows, no logos.",
+  "image": "frames/raw/S73.jpg",
+  "from_v1": [
+   "S81"
+  ]
+ },
+ {
+  "id": "S74",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 527.7,
+  "dur_est": 7.3,
+  "narration": "In two thousand twenty-two, it said it would hire new film technicians as film photography enjoyed a revival among hobbyists.",
+  "tags": [
+   "S2"
+  ],
+  "motion": "slow pan right",
+  "scene": "Young hobbyist photographers as silhouettes seen from behind holding vintage film cameras in a sunlit city street, warm amber light, teal shadows, revival mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Young hobbyist photographers as silhouettes seen from behind holding vintage film cameras in a sunlit city street, warm amber light, teal shadows, revival mood.",
+  "image": "frames/raw/S74.jpg",
+  "from_v1": [
+   "S82"
+  ]
+ },
+ {
+  "id": "S75",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 535.0,
+  "dur_est": 5.1,
+  "narration": "And in two thousand twenty-five, Kodak took back direct sales of its consumer film.",
+  "tags": [
+   "S17"
+  ],
+  "motion": "slow zoom-out",
+  "scene": "Rolls of fresh consumer film on a factory coating machine in a darkroom lit by dim amber safelight, teal shadows, no labels",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: Rolls of fresh consumer film on a factory coating machine in a darkroom lit by dim amber safelight, teal shadows, no labels.",
+  "image": "frames/raw/S75.jpg",
+  "from_v1": [
+   "S83"
+  ]
+ },
+ {
+  "id": "S76",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 540.1,
+  "dur_est": 6.6,
+  "narration": "For the full year two thousand twenty-five, Kodak reported revenue of about one point oh seven billion dollars.",
+  "tags": [
+   "S18"
+  ],
+  "motion": "slow pan left",
+  "scene": "A modest small stack of coins on a dark desk beside a single roll of film, warm amber lamp, teal shadows, humble mood, no numbers",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modest small stack of coins on a dark desk beside a single roll of film, warm amber lamp, teal shadows, humble mood, no numbers.",
+  "image": "frames/raw/S76.jpg",
+  "from_v1": [
+   "S84"
+  ]
+ },
+ {
+  "id": "S77",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 546.7,
+  "dur_est": 5.8,
+  "narration": "The company that once ruled photography is much smaller now, but it is still making film.",
+  "tags": [],
+  "motion": "slow zoom-in",
+  "scene": "A modest modern factory building at dusk with warm amber windows, smaller than the huge old complex reflected faintly in a puddle in front, teal sky",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A modest modern factory building at dusk with warm amber windows, smaller than the huge old complex reflected faintly in a puddle in front, teal sky.",
+  "image": "frames/raw/S77.jpg",
+  "from_v1": [
+   "S85"
+  ]
+ },
+ {
+  "id": "S78",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 552.5,
+  "dur_est": 3.6,
+  "narration": "If you enjoyed this story, subscribe to Giants Go Bust.",
+  "tags": [],
+  "motion": "slow pan right",
+  "scene": "A calm wide landscape of a lake at golden hour with a lone tree, a strip of film unrolling into the sky like a ribbon of light, quiet strong ending feeling",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A calm wide landscape of a lake at golden hour with a lone tree, a strip of film unrolling into the sky like a ribbon of light, quiet strong ending feeling.",
+  "image": "frames/raw/S78.jpg",
+  "from_v1": [
+   "S86"
+  ]
+ },
+ {
+  "id": "S79",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 556.1,
+  "dur_est": 6.9,
+  "narration": "We tell the rise and fall of companies that looked unstoppable, and we check the legends against the sources.",
+  "tags": [],
+  "motion": "slow zoom-out",
+  "scene": "A wooden shelf holding a row of old cameras from different eras, from a 19th-century wooden box camera to a 1970s cartridge camera to an early-2000s compact digital camera, warm amber light, teal shadows, no logos",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A wooden shelf holding a row of old cameras from different eras, from a 19th-century wooden box camera to a 1970s cartridge camera to an early-2000s compact digital camera, warm amber light, teal shadows, no logos.",
+  "image": "frames/raw/S79.jpg",
+  "from_v1": [
+   "S87"
+  ]
+ },
+ {
+  "id": "S80",
+  "chapter": "CHAPTER 9: WHAT REALLY KILLED KODAK",
+  "start_est": 563.0,
+  "dur_est": 4.0,
+  "narration": "Thanks for watching, and I'll see you in the next one.",
+  "tags": [],
+  "motion": "slow pan left",
+  "scene": "A closing shot of a silhouetted figure walking along a lakeside path at twilight toward a glowing amber horizon, teal sky, gentle outro mood",
+  "prompt": "Cinematic documentary illustration, painterly semi-realistic digital matte painting, moody low-key lighting, warm tungsten amber and deep teal color grade, subtle film grain, shallow depth of field, 16:9 widescreen composition, main subject in the upper two thirds, darker uncluttered foreground at the bottom. People appear only as silhouettes, seen from behind, or tiny distant figures with no recognizable faces. Absolutely no text, no captions, no subtitles, no letters, no numbers, no real company logos or trademarks. Scene: A closing shot of a silhouetted figure walking along a lakeside path at twilight toward a glowing amber horizon, teal sky, gentle outro mood.",
+  "image": "frames/raw/S80.jpg",
+  "from_v1": [
+   "S88"
+  ]
+ }
+]

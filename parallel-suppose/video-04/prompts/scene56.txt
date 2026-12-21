@@ -1,0 +1,12 @@
+Scene 56 — CHAPTER 6: The Twist (GenerateImage, aspect_ratio 16:9)
+Status: GENERATED 2026-12-17 (Stage 3A), raw in frames/raw/S56.jpg
+
+EXACT PROMPT:
+A pond at the edge of an African village at dusk, reeds, still water, soft warm light, moody dusk color grade, deep teal blues and warm amber highlights. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark. Lower third of the frame kept calm and uncluttered for subtitles
+
+NARRATION:
+And it notes that the malaria mosquitoes it targets are thought to play a marginal role in ecosystems, because no single predator depends only on them.
+
+KEN BURNS: slow zoom out
+CLAIMS: M30
+ON-SCREEN SOURCE: Source: Target Malaria, FAQ

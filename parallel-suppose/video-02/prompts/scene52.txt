@@ -1,0 +1,12 @@
+Scene 52 — CHAPTER 7: The Twist (GenerateImage, aspect_ratio 16:9, 1280x720 -> Real-ESRGAN x4 -> 1920x1080 hd + 2560x1440 master)
+Date: 2026-12-16 (Israel time)
+
+EXACT PROMPT:
+Aerial view from a small plane of a large reef with pale white patches among turquoise water, bright natural daylight. Photorealistic cinematic still frame, 16:9 widescreen, natural light, shallow depth of field, rich fine detail, 35mm documentary film look, no text, no captions, no logos, no watermark
+
+NARRATION:
+On the Great Barrier Reef, Australia's marine science institute has documented mass bleaching in 1998, 2002, 2016, 2017, 2020, 2022, 2024 and 2025. The 2025 event was the sixth there since 2016.
+
+KEN BURNS: slow zoom in
+CLAIMS: C23
+ON-SCREEN SOURCE: Source: Australian Institute of Marine Science (AIMS)
