@@ -4,8 +4,8 @@
    "title": "The Twelve Houses",
    "author": "Howard Sasportas",
    "covers": {
-    "he": "12 הבתים וקיבוצם (עד עמ' 133)",
-    "en": "the 12 houses and their groupings (to p. 133)"
+    "he": "12 הבתים וקיבוצם (עד עמ' 132)",
+    "en": "the 12 houses and their groupings (to p. 132)"
    }
   }
  },
@@ -300,7 +300,7 @@
    "b": 7,
    "type": "axis",
    "book": "sasportas",
-   "pages": "70-76",
+   "pages": "70-76, 113",
    "he": "אני מול אתה: כמה לעמוד על שלי וכמה לשתף פעולה.",
    "en": "Me and you: how much to assert and how much to cooperate."
   },
@@ -309,7 +309,7 @@
    "b": 8,
    "type": "axis",
    "book": "sasportas",
-   "pages": "77-78",
+   "pages": "77-78, 115",
    "he": "שלי מול משותף: הערכים שלי פוגשים את הערכים של אחר.",
    "en": "Mine and ours: my values meet someone else's."
   },
@@ -318,7 +318,7 @@
    "b": 9,
    "type": "axis",
    "book": "sasportas",
-   "pages": "83-86",
+   "pages": "83-86, 119-121",
    "he": "פרטים מול תמונה גדולה: בשלישי אוספים, בתשיעי מסיקים.",
    "en": "Details and big picture: the third gathers, the ninth concludes."
   },
@@ -327,7 +327,7 @@
    "b": 10,
    "type": "axis",
    "book": "sasportas",
-   "pages": "87-90",
+   "pages": "87-90, 113",
    "he": "פרטי מול ציבורי: מה שבבית ומה שמציגים לעולם.",
    "en": "Private and public: who you are at home and what the world sees."
   },
@@ -336,7 +336,7 @@
    "b": 11,
    "type": "axis",
    "book": "sasportas",
-   "pages": "95",
+   "pages": "95, 115",
    "he": "ייחוד אישי מול קבוצה: ליצור בשביל עצמי או לתרום לכלל.",
    "en": "Personal specialness and the group: creating for yourself or contributing."
   },
@@ -345,7 +345,7 @@
    "b": 12,
    "type": "axis",
    "book": "sasportas",
-   "pages": "70, 99-107",
+   "pages": "70, 99-107, 120-121",
    "he": "הפרדה ודיוק מול אחדות: להגדיר גבולות, ולדעת גם להרפות.",
    "en": "Definition and oneness: drawing boundaries, and knowing how to let go."
   },
@@ -456,6 +456,114 @@
    "pages": "77",
    "he": "השותפות מעמיקה לשיתוף אמיתי ומשנה.",
    "en": "Partnership deepens into real, changing sharing."
+  },
+  {
+   "a": 1,
+   "b": 4,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "112-113",
+   "he": "הבית והמשפחה יכולים לתמוך בעצמאות או לבלום אותה.",
+   "en": "Home life can support your individuality or hold it back."
+  },
+  {
+   "a": 4,
+   "b": 7,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "113-114",
+   "he": "עניינים לא סגורים מהבית עלולים להיות מושלכים על בן או בת הזוג.",
+   "en": "Unfinished family business can be projected onto a partner."
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "114-115",
+   "he": "קריירה וזוגיות מתחרות על זמן ותשומת לב.",
+   "en": "Career and relationship compete for time and attention."
+  },
+  {
+   "a": 1,
+   "b": 10,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "114-115",
+   "he": "דרישות המקצוע והחברה מגבילות ספונטניות וחופש.",
+   "en": "The demands of career and society limit spontaneity."
+  },
+  {
+   "a": 2,
+   "b": 5,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "116-117",
+   "he": "ביטחון כלכלי מול זמן ליצירה ולהנאה.",
+   "en": "Financial security against time for creating and play."
+  },
+  {
+   "a": 5,
+   "b": 8,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "116-117",
+   "he": "שמחה וביטוי פוגשים רגשות כהים ואינטנסיביים; היצירה יכולה לנקות.",
+   "en": "Joy meets darker, intense feelings; creating can clear them."
+  },
+  {
+   "a": 8,
+   "b": 11,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "116-117",
+   "he": "רגשות עזים ותסביכים עלולים להקשות על חברות וקבוצה.",
+   "en": "Charged emotions can trouble friendships and groups."
+  },
+  {
+   "a": 2,
+   "b": 11,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "116-117",
+   "he": "רכוש וגבולות אישיים מול אידיאלים של שיתוף.",
+   "en": "Personal ownership and boundaries against group ideals."
+  },
+  {
+   "a": 3,
+   "b": 6,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "120-122",
+   "he": "חשיבה שעובדת שעות נוספות: ניתוח יתר, ויכולת להפוך ידע למעשה.",
+   "en": "An overworking mind: over-analysis, and turning knowledge into practice."
+  },
+  {
+   "a": 6,
+   "b": 9,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "120-122",
+   "he": "שגרה מעשית מול חיפוש האמת הגדולה: אי שקט, או משמעות בפרטים.",
+   "en": "Practical routine against the search for truth: restlessness, or meaning in details."
+  },
+  {
+   "a": 9,
+   "b": 12,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "122-123",
+   "he": "שני בתים בלי גבולות: השראה גדולה, וקושי להוריד אותה ליומיום.",
+   "en": "Two boundless houses: great inspiration, harder to ground."
+  },
+  {
+   "a": 3,
+   "b": 12,
+   "type": "square",
+   "book": "sasportas",
+   "pages": "122-123",
+   "he": "מה שנאמר מול מה שמורגש מתחת: תובנה חדה או בלבול.",
+   "en": "What is said against what is sensed: insight or confusion."
   }
  ],
  "groups": {
@@ -467,7 +575,7 @@
      9
     ],
     "book": "sasportas",
-    "pages": "109-132",
+    "pages": "123-127",
     "he": "בתי האש: זהות, ביטוי ומשמעות. ניצוץ ותנופה.",
     "en": "Fire houses: identity, expression and meaning. Spark and momentum."
    },
@@ -478,7 +586,7 @@
      10
     ],
     "book": "sasportas",
-    "pages": "128-129",
+    "pages": "127-129",
     "he": "בתי האדמה: משאבים, עבודה וקריירה. העולם המעשי.",
     "en": "Earth houses: resources, work and career. The practical world."
    },
@@ -489,7 +597,7 @@
      11
     ],
     "book": "sasportas",
-    "pages": "129-130",
+    "pages": "129-131",
     "he": "בתי האוויר: חשיבה, זוגיות וקבוצות. קשר ורעיונות.",
     "en": "Air houses: mind, partnership and groups. Relating and ideas."
    },
@@ -500,12 +608,12 @@
      12
     ],
     "book": "sasportas",
-    "pages": "130-132",
+    "pages": "131-132",
     "he": "בתי המים: בית, אינטימיות ותת מודע. עולם הרגש.",
     "en": "Water houses: home, intimacy and the unconscious. Feeling."
    }
   ],
-  "angular": [
+  "mode": [
    {
     "houses": [
      1,
@@ -514,9 +622,33 @@
      10
     ],
     "book": "sasportas",
-    "pages": "111-113",
+    "pages": "111-115",
     "he": "הבתים הזוויתיים: אני, בית, זוגיות וקריירה. ארבעה תחומים שלעתים מושכים לכיוונים שונים.",
     "en": "Angular houses: self, home, partner and career. Four areas that can pull against each other."
+   },
+   {
+    "houses": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "book": "sasportas",
+    "pages": "114-117",
+    "he": "הבתים העוקבים: מבססים ומפתחים את מה שהזוויתיים התחילו: משאבים, יצירה, שיתוף וקבוצה.",
+    "en": "Succedent houses: they consolidate what the angular houses start: resources, creation, sharing and group."
+   },
+   {
+    "houses": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "book": "sasportas",
+    "pages": "117-121",
+    "he": "הבתים הנופלים: מעבדים ומכוונים מחדש: חשיבה, שגרה, משמעות והתמסרות. לפי הספר הם חשובים יותר ממה שנהוג לחשוב.",
+    "en": "Cadent houses: they process and reorient: mind, routine, meaning and surrender. The book argues they matter more than usually thought."
    }
   ]
  }
