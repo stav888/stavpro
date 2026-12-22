@@ -8,4 +8,4 @@
 
 ## HIVEMIND
 
-[רשת הידע שמחברת בין הנקודות של הספרים](hivemind/README.md)
+[רשת הידע האסטרולוגית](hivemind/README.md)
