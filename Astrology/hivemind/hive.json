@@ -22,8 +22,16 @@
     {
      "he": "העדשה שדרכה פוגשים את החיים: איך מתחילים דברים, איך נכנסים למצב חדש. המזל העולה הוא הדרך אל השמש.",
      "en": "The lens through which life is met: how you start things and enter new phases. The rising sign is the path toward the Sun."
+    },
+    {
+     "he": "זהות בפעולה: הגוף, הסגנון והיוזמה שאחרים מזהים קודם.",
+     "en": "Identity in action: the body, style and initiative others notice first."
     }
-   ]
+   ],
+   "formula": {
+    "he": "פעולה בזהות",
+    "en": "Action in identity"
+   }
   },
   {
    "n": 2,
@@ -43,8 +51,16 @@
     {
      "he": "מה נותן תחושת ביטחון וערך: כסף, אבל גם ידע, כישרון או אמונה. מראה משאבים טבעיים שאפשר לפתח.",
      "en": "What gives a sense of safety and worth: money, but also knowledge, talent or belief. Shows resources that can be developed."
+    },
+    {
+     "he": "ביטחון חומרי הוא לא רק כסף: גם משאבים, יציבות וקשר לטבע.",
+     "en": "Material security is more than money: resources, steadiness and contact with nature."
     }
-   ]
+   ],
+   "formula": {
+    "he": "ביטחון בעולם החומר",
+    "en": "Security in the material world"
+   }
   },
   {
    "n": 3,
@@ -64,8 +80,16 @@
     {
      "he": "איך חושבים, מדברים ולומדים, ומה קולטים מהסביבה הקרובה: אחים, שכנים, בית ספר ונסיעות קצרות.",
      "en": "How you think, speak and learn, and what you take in from nearby: siblings, neighbours, school and short trips."
+    },
+    {
+     "he": "למידה דרך חילופי מידע: דיבור, כתיבה, אחים, שכנים ונסיעות קצרות.",
+     "en": "Learning through exchange: speech, writing, siblings, neighbours and short trips."
     }
-   ]
+   ],
+   "formula": {
+    "he": "למידה בקשר ומחשבה",
+    "en": "Learning in relating and thought"
+   }
   },
   {
    "n": 4,
@@ -85,8 +109,16 @@
     {
      "he": "המקום הפנימי שחוזרים אליו: בית, משפחת מוצא, ההורה הפחות גלוי, והאופן שבו סוגרים עניינים.",
      "en": "The inner place you return to: home, family of origin, the less visible parent, and how you bring things to a close."
+    },
+    {
+     "he": "פעולה מתוך רגש והרגל. צורך בפרטיות ובמקום שמחדש כוחות.",
+     "en": "Action from feeling and habit. A need for privacy and a place that restores you."
     }
-   ]
+   ],
+   "formula": {
+    "he": "פעולה ברגש ונפש",
+    "en": "Action in emotion and soul"
+   }
   },
   {
    "n": 5,
@@ -106,8 +138,16 @@
     {
      "he": "הצורך להיות מיוחד וליצור מתוך עצמך: אמנות, משחק, תחביבים, רומנטיקה, ילדים והילד הפנימי.",
      "en": "The need to be special and to create from within: art, play, hobbies, romance, children and the inner child."
+    },
+    {
+     "he": "זהות שמתחזקת דרך יצירה, אהבה והכרה. כל אלה דורשים לקחת סיכון.",
+     "en": "Identity grows through creating, loving and being seen, and all of these take risk."
     }
-   ]
+   ],
+   "formula": {
+    "he": "ביטחון בזהות",
+    "en": "Security in identity"
+   }
   },
   {
    "n": 6,
@@ -127,8 +167,16 @@
     {
      "he": "התאמה לגבולות היומיום: עבודה, הרגלים, שירות, וקשר בין גוף לנפש. כאן לומדים את המלאכה.",
      "en": "Adjusting to daily limits: work, habits, service and the body-mind link. Where the craft is learned."
+    },
+    {
+     "he": "לומדים את המגבלות מתוך העבודה והגוף: ענווה ואחריות על הבריאות.",
+     "en": "You learn your limits through work and body: humility and responsibility for health."
     }
-   ]
+   ],
+   "formula": {
+    "he": "למידה בעולם החומר",
+    "en": "Learning in the material world"
+   }
   },
   {
    "n": 7,
@@ -148,8 +196,16 @@
     {
      "he": "מה מחפשים בבן או בת זוג ובשותפים, ואילו תכונות בעצמנו אנחנו פוגשים דרך אחרים (השלכה).",
      "en": "What you look for in partners, and which of your own qualities you meet through others (projection)."
+    },
+    {
+     "he": "קשר אחד־על־אחד שמשפיע על שאר תחומי החיים.",
+     "en": "One-to-one partnership that spills into every other area."
     }
-   ]
+   ],
+   "formula": {
+    "he": "פעולה בקשר ומחשבה",
+    "en": "Action in relating and thought"
+   }
   },
   {
    "n": 8,
@@ -169,8 +225,16 @@
     {
      "he": "מה קורה כששני אנשים מתמזגים: משאבים משותפים, אינטימיות, סופים והתחלות חדשות, וריפוי של דפוסים ישנים.",
      "en": "What happens when two people merge: shared resources, intimacy, endings and new starts, and working through old patterns."
+    },
+    {
+     "he": "חיפוש ביטחון רגשי דרך מיזוג עם אחר. מגיע שקט כשמרפים מהאחיזה.",
+     "en": "Seeking emotional security by merging with another; peace comes as the grip loosens."
     }
-   ]
+   ],
+   "formula": {
+    "he": "ביטחון ברגש ונפש",
+    "en": "Security in emotion and soul"
+   }
   },
   {
    "n": 9,
@@ -190,8 +254,16 @@
     {
      "he": "החיפוש אחר משמעות וכיוון: אמונה, פילוסופיה, לימודים גבוהים, מסעות רחוקים וראייה מרחוק.",
      "en": "The search for meaning and direction: belief, philosophy, higher study, long journeys and the wider view."
+    },
+    {
+     "he": "לומדים מי אנחנו דרך מרחב: אמונה, פילוסופיה, מסעות ונקודת מבט רחבה.",
+     "en": "Learning who you are through space: belief, philosophy, journeys and a wide view."
     }
-   ]
+   ],
+   "formula": {
+    "he": "למידה בזהות",
+    "en": "Learning in identity"
+   }
   },
   {
    "n": 10,
@@ -211,8 +283,16 @@
     {
      "he": "מה נראה כלפי חוץ ועל מה רוצים להיות מוערכים: דרך מקצועית, סמכות, וההורה המעצב.",
      "en": "What shows in public and what you want to be respected for: vocation, authority and the shaping parent."
+    },
+    {
+     "he": "המוניטין נבנה ממה שעושים בפועל, ויש בו גם תחושת ייעוד.",
+     "en": "Reputation is built on what you actually do, often with a sense of calling."
     }
-   ]
+   ],
+   "formula": {
+    "he": "פעולה בעולם החומר",
+    "en": "Action in the material world"
+   }
   },
   {
    "n": 11,
@@ -233,8 +313,16 @@
     {
      "he": "להיות חלק ממשהו גדול יותר: חברים, קבוצות, מטרות חברתיות, תקוות ויעדים.",
      "en": "Being part of something larger: friends, groups, social causes, hopes and goals."
+    },
+    {
+     "he": "ביטחון חברתי ורעיוני: קבוצה שחולקת תחומי עניין, בלי לאבד מטרה אישית.",
+     "en": "Social and mental security: a group that shares your interests, without losing your own aim."
     }
-   ]
+   ],
+   "formula": {
+    "he": "ביטחון בקשר ומחשבה",
+    "en": "Security in relating and thought"
+   }
   },
   {
    "n": 12,
@@ -254,8 +342,16 @@
     {
      "he": "מה שפועל מתחת לפני השטח: דפוסים לא מודעים, חמלה, השראה, התבודדות ושירות. האתגר: לשחות בלי לטבוע.",
      "en": "What works below the surface: unconscious patterns, compassion, inspiration, retreat and service. The task: swim without drowning."
+    },
+    {
+     "he": "למידה רגשית דרך התבוננות, שירות והרפיה מדפוסי עבר.",
+     "en": "Emotional learning through reflection, service and releasing old patterns."
     }
-   ]
+   ],
+   "formula": {
+    "he": "למידה ברגש ונפש",
+    "en": "Learning in emotion and soul"
+   }
   }
  ],
  "edges": [
@@ -541,5 +637,78 @@
     "en": "Cadent houses: they process and reorient: mind, routine, meaning and surrender. The book argues they matter more than usually thought."
    }
   ]
+ },
+ "planets": {
+  "שמש": {
+   "he": "זהות וחיוניות",
+   "en": "identity and vitality"
+  },
+  "ירח": {
+   "he": "רגש ותגובה אוטומטית",
+   "en": "feeling and instinctive response"
+  },
+  "מרקורי": {
+   "he": "חשיבה ותקשורת",
+   "en": "mind and communication"
+  },
+  "ונוס": {
+   "he": "אהבה, ערכים והנאה",
+   "en": "love, values and pleasure"
+  },
+  "מאדים": {
+   "he": "אנרגיה, יוזמה ורצון",
+   "en": "energy, initiative and drive"
+  },
+  "צדק": {
+   "he": "אמון, צמיחה והרחבה",
+   "en": "faith, growth and expansion"
+  },
+  "שבתאי": {
+   "he": "משמעת, גבולות ואחריות",
+   "en": "discipline, limits and responsibility"
+  },
+  "אורנוס": {
+   "he": "שינוי, חופש ומקוריות",
+   "en": "change, freedom and originality"
+  },
+  "נפטון": {
+   "he": "דמיון, השראה וערפול",
+   "en": "imagination, inspiration and blur"
+  },
+  "פלוטו": {
+   "he": "עומק וטרנספורמציה",
+   "en": "depth and transformation"
+  }
+ },
+ "aspects": {
+  "צירוף": {
+   "tone": "merge",
+   "he": "שני כוחות מתמזגים ופועלים כאחד: ריכוז ועוצמה, ולפעמים קושי לראות את זה מבחוץ.",
+   "en": "Two forces fuse and act as one: focus and intensity, sometimes hard to see from outside."
+  },
+  "שישייה": {
+   "tone": "flow",
+   "he": "הזדמנות שמעוררת סקרנות ולמידה. היא מתממשת רק כשעושים צעד.",
+   "en": "An opening that sparks curiosity and learning. It pays off only when you take a step."
+  },
+  "ריבוע": {
+   "tone": "challenge",
+   "he": "חיכוך שדוחף לפעולה ולמבנה חדש. כשיש למתח אפיק, הוא הופך לכוח.",
+   "en": "Friction that pushes toward action and a new structure. Given an outlet, tension becomes strength."
+  },
+  "משולש": {
+   "tone": "flow",
+   "he": "זרימה טבעית וכישרון. קל לקחת אותו כמובן מאליו ולא להתאמץ.",
+   "en": "Natural flow and talent. Easy to take for granted and leave unused."
+  },
+  "ניגוד": {
+   "tone": "challenge",
+   "he": "שני קטבים שמחפשים איזון, ונוטים להשליך צד אחד על אנשים אחרים.",
+   "en": "Two poles seeking balance, with a habit of projecting one side onto other people."
+  }
+ },
+ "aspect_principle": {
+  "he": "היבט לא אומר מה יקרה, אלא כמה מאמץ נדרש. זווית מדויקת מורגשת יותר, ואף היבט אינו טוב או רע.",
+  "en": "An aspect does not say what will happen, only how much effort it takes. Tighter is stronger, and none is good or bad."
  }
 }
