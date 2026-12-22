@@ -2659,6 +2659,10 @@
   "yod": {
    "he": "יוד (אצבע): שני כוכבים בשישייה ושניהם ב-150 מעלות לשלישי. צורך חוזר בהתאמה, שלעיתים מוביל לנקודת פנייה.",
    "en": "Yod: two planets sextile, both 150 degrees from a third. A recurring need to adjust that can lead to a turning point."
+  },
+  "mystic": {
+   "he": "מלבן מיסטי: שני ניגודים המחוברים במשולשים ושישיות. מתח בין קטבים עם דרכים נוחות ליישב אותו.",
+   "en": "Mystic rectangle: two oppositions linked by trines and sextiles. Polar tension with easy ways to settle it."
   }
  },
  "apex": {
@@ -2702,5 +2706,181 @@
    "he": "עוצמה וחקירה עד הסוף; להיזהר מאובססיה",
    "en": "intensity and digging to the end; beware obsession"
   }
- }
+ },
+ "asc": {
+  "שמש": {
+   "he": "כמה מעצמך להראות החוצה הוא נושא מרכזי; דחף יצירתי שקשה להתעלם ממנו",
+   "en": "how much of your true self to show is a central theme; a creative drive others notice"
+  },
+  "ירח": {
+   "he": "תחושות אינטואיטיביות ורגישות לסביבה; הצרכים הרגשיים ניכרים כלפי חוץ",
+   "en": "intuitive sensing and sensitivity to surroundings; emotional needs show outwardly"
+  },
+  "מרקורי": {
+   "he": "מיומנות ושכל שמבקשים ביטוי; דיבור, חיבורים ורצון להבין",
+   "en": "skill and intellect seeking expression; talking, connecting and wanting to understand"
+  },
+  "ונוס": {
+   "he": "קשרים ואהבה מעצבים את הגישה לחיים; חוש אסתטי וטעם מעודן",
+   "en": "ties and affection shape your approach to life; an artistic sense and refined taste"
+  },
+  "מאדים": {
+   "he": "יוזמה, ישירות ולפעמים תוקפנות כלפי חוץ; אנרגיה גופנית והובלה",
+   "en": "initiative, directness and sometimes aggression; physical energy and leading"
+  },
+  "צדק": {
+   "he": "ביטחון, פתיחות ורוחב דעת; אופטימיות שצובעת את הגישה לחיים",
+   "en": "confidence, openness and broad views; optimism colouring your approach to life"
+  },
+  "שבתאי": {
+   "he": "אחריות ושאפתנות כלפי חוץ; טון רציני, מעשי ואמין",
+   "en": "responsibility and ambition on show; a serious, practical and reliable tone"
+  },
+  "אורנוס": {
+   "he": "עצמאות וייחודיות; גישה לא צפויה ולא שגרתית וצמא לחדש",
+   "en": "independence and uniqueness; an unpredictable approach and a craving for the new"
+  },
+  "נפטון": {
+   "he": "חמלה, דמיון ורוחניות; רגישות גם בגוף להשפעות מבחוץ",
+   "en": "compassion, imagination and spirit; even the body is sensitive to outside influences"
+  },
+  "פלוטו": {
+   "he": "עוצמה, פרטיות עמוקה וחדות ראייה; כוח רצון חזק לטוב ולרע",
+   "en": "intensity, deep privacy and penetrating insight; strong will for better or worse"
+  }
+ },
+ "apex_yod": {
+  "שמש": {
+   "he": "אחרי שנים של תחושה שאתה לא במקום, נפתחת דרך להגשים את עצמך ולהוביל",
+   "en": "after years of feeling out of place, a path opens to realise yourself and lead"
+  },
+  "ירח": {
+   "he": "הסתגלות רגשית ארוכה מובילה לדרך שבה הטיפול והרגישות שלך נחוצים",
+   "en": "long emotional adjustment leads to a path where your care and sensitivity are needed"
+  },
+  "מרקורי": {
+   "he": "תקופה של ליטוש החשיבה מובילה לתפקיד של למידה, כתיבה או תיווך",
+   "en": "a time of refining your thinking leads to a role in learning, writing or mediating"
+  },
+  "ונוס": {
+   "he": "מתחושת זרות בחברה אל שותפויות, ערכים משותפים והערכה עצמית",
+   "en": "from social awkwardness toward partnership, shared values and self-worth"
+  },
+  "מאדים": {
+   "he": "אחרי אנרגיה מפוזרת מגיע רגע שדורש החלטיות, עצמאות ואומץ להתחיל",
+   "en": "after scattered energy comes a moment asking for decisiveness, independence and courage"
+  },
+  "צדק": {
+   "he": "מעזיבת אמונה ישנה אל השקפה רחבה והשפעה נדיבה; דורש סבלנות",
+   "en": "from dropping an old belief to a wider view and generous influence; it takes patience"
+  },
+  "שבתאי": {
+   "he": "ביטחון שנבנה לאט מתוך תחושת חוסר; אחריות ומטרה ארוכת טווח, בלי קיצורי דרך",
+   "en": "confidence built slowly out of inadequacy; responsibility and a long goal, no shortcuts"
+  },
+  "אורנוס": {
+   "he": "מתחושת שונות אל חידוש וחופש; השינוי עשוי להגיע בפתאומיות",
+   "en": "from feeling different toward innovation and freedom; the change may come suddenly"
+  },
+  "נפטון": {
+   "he": "מבריחה מהמציאות אל נתינה, השראה ואידיאל, לעיתים אחרי תקופת התבודדות",
+   "en": "from escaping reality toward service, inspiration and an ideal, often after time alone"
+  },
+  "פלוטו": {
+   "he": "משהו ישן צריך להסתיים; עומק וריכוז שהופכים לכוח להתחדש",
+   "en": "something old has to end; depth and focus become the power to start over"
+  }
+ },
+ "quality": [
+  {
+   "he": "קרדינלי: יוזמה ותנועה. להיזהר מחיפזון ומדברים שלא נסגרים.",
+   "en": "Cardinal: initiative and motion. Watch for haste and unfinished business."
+  },
+  {
+   "he": "קבוע: התמדה וסיבולת. להיזהר מעקשנות ומתקיעות.",
+   "en": "Fixed: persistence and endurance. Watch for stubbornness and feeling stuck."
+  },
+  {
+   "he": "משתנה: גמישות ולמידה. להיזהר מפיזור ועצבנות.",
+   "en": "Mutable: flexibility and learning. Watch for scattering and nerves."
+  }
+ ],
+ "trine_element": [
+  {
+   "he": "באש: ביטחון, השראה והרפתקה; קל להישרף או להסתמך על מזל.",
+   "en": "In fire: confidence, inspiration and adventure; easy to burn out or trust luck."
+  },
+  {
+   "he": "באדמה: יציבות, בנייה וחוש מעשי; קל להישאר במוכר.",
+   "en": "In earth: stability, building and practical sense; easy to stay with the familiar."
+  },
+  {
+   "he": "באוויר: רעיונות, שיחה וחברה; קל להתנתק מהרגש.",
+   "en": "In air: ideas, talk and company; easy to drift away from feeling."
+  },
+  {
+   "he": "במים: אמפתיה ואינטואיציה; קל לברוח פנימה.",
+   "en": "In water: empathy and intuition; easy to retreat inward."
+  }
+ ],
+ "empty_leg": {
+  "he": "הנקודה שמול הקודקוד ({sign}) מראה איפה אפשר לפרוק את המתח ולמצוא איזון.",
+  "en": "The point opposite the apex ({sign}) shows where the tension can find release and balance."
+ },
+ "reaction": {
+  "he": "הנקודה שמול הקודקוד ({sign}) היא נקודת תגובה: כשהיא מופעלת, ההתאמה דורשת תשומת לב.",
+  "en": "The point opposite the apex ({sign}) is a reaction point: when stirred, the adjustment asks for attention."
+ },
+ "phase": {
+  "waxing": {
+   "he": "שלב עולה: בונים את זה מתוך עשייה וניסיון אישי",
+   "en": "Waxing phase: built through doing and personal experience"
+  },
+  "waning": {
+   "he": "שלב יורד: מבינים את זה דרך קשרים והתבוננות",
+   "en": "Waning phase: understood through relating and reflection"
+  },
+  "ריבוע": {
+   "waxing": {
+    "he": "ריבוע תחתון: המתח סביב ביטחון ורגש",
+    "en": "Lower square: tension around security and feeling"
+   },
+   "waning": {
+    "he": "ריבוע עליון: המתח סביב אחריות ומעמד",
+    "en": "Upper square: tension around responsibility and standing"
+   }
+  },
+  "משולש": {
+   "waxing": {
+    "he": "משולש תחתון: זורם ביצירה ובהנאה",
+    "en": "Lower trine: flows through creativity and enjoyment"
+   },
+   "waning": {
+    "he": "משולש עליון: זורם באמונה ובאידיאלים",
+    "en": "Upper trine: flows through faith and ideals"
+   }
+  }
+ },
+ "principle_aspects": [
+  {
+   "he": "היבט מדויק מורגש חזק יותר; כדאי להתחיל מההדוקים ביותר.",
+   "en": "A tight aspect is felt more; start with the closest ones."
+  },
+  {
+   "he": "שני הכוכבים משפיעים זה על זה בכל היבט; אותו זוג יכול להתבטא גם בטוב וגם ברע.",
+   "en": "The two planets affect each other in any aspect; the same pair can show both well and badly."
+  },
+  {
+   "he": "מזל נוח לכוכב מרכך היבט קשה, ומזל לא נוח מקשה גם על היבט זורם.",
+   "en": "A comfortable sign softens a hard aspect; an awkward one complicates even an easy one."
+  },
+  {
+   "he": "היבטים בין שלושת הכוכבים החיצוניים בלבד משותפים לדור שלם ופחות אישיים.",
+   "en": "Aspects among the three outer planets alone are shared by a generation, so less personal."
+  },
+  {
+   "he": "היבט הוא שלב במחזור של שני כוכבים, לא ציון טוב או רע.",
+   "en": "An aspect is a stage in a cycle between two planets, not a good or bad mark."
+  }
+ ]
 }
