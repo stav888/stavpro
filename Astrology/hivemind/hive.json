@@ -281,7 +281,7 @@
    ],
    "sources": [
     {
-     "he": "מה נראה כלפי חוץ ועל מה רוצים להיות מוערכים: דרך מקצועית, סמכות, וההורה המעצב.",
+     "he": "מה נראה כלפי חוץ ועל מה רוצים להיות מוערכים: דרך מקצועית, סמכות, וההורה שעיצב אותך.",
      "en": "What shows in public and what you want to be respected for: vocation, authority and the shaping parent."
     },
     {
@@ -527,7 +527,7 @@
    "a": 8,
    "b": 11,
    "type": "square",
-   "he": "רגשות עזים ותסביכים עלולים להקשות על חברות וקבוצה.",
+   "he": "רגשות עזים ומתחים פנימיים עלולים להקשות על חברות וקבוצה.",
    "en": "Charged emotions can trouble friendships and groups."
   },
   {
@@ -754,7 +754,7 @@
     "en": "Ambition and influence; career at the cost of relationships."
    },
    "11": {
-    "he": "חברים ומטרות גבוהות; נטייה להשתלט בקבוצה.",
+    "he": "חברים ומטרות גבוהות; נטייה להוביל בתקיפות בקבוצה.",
     "en": "Friends and high goals; tendency to dominate the group."
    },
    "12": {
@@ -780,7 +780,7 @@
     "en": "A need to protect and nurture; deep family ties, changes of home."
    },
    "5": {
-    "he": "הלב מוביל באהבה וביצירה; רכושנות.",
+    "he": "הלב מוביל באהבה וביצירה, ולפעמים עם רכושנות.",
     "en": "The heart leads in love and art; possessiveness."
    },
    "6": {
@@ -850,7 +850,7 @@
     "en": "Inquisitive and quick to connect; quick promises."
    },
    "10": {
-    "he": "מקצוע של ידע ותקשורת; אי יציבות בדרך.",
+    "he": "מקצוע של ידע ותקשורת, והדרך יכולה להשתנות.",
     "en": "A path of knowledge and communication; an unsteady road."
    },
    "11": {
@@ -900,7 +900,7 @@
     "en": "Openness to other cultures; longing for the unreachable."
    },
    "10": {
-    "he": "דיפלומטיה, אסתטיקה וחיבה מהציבור.",
+    "he": "דיפלומטיה, אסתטיקה ויכולת להתחבב על הציבור.",
     "en": "Diplomacy, aesthetics and public goodwill."
    },
    "11": {
@@ -1210,6 +1210,1140 @@
    "12": {
     "he": "צורך להבין לעומק; שמירת רגשות וטינה.",
     "en": "A drive to understand deeply; guarded feelings and resentment."
+   }
+  }
+ },
+ "inSign": {
+  "שמש": [
+   {
+    "he": "יוזמה, אומץ ורצון להיות ראשון; סבלנות נלמדת בדרך",
+    "en": "initiative, courage and a wish to go first; patience is learned on the way"
+   },
+   {
+    "he": "יציבות, התמדה ואהבה לדברים טובים ומוחשיים; שינוי לוקח זמן",
+    "en": "steadiness, persistence and love of tangible good things; change takes time"
+   },
+   {
+    "he": "סקרנות וצורך מתמיד לדבר, לשאול ולחבר בין אנשים",
+    "en": "curiosity and a constant need to talk, ask and connect people"
+   },
+   {
+    "he": "רגישות, זיכרון וצורך בבית ובתחושת שייכות",
+    "en": "sensitivity, memory and a need for home and belonging"
+   },
+   {
+    "he": "לב רחב, יצירתיות ורצון להוביל ולהיות נראה",
+    "en": "a generous heart, creativity and a wish to lead and be seen"
+   },
+   {
+    "he": "דיוק, ניתוח ושירות; הביקורת העצמית יכולה להכביד",
+    "en": "precision, analysis and service; self-criticism can weigh on you"
+   },
+   {
+    "he": "חיפוש איזון, שותפות ויופי; ההחלטה דורשת לשקול את שני הצדדים",
+    "en": "a search for balance, partnership and beauty; deciding means weighing both sides"
+   },
+   {
+    "he": "עוצמה רגשית, נחישות ויכולת לראות מתחת לפני השטח",
+    "en": "emotional intensity, resolve and an eye for what lies beneath"
+   },
+   {
+    "he": "אופטימיות, חופש וחיפוש משמעות; הישירות לפעמים מקדימה את הטאקט",
+    "en": "optimism, freedom and a search for meaning; bluntness can outrun tact"
+   },
+   {
+    "he": "שאפתנות, אחריות ובנייה איטית לאורך זמן",
+    "en": "ambition, responsibility and slow building over time"
+   },
+   {
+    "he": "מקוריות, עצמאות ואכפתיות לקבוצה; קרבה רגשית מגיעה בקצב שלך",
+    "en": "originality, independence and care for the group; closeness comes at your pace"
+   },
+   {
+    "he": "חמלה, דמיון ואינטואיציה; כדאי לשמור על גבולות",
+    "en": "compassion, imagination and intuition; boundaries are worth keeping"
+   }
+  ],
+  "ירח": [
+   {
+    "he": "תגובה רגשית מהירה ובטוחה בעצמה; המרדף מרגש אותך יותר מההגעה",
+    "en": "a fast, confident emotional response; the chase excites you more than arriving"
+   },
+   {
+    "he": "רוגע מעשי וסבלנות; ביטחון מגיע מדברים יציבים",
+    "en": "practical calm and patience; security comes from stable things"
+   },
+   {
+    "he": "את הרגש אתה מנתח ומדבר עליו כדי להבין אותו",
+    "en": "you analyze and talk about feelings in order to understand them"
+   },
+   {
+    "he": "עולם רגשי עמוק שנשמר בפנים; קליטה וזיכרון חזקים",
+    "en": "a deep inner emotional world; strong receptivity and memory"
+   },
+   {
+    "he": "הדרך אליך עוברת בלב; מה שלא נוגע ברגש פחות מעניין",
+    "en": "the way to you is through the heart; what leaves you cold interests you less"
+   },
+   {
+    "he": "רגש שמתבטא בסדר ובעזרה; נטייה לדאוג לפרטים",
+    "en": "feeling expressed through order and help; a tendency to worry over details"
+   },
+   {
+    "he": "צורך בהרמוניה ובסביבה יפה; מריבות וגסות מתישות",
+    "en": "a need for harmony and beauty; quarrels and coarseness wear you out"
+   },
+   {
+    "he": "רגשות חזקים שנשמרים בסוד; נאמנות ועוצמה",
+    "en": "strong feelings kept private; loyalty and intensity"
+   },
+   {
+    "he": "מבט חד וקדימה; צורך במרחב, באנשים חדשים ובמסע",
+    "en": "a quick forward-looking mind; a need for space, new people and travel"
+   },
+   {
+    "he": "זהירות ורצון להשתמש בידע למעשה; הרגש מאופק",
+    "en": "caution and a wish to put knowledge to use; feelings stay restrained"
+   },
+   {
+    "he": "מבט פתוח והגיוני על רגשות, בלי קיצוניות",
+    "en": "an open, reasoned view of feelings, without extremes"
+   },
+   {
+    "he": "דמיון ורומנטיקה עזים; כדאי לבדוק את הרושם מול המציאות",
+    "en": "vivid imagination and romance; check impressions against reality"
+   }
+  ],
+  "מרקורי": [
+   {
+    "he": "חשיבה מהירה ודיבור ישיר; קוצר רוח",
+    "en": "quick thinking and direct speech; impatience"
+   },
+   {
+    "he": "חשיבה מעשית, זיכרון טוב ודעה שקשה להזיז",
+    "en": "practical thinking, good memory and opinions hard to move"
+   },
+   {
+    "he": "מחשבה זריזה ורב-גונית; להעמיק לפני שקופצים הלאה",
+    "en": "a nimble, versatile mind; go deeper before jumping on"
+   },
+   {
+    "he": "חשיבה אינטואיטיבית ואישית, מושפעת ממצב הרוח",
+    "en": "intuitive, personal thinking, colored by mood"
+   },
+   {
+    "he": "ביטוי משכנע ויכולת ארגון",
+    "en": "persuasive expression and a talent for organizing"
+   },
+   {
+    "he": "ניתוח חד ותשומת לב לפרטים; לשים לב לקטנוניות ולעומס",
+    "en": "sharp analysis and attention to detail; watch for nitpicking and overwork"
+   },
+   {
+    "he": "שקילה הוגנת של שני הצדדים ודיבור דיפלומטי",
+    "en": "fair weighing of both sides and diplomatic speech"
+   },
+   {
+    "he": "חקירה עמוקה; הלשון יכולה להיות עוקצנית",
+    "en": "probing inquiry; the tongue can turn sarcastic"
+   },
+   {
+    "he": "כנות ומחשבה חופשית ורחבה; המיקוד בורח",
+    "en": "frank, free and broad thinking; focus slips"
+   },
+   {
+    "he": "חשיבה שיטתית ורצינית",
+    "en": "methodical, serious thinking"
+   },
+   {
+    "he": "חשיבה ממציאה והבנה טובה של אנשים",
+    "en": "inventive thinking and a good read on people"
+   },
+   {
+    "he": "אינטואיציה ודמיון; הביטחון בדעתך נבנה לאט",
+    "en": "intuition and imagination; confidence in your view builds slowly"
+   }
+  ],
+  "ונוס": [
+   {
+    "he": "התאהבות מהירה וצורך בריגוש",
+    "en": "falling fast and needing excitement"
+   },
+   {
+    "he": "חיבה חמה ואיטית; נטייה לרכושנות",
+    "en": "warm, slow affection; a possessive streak"
+   },
+   {
+    "he": "קשר מתחיל בשיחה; קלילות ומגוון",
+    "en": "connection starts in conversation; lightness and variety"
+   },
+   {
+    "he": "צורך בביטחון, בבית ובטיפוח הדדי",
+    "en": "a need for security, home and mutual care"
+   },
+   {
+    "he": "נדיבות באהבה ורצון לתשומת לב",
+    "en": "generosity in love and a wish for attention"
+   },
+   {
+    "he": "אהבה זהירה שמתבטאת במעשים; ביקורתיות",
+    "en": "careful love shown in deeds; a critical eye"
+   },
+   {
+    "he": "רומנטיקה, אסתטיקה ושאיפה לזוגיות שוויונית",
+    "en": "romance, aesthetics and a wish for equal partnership"
+   },
+   {
+    "he": "אהבה עזה ועמוקה; קנאה יכולה להתעורר",
+    "en": "intense, deep love; jealousy can stir"
+   },
+   {
+    "he": "אהבה להרפתקה וצורך בחופש",
+    "en": "love of adventure and a need for freedom"
+   },
+   {
+    "he": "נאמנות ורצינות, עם איפוק בביטוי",
+    "en": "loyalty and seriousness, with reserve in showing it"
+   },
+   {
+    "he": "חברות קודמת לכול; חופש בתוך הקשר",
+    "en": "friendship comes first; freedom within the bond"
+   },
+   {
+    "he": "רוך ונתינה; לא לשכוח את עצמך",
+    "en": "tenderness and giving; don't forget yourself"
+   }
+  ],
+  "מאדים": [
+   {
+    "he": "כוח, ביטחון ופעולה גלויה; ברור לכולם מה אתה חושב",
+    "en": "force, confidence and open action; people know where you stand"
+   },
+   {
+    "he": "אנרגיה איטית ועקבית שמגיעה ליעד בהתמדה",
+    "en": "slow, steady energy that gets there by persistence"
+   },
+   {
+    "he": "האנרגיה בראש: תפיסה חדה והחלטה מהירה",
+    "en": "energy in the mind: sharp grasp and fast conclusions"
+   },
+   {
+    "he": "רצון חזק ושקט שפועל בהדרגה, כמו גלים",
+    "en": "a strong, quiet will that works gradually, like waves"
+   },
+   {
+    "he": "תוכניות גדולות והדחף להוציא אותן לפועל",
+    "en": "big plans and the drive to carry them out"
+   },
+   {
+    "he": "חריצות ושיטה; שאפתנות שלא תמיד רואים",
+    "en": "diligence and method; ambition that isn't always visible"
+   },
+   {
+    "he": "אנרגיה שעולה ויורדת, ומושקעת בעיקר בקשרים",
+    "en": "energy that rises and falls, spent mostly on relationships"
+   },
+   {
+    "he": "עקביות ונחישות בלתי מתפשרת",
+    "en": "persistence and relentless resolve"
+   },
+   {
+    "he": "פרצי אומץ ועצמאות; קל להסיח את דעתך",
+    "en": "bursts of courage and independence; easily distracted"
+   },
+   {
+    "he": "כוח מבוקר, עמידות ונוכחות",
+    "en": "controlled power, endurance and presence"
+   },
+   {
+    "he": "פעולה אחרי שכנוע שכלי, לרוב עם אנשים",
+    "en": "action after intellectual commitment, often with people"
+   },
+   {
+    "he": "כוחך לעורר רגש ודמיון",
+    "en": "your strength is stirring feeling and imagination"
+   }
+  ],
+  "צדק": [
+   {
+    "he": "צמיחה כשאתה עצמאי ומוביל",
+    "en": "growth when you are independent and leading"
+   },
+   {
+    "he": "שפע דרך סבלנות וטיפוח משאבים",
+    "en": "abundance through patience and tending resources"
+   },
+   {
+    "he": "הזדמנויות דרך סקרנות ואנשים",
+    "en": "opportunities through curiosity and people"
+   },
+   {
+    "he": "טוב לב, הומור וזיכרון שפותחים דלתות",
+    "en": "kindness, humor and memory that open doors"
+   },
+   {
+    "he": "יכולת להגיע לקהל ולהלהיב",
+    "en": "a gift for reaching and inspiring an audience"
+   },
+   {
+    "he": "הצלחה מתחביב ומעבודה מדוקדקת שמתחילה בקטן",
+    "en": "success from a hobby and careful work that starts small"
+   },
+   {
+    "he": "קסם ועין ליופי כמקור להזדמנויות",
+    "en": "charm and an eye for beauty as a source of openings"
+   },
+   {
+    "he": "כוח רצון, מגנטיות ויכולת לחשוף מה שמוסתר",
+    "en": "willpower, magnetism and a knack for uncovering the hidden"
+   },
+   {
+    "he": "נדיבות, אהבת חיים ורוחב אופק",
+    "en": "generosity, love of life and breadth of vision"
+   },
+   {
+    "he": "התקדמות דרך עבודה קשה ושאפתנות",
+    "en": "advancement through hard work and ambition"
+   },
+   {
+    "he": "מזל דרך חברים ורעיונות לעתיד",
+    "en": "good openings through friends and ideas about the future"
+   },
+   {
+    "he": "צמיחה כשאתה פוגש אנשים מהלב",
+    "en": "growth when you meet people from the heart"
+   }
+  ],
+  "שבתאי": [
+   {
+    "he": "השיעור: להתמיד ביוזמה ולא להתנדנד בין תוקף להיסוס",
+    "en": "the lesson: hold your initiative instead of swinging between force and doubt"
+   },
+   {
+    "he": "השיעור: אחריות בלי להתאבן בעקשנות",
+    "en": "the lesson: responsibility without hardening into stubbornness"
+   },
+   {
+    "he": "מחשבה חדה שמעמיקה עם הזמן",
+    "en": "a sharp mind that deepens with time"
+   },
+   {
+    "he": "השיעור: עצמאות רגשית ומידה בהנאות",
+    "en": "the lesson: emotional independence and measure in pleasures"
+   },
+   {
+    "he": "השיעור: להרשות לחום להופיע גם כשקשה; גאווה ועמוד שדרה",
+    "en": "the lesson: let warmth show even when it is hard; pride and backbone"
+   },
+   {
+    "he": "שיטתיות, ארגון ונכונות לעבוד קשה",
+    "en": "method, organization and willingness to work hard"
+   },
+   {
+    "he": "שיקול דעת ותחושה מתי לתקוף ומתי לרכך",
+    "en": "good judgment and a sense of when to push and when to soften"
+   },
+   {
+    "he": "הבנה עמוקה של מניעים; לשמור שלא תהפוך לשליטה",
+    "en": "deep insight into motives; keep it from turning into control"
+   },
+   {
+    "he": "סבלנות והתמדה נלמדות דרך עיכובים",
+    "en": "patience and perseverance learned through delays"
+   },
+   {
+    "he": "שאפתנות ועצמאות; להיזהר מקשיחות",
+    "en": "ambition and independence; beware of rigidity"
+   },
+   {
+    "he": "אמינות, משמעת וכישרון לעבוד עם אנשים",
+    "en": "reliability, discipline and a talent for working with people"
+   },
+   {
+    "he": "חוכמה והבחנה; את הדמיון כדאי להפוך ליצירה",
+    "en": "wisdom and discernment; turn imagination into something made"
+   }
+  ],
+  "אורנוס": [
+   {
+    "he": "מקוריות ורצון לנהל בעצמך; ישירות חדה",
+    "en": "originality and a wish to run things; sharp bluntness"
+   },
+   {
+    "he": "נחישות שמביאה תוצאות",
+    "en": "determination that produces results"
+   },
+   {
+    "he": "רעיונות ויכולת לשכנע",
+    "en": "ideas and the power to persuade"
+   },
+   {
+    "he": "אינטואיציה ורגישות לאחרים",
+    "en": "intuition and sensitivity to others"
+   },
+   {
+    "he": "ביטוי דרך מנהיגות ויצירה",
+    "en": "expression through leadership and creativity"
+   },
+   {
+    "he": "ניתוח ושכל ישר עם רצון לשפר",
+    "en": "analysis and common sense with a wish to improve things"
+   },
+   {
+    "he": "קשרים לא שגרתיים",
+    "en": "unconventional partnerships"
+   },
+   {
+    "he": "מבט חודר ועוצמה פנימית",
+    "en": "a penetrating mind and inner power"
+   },
+   {
+    "he": "מרד בנוקשות ורוח חלוצית",
+    "en": "rebellion against rigidity and a pioneering spirit"
+   },
+   {
+    "he": "רצון להצליח ולהחזיק בסמכות",
+    "en": "a will to succeed and hold authority"
+   },
+   {
+    "he": "המצאה והשפעה על קהל רחב",
+    "en": "invention and influence on a wide circle"
+   },
+   {
+    "he": "הבנת רגשות אנושיים שמוצאת ביטוי ביצירה",
+    "en": "insight into human feeling that finds creative form"
+   }
+  ],
+  "נפטון": [
+   {
+    "he": "דור של אידיאלים ורוח רפורמה",
+    "en": "a generation of ideals and reform"
+   },
+   {
+    "he": "דור שמעמיק בשאלה מה באמת בעל ערך",
+    "en": "a generation asking what is truly valuable"
+   },
+   {
+    "he": "דור של דמיון וביטוי",
+    "en": "a generation of imagination and expression"
+   },
+   {
+    "he": "דור שקשור לבית, למשפחה ולחמלה",
+    "en": "a generation tied to home, family and compassion"
+   },
+   {
+    "he": "דור של חלומות גדולים ומנהיגות",
+    "en": "a generation of big dreams and leadership"
+   },
+   {
+    "he": "דור של שירות וביקורת על המקובל",
+    "en": "a generation of service that questions convention"
+   },
+   {
+    "he": "דור שמחפש הרמוניה ואהבה",
+    "en": "a generation seeking harmony and love"
+   },
+   {
+    "he": "דור של עומק רגשי וחשיפת האמת",
+    "en": "a generation of emotional depth and uncovering truth"
+   },
+   {
+    "he": "דור של חיפוש רוחני, ידע ופילוסופיה",
+    "en": "a generation of spiritual search, learning and philosophy"
+   },
+   {
+    "he": "דור יסודי ומעשי, נאמן למטרה",
+    "en": "a thorough, practical generation committed to its purpose"
+   },
+   {
+    "he": "דור של צדק חברתי וחזון",
+    "en": "a generation of social justice and vision"
+   },
+   {
+    "he": "דור של רוחניות ויצירה",
+    "en": "a generation of spirituality and creativity"
+   }
+  ],
+  "פלוטו": [
+   {
+    "he": "דור של פריצת גבולות וחלוציות",
+    "en": "a generation that breaks frontiers"
+   },
+   {
+    "he": "דור של טלטלה סביב רכוש וערכים",
+    "en": "a generation shaken around property and values"
+   },
+   {
+    "he": "דור של מהפכה בתקשורת",
+    "en": "a generation of a revolution in communication"
+   },
+   {
+    "he": "דור של שינוי בבית ובמשפחה",
+    "en": "a generation of change in home and family"
+   },
+   {
+    "he": "דור של מאבקי כוח ונדיבות גדולה",
+    "en": "a generation of power struggles and great generosity"
+   },
+   {
+    "he": "דור של שינוי חברתי ושירות",
+    "en": "a generation of social change and service"
+   },
+   {
+    "he": "דור שמשנה את הדרך לשלום ולקשרים",
+    "en": "a generation reshaping peace and relationships"
+   },
+   {
+    "he": "דור של שאלות על כוח, שליטה וחירות",
+    "en": "a generation questioning power, control and liberty"
+   },
+   {
+    "he": "דור של פתיחות הידע וחיפוש האמת",
+    "en": "a generation of open knowledge and truth-seeking"
+   },
+   {
+    "he": "דור של אחריות ובחינת מוסדות",
+    "en": "a generation of responsibility and testing institutions"
+   },
+   {
+    "he": "דור של טכנולוגיה וקהילה",
+    "en": "a generation of technology and community"
+   },
+   {
+    "he": "דור של חמלה ודמיון משותף",
+    "en": "a generation of compassion and shared imagination"
+   }
+  ]
+ },
+ "pairs": {
+  "שמש|ירח": {
+   "flow": {
+    "he": "הרצון והרגש משתפים פעולה",
+    "en": "will and feeling cooperate"
+   },
+   "challenge": {
+    "he": "הרצון מושך לכיוון אחד והצורך הרגשי לאחר",
+    "en": "will pulls one way, emotional need another"
+   },
+   "merge": {
+    "he": "רצון ורגש באותו כיוון, ממוקד מאוד",
+    "en": "will and feeling point the same way, very focused"
+   }
+  },
+  "שמש|מרקורי": {
+   "flow": {
+    "he": "ביטוי צלול של מי שאתה",
+    "en": "clear expression of who you are"
+   },
+   "challenge": {
+    "he": "המחשבה והזהות מתקשות להסתנכרן",
+    "en": "mind and identity struggle to sync"
+   },
+   "merge": {
+    "he": "חשיבה אישית וקרובה לזהות",
+    "en": "thinking tightly bound to identity"
+   }
+  },
+  "שמש|ונוס": {
+   "flow": {
+    "he": "חום, נעימות וטעם טוב",
+    "en": "warmth, ease and good taste"
+   },
+   "challenge": {
+    "he": "מתח בין מה שאתה רוצה להיות לבין מה שנעים",
+    "en": "tension between who you want to be and what pleases"
+   },
+   "merge": {
+    "he": "קסם ואהבה ליופי",
+    "en": "charm and love of beauty"
+   }
+  },
+  "שמש|מאדים": {
+   "flow": {
+    "he": "אנרגיה ואומץ בשירות המטרה",
+    "en": "energy and courage serving your aim"
+   },
+   "challenge": {
+    "he": "חיכוך, חוסר סבלנות ודחף להתעמת",
+    "en": "friction, impatience and a pull to clash"
+   },
+   "merge": {
+    "he": "דחף חזק לפעול ולהוביל",
+    "en": "a strong drive to act and lead"
+   }
+  },
+  "שמש|צדק": {
+   "flow": {
+    "he": "אופטימיות ונדיבות טבעית",
+    "en": "natural optimism and generosity"
+   },
+   "challenge": {
+    "he": "הגזמה והבטחה של יותר מדי",
+    "en": "excess and over-promising"
+   },
+   "merge": {
+    "he": "ביטחון ורוחב לב",
+    "en": "confidence and a big heart"
+   }
+  },
+  "שמש|שבתאי": {
+   "flow": {
+    "he": "משמעת שעוזרת לבנות",
+    "en": "discipline that helps you build"
+   },
+   "challenge": {
+    "he": "תחושת עומס וספק עצמי שדורשים סבלנות",
+    "en": "a sense of burden and self-doubt that asks patience"
+   },
+   "merge": {
+    "he": "רצינות ואחריות כבר מוקדם",
+    "en": "seriousness and responsibility early on"
+   }
+  },
+  "שמש|אורנוס": {
+   "flow": {
+    "he": "מקוריות שמשתלבת בקלות",
+    "en": "originality that fits in easily"
+   },
+   "challenge": {
+    "he": "אי שקט ורצון לשבור כללים",
+    "en": "restlessness and an urge to break rules"
+   },
+   "merge": {
+    "he": "אישיות עצמאית ושונה",
+    "en": "an independent, unusual personality"
+   }
+  },
+  "שמש|נפטון": {
+   "flow": {
+    "he": "דמיון והשראה שמזינים את הזהות",
+    "en": "imagination that feeds identity"
+   },
+   "challenge": {
+    "he": "ערפול לגבי מה אתה באמת רוצה",
+    "en": "haziness about what you truly want"
+   },
+   "merge": {
+    "he": "רגישות אמנותית וחלומית",
+    "en": "artistic, dreamy sensitivity"
+   }
+  },
+  "שמש|פלוטו": {
+   "flow": {
+    "he": "כוח התחדשות ונחישות",
+    "en": "renewal and resolve"
+   },
+   "challenge": {
+    "he": "מאבקי שליטה",
+    "en": "struggles over control"
+   },
+   "merge": {
+    "he": "עוצמה ורצון להשתנות מהיסוד",
+    "en": "intensity and an urge to remake yourself"
+   }
+  },
+  "ירח|מרקורי": {
+   "flow": {
+    "he": "הרגש וההיגיון מדברים באותה שפה",
+    "en": "feeling and reason speak one language"
+   },
+   "challenge": {
+    "he": "הלב והראש חלוקים",
+    "en": "heart and head disagree"
+   },
+   "merge": {
+    "he": "מחשבה רגשית וזיכרון חי",
+    "en": "emotional thinking and a vivid memory"
+   }
+  },
+  "ירח|ונוס": {
+   "flow": {
+    "he": "רוך וחיבה בקלות",
+    "en": "easy tenderness and affection"
+   },
+   "challenge": {
+    "he": "קושי לבקש את מה שחסר",
+    "en": "difficulty asking for what is missing"
+   },
+   "merge": {
+    "he": "צורך בנעימות ובקרבה",
+    "en": "a need for comfort and closeness"
+   }
+  },
+  "ירח|מאדים": {
+   "flow": {
+    "he": "תגובה רגשית נמרצת וכנה",
+    "en": "lively, honest emotional response"
+   },
+   "challenge": {
+    "he": "תגובות חמות ומהירות",
+    "en": "quick, heated reactions"
+   },
+   "merge": {
+    "he": "רגש ופעולה מיד ביחד",
+    "en": "feeling and action fire together"
+   }
+  },
+  "ירח|צדק": {
+   "flow": {
+    "he": "שמחה פנימית ונדיבות",
+    "en": "inner cheer and generosity"
+   },
+   "challenge": {
+    "he": "רגשות בהגזמה",
+    "en": "oversized feelings"
+   },
+   "merge": {
+    "he": "לב רחב ואמון",
+    "en": "a wide, trusting heart"
+   }
+  },
+  "ירח|שבתאי": {
+   "flow": {
+    "he": "יציבות רגשית ואחריות",
+    "en": "emotional steadiness and duty"
+   },
+   "challenge": {
+    "he": "תחושת ריחוק או מחסור",
+    "en": "a sense of distance or lack"
+   },
+   "merge": {
+    "he": "איפוק ורצינות ברגש",
+    "en": "restraint and gravity in feeling"
+   }
+  },
+  "ירח|אורנוס": {
+   "flow": {
+    "he": "אינטואיציה מקורית",
+    "en": "original intuition"
+   },
+   "challenge": {
+    "he": "מצבי רוח מתחלפים",
+    "en": "changeable moods"
+   },
+   "merge": {
+    "he": "צורך בחופש רגשי",
+    "en": "a need for emotional freedom"
+   }
+  },
+  "ירח|נפטון": {
+   "flow": {
+    "he": "אמפתיה ודמיון",
+    "en": "empathy and imagination"
+   },
+   "challenge": {
+    "he": "קושי להפריד בין רגש שלך לשל אחרים",
+    "en": "hard to tell your feelings from others'"
+   },
+   "merge": {
+    "he": "רגישות עדינה מאוד",
+    "en": "very fine sensitivity"
+   }
+  },
+  "ירח|פלוטו": {
+   "flow": {
+    "he": "עומק רגשי וכוח התאוששות",
+    "en": "emotional depth and resilience"
+   },
+   "challenge": {
+    "he": "עוצמה רגשית שקשה לשחרר",
+    "en": "intensity that is hard to release"
+   },
+   "merge": {
+    "he": "רגשות עזים ומשנים",
+    "en": "strong, transforming emotions"
+   }
+  },
+  "מרקורי|ונוס": {
+   "flow": {
+    "he": "דיבור נעים ויצירתי",
+    "en": "graceful, creative speech"
+   },
+   "challenge": {
+    "he": "אומרים כדי לרצות ולא את מה שחושבים",
+    "en": "saying what pleases over what you think"
+   },
+   "merge": {
+    "he": "חוש למילה ולאסתטיקה",
+    "en": "a feel for words and beauty"
+   }
+  },
+  "מרקורי|מאדים": {
+   "flow": {
+    "he": "מחשבה זריזה שמחליטה",
+    "en": "quick, decisive thinking"
+   },
+   "challenge": {
+    "he": "ויכוחים ולשון חדה",
+    "en": "arguments and a sharp tongue"
+   },
+   "merge": {
+    "he": "שכל לוחמני ומהיר",
+    "en": "a fast, combative mind"
+   }
+  },
+  "מרקורי|צדק": {
+   "flow": {
+    "he": "ראייה רחבה ושיפוט טוב",
+    "en": "broad view and sound judgment"
+   },
+   "challenge": {
+    "he": "קפיצה למסקנות והבטחות",
+    "en": "jumping to conclusions and promises"
+   },
+   "merge": {
+    "he": "מחשבה גדולה ואופטימית",
+    "en": "big, optimistic thinking"
+   }
+  },
+  "מרקורי|שבתאי": {
+   "flow": {
+    "he": "ריכוז ודיוק",
+    "en": "concentration and accuracy"
+   },
+   "challenge": {
+    "he": "דאגה וחשיבה שלילית",
+    "en": "worry and gloomy thinking"
+   },
+   "merge": {
+    "he": "מחשבה יסודית ושקולה",
+    "en": "thorough, weighed thought"
+   }
+  },
+  "מרקורי|אורנוס": {
+   "flow": {
+    "he": "רעיונות מקוריים ותפיסה מהירה",
+    "en": "original ideas and fast grasp"
+   },
+   "challenge": {
+    "he": "עצבנות ודעות לשם המרד",
+    "en": "nervousness and contrarian views"
+   },
+   "merge": {
+    "he": "מחשבה מבריקה ולא שגרתית",
+    "en": "a brilliant, unusual mind"
+   }
+  },
+  "מרקורי|נפטון": {
+   "flow": {
+    "he": "דמיון שמתורגם למילים",
+    "en": "imagination turned into words"
+   },
+   "challenge": {
+    "he": "בלבול ופרטים שמתערבבים",
+    "en": "confusion and blurred details"
+   },
+   "merge": {
+    "he": "מחשבה פיוטית ואינטואיטיבית",
+    "en": "poetic, intuitive thought"
+   }
+  },
+  "מרקורי|פלוטו": {
+   "flow": {
+    "he": "חקירה עמוקה ושכנוע",
+    "en": "deep inquiry and persuasion"
+   },
+   "challenge": {
+    "he": "מחשבות טורדניות וחשדנות",
+    "en": "obsessive thought and suspicion"
+   },
+   "merge": {
+    "he": "מחשבה חודרת",
+    "en": "a penetrating mind"
+   }
+  },
+  "ונוס|מאדים": {
+   "flow": {
+    "he": "חום, התלהבות ורומנטיקה",
+    "en": "warmth, enthusiasm and romance"
+   },
+   "challenge": {
+    "he": "אימפולסיביות ומתח בקשרים",
+    "en": "impulsiveness and strain in relationships"
+   },
+   "merge": {
+    "he": "משיכה, קסם ותשוקה",
+    "en": "attraction, charm and passion"
+   }
+  },
+  "ונוס|צדק": {
+   "flow": {
+    "he": "קשרים הרמוניים וביטוי אהבה קל",
+    "en": "harmonious bonds and easy affection"
+   },
+   "challenge": {
+    "he": "הפרזה ברגש או בהנאות",
+    "en": "excess in feeling or pleasure"
+   },
+   "merge": {
+    "he": "חביבות ופופולריות",
+    "en": "friendliness and popularity"
+   }
+  },
+  "ונוס|שבתאי": {
+   "flow": {
+    "he": "נאמנות ורצינות בקשר",
+    "en": "loyalty and seriousness in bonds"
+   },
+   "challenge": {
+    "he": "תחושת בדידות או עיכוב באהבה",
+    "en": "a sense of loneliness or slowness in love"
+   },
+   "merge": {
+    "he": "חובה ובחירה זהירה",
+    "en": "duty and careful choosing"
+   }
+  },
+  "ונוס|אורנוס": {
+   "flow": {
+    "he": "רומנטיקה מקורית ומסקרנת",
+    "en": "original, intriguing romance"
+   },
+   "challenge": {
+    "he": "צורך בחופש שמערער קשרים",
+    "en": "a need for freedom that unsettles bonds"
+   },
+   "merge": {
+    "he": "ריגוש ויצירה לא שגרתית",
+    "en": "excitement and unusual artistry"
+   }
+  },
+  "ונוס|נפטון": {
+   "flow": {
+    "he": "יצירתיות ואידיאל של אהבה",
+    "en": "creativity and an ideal of love"
+   },
+   "challenge": {
+    "he": "אכזבה מציפיות גבוהות",
+    "en": "letdown from high expectations"
+   },
+   "merge": {
+    "he": "עדינות וכישרון אמנותי",
+    "en": "gentleness and artistic gift"
+   }
+  },
+  "ונוס|פלוטו": {
+   "flow": {
+    "he": "תשוקה שמצמיחה שינוי",
+    "en": "passion that brings change"
+   },
+   "challenge": {
+    "he": "קשרים טעונים ושינויים חדים",
+    "en": "charged bonds and sharp turns"
+   },
+   "merge": {
+    "he": "רגש עמוק וסודי",
+    "en": "deep, private feeling"
+   }
+  },
+  "מאדים|צדק": {
+   "flow": {
+    "he": "אופטימיות ויכולת להוביל",
+    "en": "optimism and leadership"
+   },
+   "challenge": {
+    "he": "חיפזון והפרזה",
+    "en": "haste and excess"
+   },
+   "merge": {
+    "he": "ישירות והחלטיות",
+    "en": "frankness and decisiveness"
+   }
+  },
+  "מאדים|שבתאי": {
+   "flow": {
+    "he": "כוח סבל ומשמעת",
+    "en": "stamina and discipline"
+   },
+   "challenge": {
+    "he": "תקיעה: גז ובלם יחד",
+    "en": "stuck with gas and brake together"
+   },
+   "merge": {
+    "he": "עקשנות והתנגדות למתנגדים",
+    "en": "stubbornness and resisting opposition"
+   }
+  },
+  "מאדים|אורנוס": {
+   "flow": {
+    "he": "תושייה והחלטה מהירה",
+    "en": "resourcefulness and fast decisions"
+   },
+   "challenge": {
+    "he": "קוצר רוח ורוגז",
+    "en": "impatience and irritability"
+   },
+   "merge": {
+    "he": "אנרגיה גבוהה ומתח עצבי",
+    "en": "high energy and nervous tension"
+   }
+  },
+  "מאדים|נפטון": {
+   "flow": {
+    "he": "אידיאליזם ודמיון בפעולה",
+    "en": "idealism and imagination in action"
+   },
+   "challenge": {
+    "he": "אנרגיה שמתפזרת על מטרות אבודות",
+    "en": "energy lost on hopeless causes"
+   },
+   "merge": {
+    "he": "רומנטיקה וחוש לצבע ולצורה",
+    "en": "romance and a feel for color and form"
+   }
+  },
+  "מאדים|פלוטו": {
+   "flow": {
+    "he": "אומץ וכוח רב",
+    "en": "courage and great stamina"
+   },
+   "challenge": {
+    "he": "לוחמנות וקושי לקבל תנאים חדשים",
+    "en": "combativeness and resisting new terms"
+   },
+   "merge": {
+    "he": "עוצמה ופתיל קצר",
+    "en": "intensity and a short fuse"
+   }
+  },
+  "צדק|שבתאי": {
+   "flow": {
+    "he": "סבלנות ורוחב ראייה",
+    "en": "patience and breadth of view"
+   },
+   "challenge": {
+    "he": "פסימיות ותחושת מכשולים",
+    "en": "pessimism and a sense of obstacles"
+   },
+   "merge": {
+    "he": "שאפתנות ומיקוד",
+    "en": "ambition and single focus"
+   }
+  },
+  "צדק|אורנוס": {
+   "flow": {
+    "he": "מקוריות והנהגה",
+    "en": "originality and leadership"
+   },
+   "challenge": {
+    "he": "מרדנות ואמירה חריפה",
+    "en": "rebelliousness and blunt talk"
+   },
+   "merge": {
+    "he": "אהבת חופש ואי שקט",
+    "en": "love of freedom and restlessness"
+   }
+  },
+  "צדק|נפטון": {
+   "flow": {
+    "he": "חסד ועניין רוחני",
+    "en": "kindness and spiritual interest"
+   },
+   "challenge": {
+    "he": "הונאה עצמית והפרזה רגשית",
+    "en": "self-deception and emotional excess"
+   },
+   "merge": {
+    "he": "רגישות אמנותית ודמיון",
+    "en": "artistic sensitivity and fantasy"
+   }
+  },
+  "צדק|פלוטו": {
+   "flow": {
+    "he": "ארגון והתחלות חדשות",
+    "en": "organization and fresh starts"
+   },
+   "challenge": {
+    "he": "רצון להשפיע בכל מחיר",
+    "en": "wanting influence at any cost"
+   },
+   "merge": {
+    "he": "יכולת לנתק מהעבר ולהתחיל שוב",
+    "en": "the ability to break with the past"
+   }
+  },
+  "שבתאי|אורנוס": {
+   "flow": {
+    "he": "יוזמה מעשית ויעילה",
+    "en": "practical, efficient initiative"
+   },
+   "challenge": {
+    "he": "נוקשות מול שינוי ומתח",
+    "en": "rigidity against change, tension"
+   },
+   "merge": {
+    "he": "נחישות והסתמכות על עצמך",
+    "en": "determination and self-reliance"
+   }
+  },
+  "שבתאי|נפטון": {
+   "flow": {
+    "he": "דמיון מעשי ומסודר",
+    "en": "orderly, applied imagination"
+   },
+   "challenge": {
+    "he": "חשדנות ואכזבה",
+    "en": "suspicion and disappointment"
+   },
+   "merge": {
+    "he": "אידיאלים עם חריצות",
+    "en": "ideals joined to hard work"
+   }
+  },
+  "שבתאי|פלוטו": {
+   "flow": {
+    "he": "ריכוז עמוק ועקרונות",
+    "en": "deep concentration and principle"
+   },
+   "challenge": {
+    "he": "נוקשות וטורדנות",
+    "en": "rigidity and obsession"
+   },
+   "merge": {
+    "he": "יכולת להתמודד עם אכזבה",
+    "en": "an ability to weather setbacks"
+   }
+  },
+  "אורנוס|נפטון": {
+   "flow": {
+    "he": "אינטואיציה ועניין רוחני",
+    "en": "intuition and spiritual interest"
+   },
+   "challenge": {
+    "he": "סערה רגשית ודרכים לא פוריות",
+    "en": "upset and unproductive paths"
+   },
+   "merge": {
+    "he": "חזון מקורי, מאפיין דור שלם",
+    "en": "original vision, shared by a generation"
+   }
+  },
+  "אורנוס|פלוטו": {
+   "flow": {
+    "he": "אנרגיה שמופנית למטרות גבוהות",
+    "en": "energy aimed at high goals"
+   },
+   "challenge": {
+    "he": "מתח פנימי והתפרצויות",
+    "en": "inner tension and outbursts"
+   },
+   "merge": {
+    "he": "עצמאות חזקה, מאפיין דור שלם",
+    "en": "strong independence, shared by a generation"
+   }
+  },
+  "נפטון|פלוטו": {
+   "flow": {
+    "he": "סקרנות למה שנסתר",
+    "en": "curiosity about the hidden"
+   },
+   "challenge": {
+    "he": "נטייה לאובססיה",
+    "en": "a pull toward obsession"
+   },
+   "merge": {
+    "he": "עניין בנסתר, מאפיין דור שלם",
+    "en": "interest in the unseen, shared by a generation"
    }
   }
  }
