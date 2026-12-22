@@ -69,3 +69,11 @@ Then: DESICEN approval -> GitHub backup (release asset, >100 MB) -> upload pinne
   - DO NOT DELETE the backup until the video is confirmed live & PUBLIC on YouTube.
 - Nothing uploaded to YouTube; no agents messaged.
 ### NEXT: private upload to youtube_strove-toman (explicit account_id) on Tue Dec 22, 2026 after 10:30 IL, for slot Mon Jan 4, 2027 18:47 IL. Before any Composio scheduling proxy PUT, verify it acts on youtube_strove-toman (default was TAT_Mind); otherwise leave private and send StavKing the Studio link for scheduling + AI flag.
+
+## Dec 22 2026 ~10:40 Israel time: UPLOADED (private)
+- videoId **pczKUEz6nj4** on Parallel Suppose (UCoWqtvjnUStrzXdiWK8L-9g) via Composio MULTI_EXECUTE, account youtube_strove-toman. Private, category 27, madeForKids false, processed, PT8M41S, HD. Do NOT upload again.
+- Local final/video-03.mp4 was missing from the box (final/ empty in all four video folders), so the GitHub release asset was used; SHA256 f8dae2d5...bad802 matched.
+- Thumbnail NOT set: 403, channel not phone-verified.
+- Manual in Studio: schedule Mon Jan 4 2027 18:47 IL, Altered content = Yes, video language English, thumbnail, pinned comment once live.
+- Keep GitHub backup and this folder until PUBLIC.
+- Studio: https://studio.youtube.com/video/pczKUEz6nj4/edit
