@@ -20,8 +20,8 @@
    ],
    "sources": [
     {
-     "he": "העדשה שדרכה פוגשים את החיים: איך מתחילים דברים, איך נכנסים למצב חדש. המזל העולה הוא הדרך אל השמש.",
-     "en": "The lens through which life is met: how you start things and enter new phases. The rising sign is the path toward the Sun."
+     "he": "העדשה שדרכה פוגשים את החיים: איך מתחילים דברים, איך נכנסים למצב חדש. המזל העולה הוא הדרך שבה השמש באה לידי ביטוי כלפי חוץ.",
+     "en": "The lens through which life is met: how you start things and enter new phases. The rising sign is how the Sun finds outward expression."
     },
     {
      "he": "זהות בפעולה: הגוף, הסגנון והיוזמה שאחרים מזהים קודם.",
@@ -219,6 +219,7 @@
    },
    "sign": "עקרב",
    "rulers": [
+    "מאדים",
     "פלוטו"
    ],
    "sources": [
@@ -336,6 +337,7 @@
    },
    "sign": "דגים",
    "rulers": [
+    "צדק",
     "נפטון"
    ],
    "sources": [
@@ -633,8 +635,8 @@
      9,
      12
     ],
-    "he": "הבתים הנופלים: מעבדים ומכוונים מחדש: חשיבה, שגרה, משמעות והתמסרות. לפי הספר הם חשובים יותר ממה שנהוג לחשוב.",
-    "en": "Cadent houses: they process and reorient: mind, routine, meaning and surrender. The book argues they matter more than usually thought."
+    "he": "הבתים הנופלים: מעבדים ומכוונים מחדש: חשיבה, שגרה, משמעות והתמסרות. יש הרואים בהם חשיבות רבה יותר ממה שנהוג לחשוב.",
+    "en": "Cadent houses: they process and reorient: mind, routine, meaning and surrender. Some hold that they matter more than usually thought."
    }
   ]
  },
@@ -1516,8 +1518,8 @@
   ],
   "מאדים": [
    {
-    "he": "כוח, ביטחון ופעולה גלויה; ברור לכולם מה אתה חושב",
-    "en": "force, confidence and open action; people know where you stand"
+    "he": "כוח, ביטחון ופעולה גלויה; ברור לכולם מה רוצים",
+    "en": "force, confidence and open action; people know what you want"
    },
    {
     "he": "אנרגיה איטית ועקבית שמגיעה ליעד בהתמדה",
@@ -1976,8 +1978,8 @@
     "en": "lively, honest emotional response"
    },
    "challenge": {
-    "he": "תגובות חמות ומהירות",
-    "en": "quick, heated reactions"
+    "he": "תגובות חריפות ופזיזות",
+    "en": "sharp, rash reactions"
    },
    "merge": {
     "he": "רגש ופעולה מיד ביחד",
