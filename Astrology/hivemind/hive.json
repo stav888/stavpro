@@ -710,5 +710,507 @@
  "aspect_principle": {
   "he": "היבט לא אומר מה יקרה, אלא כמה מאמץ נדרש. זווית מדויקת מורגשת יותר, ואף היבט אינו טוב או רע.",
   "en": "An aspect does not say what will happen, only how much effort it takes. Tighter is stronger, and none is good or bad."
+ },
+ "inHouse": {
+  "שמש": {
+   "1": {
+    "he": "נוכחות ברורה ורצון להוביל; כדאי לשים לב לשתלטנות.",
+    "en": "A clear presence and a wish to lead; watch for bossiness."
+   },
+   "2": {
+    "he": "צורך בביטחון ונדיבות בהוצאה; רכוש כסמל מעמד.",
+    "en": "A need for security and free spending; possessions as status."
+   },
+   "3": {
+    "he": "מוח פעיל וצורך לבטא רעיונות; לפעמים יהירות בוויכוח.",
+    "en": "An active mind that needs to voice ideas; can get lofty in debate."
+   },
+   "4": {
+    "he": "גאווה בבית ובשורשים; השפעה חזקה של הורה.",
+    "en": "Pride in home and roots; a strong parental influence."
+   },
+   "5": {
+    "he": "יצירתיות, משחק ואהבת במה; גאווה שמפריעה לקרבה.",
+    "en": "Creativity, play and love of the stage; pride can block closeness."
+   },
+   "6": {
+    "he": "גאווה בעבודה וכושר ארגון; קפדנות יתר.",
+    "en": "Pride in work and a gift for organising; fussiness."
+   },
+   "7": {
+    "he": "הזהות נבנית מתוך שותפות; רצון להוביל את הקשר.",
+    "en": "Identity grows through partnership; wanting to lead it."
+   },
+   "8": {
+    "he": "תובנה ושאיפה להשתפר דרך מה שמשותף ועמוק.",
+    "en": "Insight and self-improvement through what is shared and deep."
+   },
+   "9": {
+    "he": "אידיאלים, אהבת לימוד ומסעות; קנאות לרעיון.",
+    "en": "Ideals, love of study and travel; zeal for one idea."
+   },
+   "10": {
+    "he": "שאיפה להצליח ולהשפיע; קריירה על חשבון קשרים.",
+    "en": "Ambition and influence; career at the cost of relationships."
+   },
+   "11": {
+    "he": "חברים ומטרות גבוהות; נטייה להשתלט בקבוצה.",
+    "en": "Friends and high goals; tendency to dominate the group."
+   },
+   "12": {
+    "he": "צורך בשקט והתבוננות; קושי להיראות.",
+    "en": "A need for quiet and reflection; hard to be seen."
+   }
+  },
+  "ירח": {
+   "1": {
+    "he": "הרגש נראה מיד; דמיון ואינטואיציה, ומצב רוח משתנה.",
+    "en": "Feelings show at once; imagination and intuition, changing moods."
+   },
+   "2": {
+    "he": "רגש ודמיון סביב כסף; תקופות של חיסכון ושל פיזור.",
+    "en": "Feeling and imagination around money; thrift alternates with splurging."
+   },
+   "3": {
+    "he": "חשיבה מתוך רגש וזיכרון טוב; דעות שמשתנות.",
+    "en": "Thinking through feeling, good memory; shifting opinions."
+   },
+   "4": {
+    "he": "צורך להגן ולטפח; קשר עמוק למשפחה ושינויי מגורים.",
+    "en": "A need to protect and nurture; deep family ties, changes of home."
+   },
+   "5": {
+    "he": "הלב מוביל באהבה וביצירה; רכושנות.",
+    "en": "The heart leads in love and art; possessiveness."
+   },
+   "6": {
+    "he": "העבודה צריכה להתאים לרגש; חוסר שביעות רצון משפיע על ההרגשה.",
+    "en": "Work must suit your feelings; discontent affects how you feel."
+   },
+   "7": {
+    "he": "חיפוש ביטחון רגשי בקשר; שינויי מצב רוח.",
+    "en": "Seeking emotional safety in relationship; changing moods."
+   },
+   "8": {
+    "he": "רגישות עמוקה ואינטואיציה; תנודות סביב משאבים משותפים.",
+    "en": "Deep sensitivity and intuition; swings around shared resources."
+   },
+   "9": {
+    "he": "דמיון פילוסופי ומשיכה לעבר ולרחוק; ערפול.",
+    "en": "Philosophical imagination, drawn to past and far; vagueness."
+   },
+   "10": {
+    "he": "עבודה מול קהל והבנת צרכיו; מעט פרטיות ושינויי כיוון.",
+    "en": "Public-facing work and reading people; little privacy, changes of course."
+   },
+   "11": {
+    "he": "חום חברתי ואירוח; חברויות ומטרות משתנות.",
+    "en": "Social warmth and hosting; shifting friendships and aims."
+   },
+   "12": {
+    "he": "רגשות מוסתרים וצורך בנסיגה לטעינה; חוסר ביטחון.",
+    "en": "Hidden feelings and a need to retreat and recharge; insecurity."
+   }
+  },
+  "מרקורי": {
+   "1": {
+    "he": "סקרנות, הומור ודיבור זריז; לפעמים חוסר מנוחה.",
+    "en": "Curiosity, humour and quick talk; sometimes restless."
+   },
+   "2": {
+    "he": "רעיונות ותקשורת כמשאב; כדאי לבדוק לפני שסוגרים.",
+    "en": "Ideas and communication as resources; check before agreeing."
+   },
+   "3": {
+    "he": "זריזות, היגיון ושנינות; דאגנות והתלבטות.",
+    "en": "Agility, logic and wit; worry and indecision."
+   },
+   "4": {
+    "he": "הבית כמקום לימוד ועבודה; קושי להתיישב.",
+    "en": "Home as a place of study and work; hard to settle."
+   },
+   "5": {
+    "he": "ביטוי משעשע וצורך בגירוי באהבה; ביקורתיות.",
+    "en": "Playful expression, love needs stimulation; over-critical."
+   },
+   "6": {
+    "he": "דיוק ועניין בשיטות ובאורח חיים; דאגנות.",
+    "en": "Precision and interest in methods and habits; worry."
+   },
+   "7": {
+    "he": "צורך בשותף לשיחה; ויכוחים.",
+    "en": "A need for a partner to talk with; arguments."
+   },
+   "8": {
+    "he": "כישרון למחקר ולהבנת מניעים.",
+    "en": "A gift for research and reading motives."
+   },
+   "9": {
+    "he": "חקרנות והתחברות לאנשים חדשים; הבטחות מהירות.",
+    "en": "Inquisitive and quick to connect; quick promises."
+   },
+   "10": {
+    "he": "מקצוע של ידע ותקשורת; אי יציבות בדרך.",
+    "en": "A path of knowledge and communication; an unsteady road."
+   },
+   "11": {
+    "he": "מכרים רבים וקשר רעיוני; ציניות או חוסר מעשיות.",
+    "en": "Many contacts and meeting of minds; cynicism or impracticality."
+   },
+   "12": {
+    "he": "חשיבה פנימית וחקרנית; דאגה מקטנות.",
+    "en": "Inward, investigative thought; fretting over details."
+   }
+  },
+  "ונוס": {
+   "1": {
+    "he": "חום וקסם חברתי, תשומת לב למראה; זהירות מפינוק.",
+    "en": "Warmth and social charm, care for appearance; watch indulgence."
+   },
+   "2": {
+    "he": "ערך ליופי ולקשרים; הנאה מדברים יפים שעלולה להכביד.",
+    "en": "Value in beauty and connections; love of nice things can get costly."
+   },
+   "3": {
+    "he": "דיבור נעים וחוש לעיצוב; לפעמים שטחיות.",
+    "en": "Gracious speech and a sense of design; can stay shallow."
+   },
+   "4": {
+    "he": "רצון להרמוניה ויופי בבית; פינוק בקניות.",
+    "en": "A wish for harmony and beauty at home; indulgent buying."
+   },
+   "5": {
+    "he": "קסם, רומנטיקה וכישרון אמנותי; צורך במחיאות כפיים.",
+    "en": "Charm, romance and artistry; craving applause."
+   },
+   "6": {
+    "he": "חתירה להרמוניה בעבודה; הימנעות ממאמץ שוחק.",
+    "en": "Seeking harmony at work; avoiding the grind."
+   },
+   "7": {
+    "he": "חתירה להרמוניה ופשרה; ציפייה שהאחר ייזום.",
+    "en": "Seeking harmony and compromise; waiting for the other to start."
+   },
+   "8": {
+    "he": "חיפוש עומק באינטימיות; הימנעות מאחריות.",
+    "en": "Seeking depth in intimacy; dodging responsibility."
+   },
+   "9": {
+    "he": "פתיחות לתרבויות ואנשים; כמיהה לבלתי מושג.",
+    "en": "Openness to other cultures; longing for the unreachable."
+   },
+   "10": {
+    "he": "דיפלומטיה, אסתטיקה וחיבה מהציבור.",
+    "en": "Diplomacy, aesthetics and public goodwill."
+   },
+   "11": {
+    "he": "נועם בקבוצה; בלבול בין חברות לאהבה.",
+    "en": "Grace in company; mistaking friendship for love."
+   },
+   "12": {
+    "he": "אהבה נדיבה וצנועה; קשרים בסתר.",
+    "en": "Selfless, private love; hidden attachments."
+   }
+  },
+  "מאדים": {
+   "1": {
+    "he": "יוזמה, ישירות ואומץ; קושי לקבל עצות וחוסר סבלנות.",
+    "en": "Initiative, directness and courage; impatient with advice."
+   },
+   "2": {
+    "he": "מאמץ ותחרותיות בהשגת משאבים; הוצאות אימפולסיביות.",
+    "en": "Effort and competitiveness in earning; impulsive spending."
+   },
+   "3": {
+    "he": "דיבור נחרץ ומשכנע; נטייה להתווכח ולמהר.",
+    "en": "Forceful, persuasive speech; argues and rushes."
+   },
+   "4": {
+    "he": "צורך בטריטוריה עצמאית; חיכוכים בבית.",
+    "en": "A need for your own territory; friction at home."
+   },
+   "5": {
+    "he": "תשוקה ותחרותיות; חוסר סבלנות והתנגשויות אגו.",
+    "en": "Passion and competition; impatience and ego clashes."
+   },
+   "6": {
+    "he": "מרץ והספק; דחיפה עצמית מוגזמת וחוסר זהירות.",
+    "en": "Drive and output; pushing too hard and carelessness."
+   },
+   "7": {
+    "he": "קשרים לוהטים ועצמאות; חיכוכים.",
+    "en": "Ardent bonds and independence; friction."
+   },
+   "8": {
+    "he": "תשוקה וכוח חקירה; מחלוקות על מה שמשותף.",
+    "en": "Passion and investigative force; disputes over what is shared."
+   },
+   "9": {
+    "he": "לחימה על אמונות ואהבת הרפתקה; פזיזות.",
+    "en": "Fighting for convictions, love of adventure; headstrong."
+   },
+   "10": {
+    "he": "תחרותיות ועצמאות מקצועית; תסכול ממטרות תקועות.",
+    "en": "Competitive, independent career; frustration at stalled goals."
+   },
+   "11": {
+    "he": "מנהיגות ופעולה משותפת; ויכוחים.",
+    "en": "Leadership and joint action; quarrels."
+   },
+   "12": {
+    "he": "כעס ותשוקה שנשמרים בפנים.",
+    "en": "Anger and passion kept inside."
+   }
+  },
+  "צדק": {
+   "1": {
+    "he": "אופטימיות ונדיבות שמעוררות אמון; לפעמים הגזמה.",
+    "en": "Optimism and generosity that inspire trust; can overdo it."
+   },
+   "2": {
+    "he": "נדיבות וראייה רחבה בענייני כסף; נטייה להפריז.",
+    "en": "Generous, big-picture money sense; a tendency to excess."
+   },
+   "3": {
+    "he": "סקרנות רחבה ואהבת נסיעות; חוסר מנוחה.",
+    "en": "Wide curiosity and love of travel; restlessness."
+   },
+   "4": {
+    "he": "תחושת שפע ושייכות בבית; נדיבות יתר.",
+    "en": "A sense of room and belonging at home; over-giving."
+   },
+   "5": {
+    "he": "שמחת חיים ונדיבות; לקיחת סיכונים מוגזמת.",
+    "en": "Joy and generosity; taking risks too far."
+   },
+   "6": {
+    "he": "נאמנות ויחסים טובים בעבודה; עומס והגזמה.",
+    "en": "Loyalty and good work relations; overload and excess."
+   },
+   "7": {
+    "he": "צמיחה דרך שותפים; אמון נדיב מדי.",
+    "en": "Growth through partners; over-generous trust."
+   },
+   "8": {
+    "he": "אמון בתהליכי שינוי; בזבוז משאבים של אחרים.",
+    "en": "Trust in change; careless with what others share."
+   },
+   "9": {
+    "he": "עקרונות, אופטימיות ואופקים רחבים; צדקנות.",
+    "en": "Principles, optimism and wide horizons; self-righteousness."
+   },
+   "10": {
+    "he": "ביטחון וחברותיות שמקדמים; יוהרה.",
+    "en": "Confidence and sociability that advance you; arrogance."
+   },
+   "11": {
+    "he": "פופולריות ושיתוף פעולה; הישענות על חברים לא אמינים.",
+    "en": "Popularity and cooperation; leaning on unreliable friends."
+   },
+   "12": {
+    "he": "אמונה וחמלה שמתחזקות בשקט; חוסר מעשיות.",
+    "en": "Faith and compassion that grow in quiet; impracticality."
+   }
+  },
+  "שבתאי": {
+   "1": {
+    "he": "רצינות, התמדה ואיפוק; ביישנות ומתח מתחת לפני השטח.",
+    "en": "Seriousness, persistence and restraint; shyness and hidden tension."
+   },
+   "2": {
+    "he": "חסכנות ותכנון ארוך; בנייה איטית ויציבה, לפעמים קמצנות.",
+    "en": "Thrift and long planning; slow steady building, sometimes tight-fisted."
+   },
+   "3": {
+    "he": "חשיבה מעשית ויסודית; היסוס ופסימיות.",
+    "en": "Practical, thorough thought; hesitation and gloom."
+   },
+   "4": {
+    "he": "אחריות משפחתית מוקדמת; קושי להביע רגש.",
+    "en": "Early family responsibility; feelings are hard to express."
+   },
+   "5": {
+    "he": "כבוד ומשמעת ביצירה ובאהבה; קושי להשתחרר.",
+    "en": "Discipline in art and love; hard to let go and play."
+   },
+   "6": {
+    "he": "יסודיות ואחריות; עבודת יתר והזנחה עצמית.",
+    "en": "Thoroughness and duty; overwork and self-neglect."
+   },
+   "7": {
+    "he": "מחויבות זהירה ורצינית; עיכוב והסתייגות.",
+    "en": "Careful, serious commitment; delay and reserve."
+   },
+   "8": {
+    "he": "אחריות לענייני אחרים; איפוק רגשי באינטימיות.",
+    "en": "Taking on others' affairs; reserve in intimacy."
+   },
+   "9": {
+    "he": "עיון רציני באמונה ובידע; מכשולים בלימוד.",
+    "en": "Serious study of faith and knowledge; hurdles in learning."
+   },
+   "10": {
+    "he": "בנייה הדרגתית ואחראית; בדידות בפסגה.",
+    "en": "Gradual, responsible climbing; loneliness near the top."
+   },
+   "11": {
+    "he": "מעט חברים אבל לאורך זמן; עיכובים בהגשמה.",
+    "en": "Few but lasting friends; delays on the way to hopes."
+   },
+   "12": {
+    "he": "איפוק וזהירות; תחושת בדידות ומגבלה עצמית.",
+    "en": "Reserve and caution; loneliness and self-limitation."
+   }
+  },
+  "אורנוס": {
+   "1": {
+    "he": "מקוריות ועצמאות; שינויים פתאומיים ועקשנות.",
+    "en": "Originality and independence; sudden turns and stubbornness."
+   },
+   "2": {
+    "he": "דרכים לא שגרתיות למשאבים; תנודות.",
+    "en": "Unusual routes to resources; ups and downs."
+   },
+   "3": {
+    "he": "חשיבה עצמאית ומפתיעה; מתח עם הסביבה הקרובה.",
+    "en": "Independent, surprising thought; friction with those nearby."
+   },
+   "4": {
+    "he": "צורך בחופש ובית לא שגרתי; תזוזות פתאומיות.",
+    "en": "A need for freedom and an unusual home; sudden moves."
+   },
+   "5": {
+    "he": "התאהבויות וניסויים מקוריים; יציבות פחותה.",
+    "en": "Sudden crushes and inventive experiments; less steadiness."
+   },
+   "6": {
+    "he": "שיטות חדשות; חוסר עקביות.",
+    "en": "New methods; inconsistency."
+   },
+   "7": {
+    "he": "משיכה לאנשים שונים; צורך במרחב.",
+    "en": "Drawn to unusual people; a need for space."
+   },
+   "8": {
+    "he": "גישה לא שגרתית לנושאים עמוקים; תפניות פתאומיות.",
+    "en": "An unusual take on deep matters; sudden shifts."
+   },
+   "9": {
+    "he": "דעות לא שגרתיות; מרדנות.",
+    "en": "Unorthodox views; rebelliousness."
+   },
+   "10": {
+    "he": "דרך מקורית ושינויי כיוון; קושי עם סמכות.",
+    "en": "An original path with turns; trouble with authority."
+   },
+   "11": {
+    "he": "חוג לא שגרתי ואידיאלים מקוריים; נתקים פתאומיים.",
+    "en": "An unusual circle and original ideals; sudden breaks."
+   },
+   "12": {
+    "he": "אינטואיציה וצורך בחופש פנימי; תפניות לא צפויות.",
+    "en": "Intuition and a need for inner freedom; unexpected turns."
+   }
+  },
+  "נפטון": {
+   "1": {
+    "he": "רגישות ודמיון אמנותי; פיזור ודחיינות.",
+    "en": "Sensitivity and artistic imagination; drifting and delay."
+   },
+   "2": {
+    "he": "ערך רגשי ואסתטי מעל המחיר; כדאי להיזהר מבלבול ומניצול.",
+    "en": "Emotional and aesthetic value over price; beware confusion and being used."
+   },
+   "3": {
+    "he": "דמיון ואינטואיציה בתקשורת; ערפול ואי הבנות.",
+    "en": "Imagination and intuition in communication; vagueness and mix-ups."
+   },
+   "4": {
+    "he": "תמונה אידיאלית של בית; אכזבה או אי בהירות.",
+    "en": "An ideal picture of home; disappointment or haze."
+   },
+   "5": {
+    "he": "דמיון ופנטזיה ביצירה; אידיאליזציה ואשליה.",
+    "en": "Fantasy in creation; idealising and illusion."
+   },
+   "6": {
+    "he": "אידיאליזם ורצון לעזור; רגישות לסביבה וסחיפה.",
+    "en": "Idealism and a wish to help; sensitive to surroundings, drifting."
+   },
+   "7": {
+    "he": "חיפוש חיבור נשמתי; ציפיות לא מציאותיות.",
+    "en": "Seeking a soul connection; unrealistic expectations."
+   },
+   "8": {
+    "he": "חיפוש משמעות וחזון; בלבול בעניינים משותפים.",
+    "en": "Seeking meaning and vision; confusion in shared matters."
+   },
+   "9": {
+    "he": "עניין מיסטי ויכולת ללמד; אי שביעות רצון.",
+    "en": "Mystical interest and a gift for guiding; discontent."
+   },
+   "10": {
+    "he": "ייעוד יצירתי ואידיאליסטי; פיזור בין כיוונים.",
+    "en": "A creative, idealistic calling; too many directions."
+   },
+   "11": {
+    "he": "שיתוף סביב חזון וחמלה; אכזבה מאנשים.",
+    "en": "Bonds around vision and compassion; being let down."
+   },
+   "12": {
+    "he": "רגישות אמנותית ורוחנית; בריחה מהמציאות.",
+    "en": "Artistic and spiritual sensitivity; escaping reality."
+   }
+  },
+  "פלוטו": {
+   "1": {
+    "he": "עוצמה ומגנטיות, הסתמכות על עצמך; נטייה להתבודד.",
+    "en": "Intensity and magnetism, self-reliance; a lone-wolf streak."
+   },
+   "2": {
+    "he": "עניין עז במשאבים ותושייה; אחיזה חזקה מדי.",
+    "en": "Strong focus on resources and resourcefulness; holding too tight."
+   },
+   "3": {
+    "he": "מוח חודר ומרוכז; חשדנות או רצון לשלוט בשיחה.",
+    "en": "A penetrating, focused mind; suspicion or control in talk."
+   },
+   "4": {
+    "he": "עניינים משפחתיים בעוצמה; רגשות מעורבים כלפי הילדות.",
+    "en": "Family matters run deep; mixed feelings about childhood."
+   },
+   "5": {
+    "he": "מעורבות טוטאלית במה שאוהבים; טינה שנשארת.",
+    "en": "All-in involvement in what you love; lingering resentment."
+   },
+   "6": {
+    "he": "ריכוז ורצון לתוצאות; שחיקה מעומס.",
+    "en": "Concentration and a need for results; burnout."
+   },
+   "7": {
+    "he": "קשרים אינטנסיביים; קנאה ומאבקי שליטה.",
+    "en": "Intense bonds; jealousy and power struggles."
+   },
+   "8": {
+    "he": "צורך לנתח עד הסוף; אובססיות.",
+    "en": "A need to analyse to the root; obsession."
+   },
+   "9": {
+    "he": "חיפוש אמת ושינוי; כפיית דעות.",
+    "en": "A search for truth and reform; imposing views."
+   },
+   "10": {
+    "he": "כוח והשפעה מקצועיים; תהפוכות במעמד.",
+    "en": "Professional power and impact; reversals of standing."
+   },
+   "11": {
+    "he": "השפעה עמוקה על חברים ורצון לתקן; עוצמת יתר.",
+    "en": "Deep influence on friends and a reforming urge; too much intensity."
+   },
+   "12": {
+    "he": "צורך להבין לעומק; שמירת רגשות וטינה.",
+    "en": "A drive to understand deeply; guarded feelings and resentment."
+   }
+  }
  }
 }
