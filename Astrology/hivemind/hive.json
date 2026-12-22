@@ -1,0 +1,523 @@
+{
+ "books": {
+  "sasportas": {
+   "title": "The Twelve Houses",
+   "author": "Howard Sasportas",
+   "covers": {
+    "he": "12 הבתים וקיבוצם (עד עמ' 133)",
+    "en": "the 12 houses and their groupings (to p. 133)"
+   }
+  }
+ },
+ "principle": {
+  "book": "sasportas",
+  "pages": "73",
+  "he": "כוכב או מזל בבית מצביע על מה שנוטים לפגוש, או להביא, לתחום הזה.",
+  "en": "A planet or sign in a house points to what you tend to meet, or bring, in that area."
+ },
+ "houses": [
+  {
+   "n": 1,
+   "title": {
+    "he": "זהות ופתיחה",
+    "en": "Identity and beginnings"
+   },
+   "keys": {
+    "he": "גוף, התחלות, רושם, לידה",
+    "en": "body, beginnings, impression, birth"
+   },
+   "sign": "טלה",
+   "rulers": [
+    "מאדים"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "37-43",
+     "he": "העדשה שדרכה פוגשים את החיים: איך מתחילים דברים, איך נכנסים למצב חדש. המזל העולה הוא הדרך אל השמש.",
+     "en": "The lens through which life is met: how you start things and enter new phases. The rising sign is the path toward the Sun."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": {
+    "he": "ערך וביטחון",
+    "en": "Value and security"
+   },
+   "keys": {
+    "he": "כסף, משאבים, ערכים, רצון",
+    "en": "money, resources, values, desire"
+   },
+   "sign": "שור",
+   "rulers": [
+    "ונוס"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "43-48",
+     "he": "מה נותן תחושת ביטחון וערך: כסף, אבל גם ידע, כישרון או אמונה. מראה משאבים טבעיים שאפשר לפתח.",
+     "en": "What gives a sense of safety and worth: money, but also knowledge, talent or belief. Shows resources that can be developed."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": {
+    "he": "חשיבה וסביבה",
+    "en": "Mind and surroundings"
+   },
+   "keys": {
+    "he": "תקשורת, אחים, לימוד, נסיעות קצרות",
+    "en": "communication, siblings, learning, short trips"
+   },
+   "sign": "תאומים",
+   "rulers": [
+    "מרקורי"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "49-54",
+     "he": "איך חושבים, מדברים ולומדים, ומה קולטים מהסביבה הקרובה: אחים, שכנים, בית ספר ונסיעות קצרות.",
+     "en": "How you think, speak and learn, and what you take in from nearby: siblings, neighbours, school and short trips."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": {
+    "he": "שורשים ובית",
+    "en": "Roots and home"
+   },
+   "keys": {
+    "he": "משפחה, בית, מוצא, סגירת מעגל",
+    "en": "family, home, origins, endings"
+   },
+   "sign": "סרטן",
+   "rulers": [
+    "ירח"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "55-60",
+     "he": "המקום הפנימי שחוזרים אליו: בית, משפחת מוצא, ההורה הפחות גלוי, והאופן שבו סוגרים עניינים.",
+     "en": "The inner place you return to: home, family of origin, the less visible parent, and how you bring things to a close."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": {
+    "he": "יצירה ושמחה",
+    "en": "Creation and joy"
+   },
+   "keys": {
+    "he": "ביטוי עצמי, אהבה, ילדים, פנאי",
+    "en": "self-expression, romance, children, play"
+   },
+   "sign": "אריה",
+   "rulers": [
+    "שמש"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "61-64",
+     "he": "הצורך להיות מיוחד וליצור מתוך עצמך: אמנות, משחק, תחביבים, רומנטיקה, ילדים והילד הפנימי.",
+     "en": "The need to be special and to create from within: art, play, hobbies, romance, children and the inner child."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": {
+    "he": "שגרה ודיוק",
+    "en": "Routine and refinement"
+   },
+   "keys": {
+    "he": "עבודה, הרגלים, שירות, בריאות",
+    "en": "work, habits, service, health"
+   },
+   "sign": "בתולה",
+   "rulers": [
+    "מרקורי"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "65-70",
+     "he": "התאמה לגבולות היומיום: עבודה, הרגלים, שירות, וקשר בין גוף לנפש. כאן לומדים את המלאכה.",
+     "en": "Adjusting to daily limits: work, habits, service and the body-mind link. Where the craft is learned."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": {
+    "he": "קשר ושותפות",
+    "en": "Relationship and partnership"
+   },
+   "keys": {
+    "he": "זוגיות, שותפים, השלכה, יריבים",
+    "en": "partner, contracts, projection, rivals"
+   },
+   "sign": "מאזניים",
+   "rulers": [
+    "ונוס"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "70-76",
+     "he": "מה מחפשים בבן או בת זוג ובשותפים, ואילו תכונות בעצמנו אנחנו פוגשים דרך אחרים (השלכה).",
+     "en": "What you look for in partners, and which of your own qualities you meet through others (projection)."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": {
+    "he": "שיתוף ושינוי",
+    "en": "Sharing and transformation"
+   },
+   "keys": {
+    "he": "אינטימיות, ירושה, משבר, התחדשות",
+    "en": "intimacy, inheritance, crisis, renewal"
+   },
+   "sign": "עקרב",
+   "rulers": [
+    "פלוטו"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "77-82",
+     "he": "מה קורה כששני אנשים מתמזגים: משאבים משותפים, אינטימיות, סופים והתחלות חדשות, וריפוי של דפוסים ישנים.",
+     "en": "What happens when two people merge: shared resources, intimacy, endings and new starts, and working through old patterns."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": {
+    "he": "משמעות ואופק",
+    "en": "Meaning and horizon"
+   },
+   "keys": {
+    "he": "אמונה, השכלה, מסע, חזון",
+    "en": "belief, education, travel, vision"
+   },
+   "sign": "קשת",
+   "rulers": [
+    "צדק"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "83-86",
+     "he": "החיפוש אחר משמעות וכיוון: אמונה, פילוסופיה, לימודים גבוהים, מסעות רחוקים וראייה מרחוק.",
+     "en": "The search for meaning and direction: belief, philosophy, higher study, long journeys and the wider view."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": {
+    "he": "ייעוד ומעמד",
+    "en": "Vocation and standing"
+   },
+   "keys": {
+    "he": "קריירה, תדמית, שאיפה, סמכות",
+    "en": "career, image, ambition, authority"
+   },
+   "sign": "גדי",
+   "rulers": [
+    "שבתאי"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "87-92",
+     "he": "מה נראה כלפי חוץ ועל מה רוצים להיות מוערכים: דרך מקצועית, סמכות, וההורה המעצב.",
+     "en": "What shows in public and what you want to be respected for: vocation, authority and the shaping parent."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": {
+    "he": "קבוצה ועתיד",
+    "en": "Group and future"
+   },
+   "keys": {
+    "he": "חברים, קהילה, תקוות, יעדים",
+    "en": "friends, community, hopes, goals"
+   },
+   "sign": "דלי",
+   "rulers": [
+    "שבתאי",
+    "אורנוס"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "93-98",
+     "he": "להיות חלק ממשהו גדול יותר: חברים, קבוצות, מטרות חברתיות, תקוות ויעדים.",
+     "en": "Being part of something larger: friends, groups, social causes, hopes and goals."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": {
+    "he": "איחוד ומה שמאחור",
+    "en": "Dissolving and the hidden"
+   },
+   "keys": {
+    "he": "תת מודע, השראה, בדידות, נתינה",
+    "en": "unconscious, inspiration, solitude, giving"
+   },
+   "sign": "דגים",
+   "rulers": [
+    "נפטון"
+   ],
+   "sources": [
+    {
+     "book": "sasportas",
+     "pages": "99-107",
+     "he": "מה שפועל מתחת לפני השטח: דפוסים לא מודעים, חמלה, השראה, התבודדות ושירות. האתגר: לשחות בלי לטבוע.",
+     "en": "What works below the surface: unconscious patterns, compassion, inspiration, retreat and service. The task: swim without drowning."
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "a": 1,
+   "b": 7,
+   "type": "axis",
+   "book": "sasportas",
+   "pages": "70-76",
+   "he": "אני מול אתה: כמה לעמוד על שלי וכמה לשתף פעולה.",
+   "en": "Me and you: how much to assert and how much to cooperate."
+  },
+  {
+   "a": 2,
+   "b": 8,
+   "type": "axis",
+   "book": "sasportas",
+   "pages": "77-78",
+   "he": "שלי מול משותף: הערכים שלי פוגשים את הערכים של אחר.",
+   "en": "Mine and ours: my values meet someone else's."
+  },
+  {
+   "a": 3,
+   "b": 9,
+   "type": "axis",
+   "book": "sasportas",
+   "pages": "83-86",
+   "he": "פרטים מול תמונה גדולה: בשלישי אוספים, בתשיעי מסיקים.",
+   "en": "Details and big picture: the third gathers, the ninth concludes."
+  },
+  {
+   "a": 4,
+   "b": 10,
+   "type": "axis",
+   "book": "sasportas",
+   "pages": "87-90",
+   "he": "פרטי מול ציבורי: מה שבבית ומה שמציגים לעולם.",
+   "en": "Private and public: who you are at home and what the world sees."
+  },
+  {
+   "a": 5,
+   "b": 11,
+   "type": "axis",
+   "book": "sasportas",
+   "pages": "95",
+   "he": "ייחוד אישי מול קבוצה: ליצור בשביל עצמי או לתרום לכלל.",
+   "en": "Personal specialness and the group: creating for yourself or contributing."
+  },
+  {
+   "a": 6,
+   "b": 12,
+   "type": "axis",
+   "book": "sasportas",
+   "pages": "70, 99-107",
+   "he": "הפרדה ודיוק מול אחדות: להגדיר גבולות, ולדעת גם להרפות.",
+   "en": "Definition and oneness: drawing boundaries, and knowing how to let go."
+  },
+  {
+   "a": 5,
+   "b": 6,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "65-66",
+   "he": "אחרי ההתלהבות של היצירה בא הדיוק: גבולות, סדר ומלאכה.",
+   "en": "After creative excess comes refinement: limits, order and craft."
+  },
+  {
+   "a": 6,
+   "b": 7,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "70",
+   "he": "אחרי שהגדרנו את עצמנו מגלים ששום דבר לא קיים לבד.",
+   "en": "Once the self is defined, you learn nothing exists alone."
+  },
+  {
+   "a": 8,
+   "b": 9,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "83",
+   "he": "מה שעברנו במשבר מחפש משמעות.",
+   "en": "What was lived through in crisis looks for meaning."
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "87",
+   "he": "את מה שהתשיעי רואה, העשירי מביא לקרקע.",
+   "en": "What the ninth envisions, the tenth brings to earth."
+  },
+  {
+   "a": 10,
+   "b": 11,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "93",
+   "he": "אחרי ההכרה האישית מחפשים להשתייך למשהו גדול יותר.",
+   "en": "After personal recognition comes belonging to something larger."
+  },
+  {
+   "a": 11,
+   "b": 12,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "98-99",
+   "he": "אחדות כרעיון הופכת לאחדות כחוויה.",
+   "en": "Unity as an idea becomes unity as experience."
+  },
+  {
+   "a": 12,
+   "b": 1,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "107",
+   "he": "המעגל נסגר ומתחיל מחדש ברמה אחרת.",
+   "en": "The circle closes and starts again on a new level."
+  },
+  {
+   "a": 1,
+   "b": 2,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "43",
+   "he": "מהזהות הבסיסית בונים ביטחון ומשאבים.",
+   "en": "From basic identity you build security and resources."
+  },
+  {
+   "a": 2,
+   "b": 3,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "49",
+   "he": "עם גבול וגוף משלך אפשר לצאת ולחקור את הסביבה.",
+   "en": "With your own shape you can explore the surroundings."
+  },
+  {
+   "a": 3,
+   "b": 4,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "55",
+   "he": "אחרי איסוף המידע עוצרים ומתבססים סביב מרכז פנימי.",
+   "en": "After gathering, you pause and settle around an inner centre."
+  },
+  {
+   "a": 4,
+   "b": 5,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "61",
+   "he": "מהמרכז הפנימי יוצאים לבטא את עצמך.",
+   "en": "From the inner centre you go out to express yourself."
+  },
+  {
+   "a": 7,
+   "b": 8,
+   "type": "flow",
+   "book": "sasportas",
+   "pages": "77",
+   "he": "השותפות מעמיקה לשיתוף אמיתי ומשנה.",
+   "en": "Partnership deepens into real, changing sharing."
+  }
+ ],
+ "groups": {
+  "element": [
+   {
+    "houses": [
+     1,
+     5,
+     9
+    ],
+    "book": "sasportas",
+    "pages": "109-132",
+    "he": "בתי האש: זהות, ביטוי ומשמעות. ניצוץ ותנופה.",
+    "en": "Fire houses: identity, expression and meaning. Spark and momentum."
+   },
+   {
+    "houses": [
+     2,
+     6,
+     10
+    ],
+    "book": "sasportas",
+    "pages": "128-129",
+    "he": "בתי האדמה: משאבים, עבודה וקריירה. העולם המעשי.",
+    "en": "Earth houses: resources, work and career. The practical world."
+   },
+   {
+    "houses": [
+     3,
+     7,
+     11
+    ],
+    "book": "sasportas",
+    "pages": "129-130",
+    "he": "בתי האוויר: חשיבה, זוגיות וקבוצות. קשר ורעיונות.",
+    "en": "Air houses: mind, partnership and groups. Relating and ideas."
+   },
+   {
+    "houses": [
+     4,
+     8,
+     12
+    ],
+    "book": "sasportas",
+    "pages": "130-132",
+    "he": "בתי המים: בית, אינטימיות ותת מודע. עולם הרגש.",
+    "en": "Water houses: home, intimacy and the unconscious. Feeling."
+   }
+  ],
+  "angular": [
+   {
+    "houses": [
+     1,
+     4,
+     7,
+     10
+    ],
+    "book": "sasportas",
+    "pages": "111-113",
+    "he": "הבתים הזוויתיים: אני, בית, זוגיות וקריירה. ארבעה תחומים שלעתים מושכים לכיוונים שונים.",
+    "en": "Angular houses: self, home, partner and career. Four areas that can pull against each other."
+   }
+  ]
+ }
+}
