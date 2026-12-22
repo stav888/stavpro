@@ -641,70 +641,170 @@
  "planets": {
   "שמש": {
    "he": "זהות וחיוניות",
-   "en": "identity and vitality"
+   "en": "identity and vitality",
+   "plus": {
+    "he": "יצירה ונתינה של עצמך באהבה",
+    "en": "giving yourself creatively and warmly"
+   },
+   "minus": {
+    "he": "גאווה וצורך להיות מיוחד",
+    "en": "pride and a need to be special"
+   }
   },
   "ירח": {
    "he": "רגש ותגובה אוטומטית",
-   "en": "feeling and instinctive response"
+   "en": "feeling and instinctive response",
+   "plus": {
+    "he": "היענות, שקט פנימי וגמישות",
+    "en": "responsiveness, inner calm and flexibility"
+   },
+   "minus": {
+    "he": "רגישות יתר וחוסר ביטחון",
+    "en": "oversensitivity and insecurity"
+   }
   },
   "מרקורי": {
    "he": "חשיבה ותקשורת",
-   "en": "mind and communication"
+   "en": "mind and communication",
+   "plus": {
+    "he": "חשיבה צלולה והגעה להבנה בדיבור",
+    "en": "clear thinking and reaching understanding through words"
+   },
+   "minus": {
+    "he": "תירוץ לכל דבר ודעה חד צדדית",
+    "en": "rationalizing anything and one-sided talk"
+   }
   },
   "ונוס": {
    "he": "אהבה, ערכים והנאה",
-   "en": "love, values and pleasure"
+   "en": "love, values and pleasure",
+   "plus": {
+    "he": "אהבה הדדית, שיתוף ונדיבות",
+    "en": "mutual love, sharing and generosity"
+   },
+   "minus": {
+    "he": "פינוק עצמי, דרישות רגשיות או חסימת חיבה",
+    "en": "self-indulgence, emotional demands or held-back affection"
+   }
   },
   "מאדים": {
    "he": "אנרגיה, יוזמה ורצון",
-   "en": "energy, initiative and drive"
+   "en": "energy, initiative and drive",
+   "plus": {
+    "he": "אומץ, יוזמה ורצון שמכוון למטרה",
+    "en": "courage, initiative and will aimed at a goal"
+   },
+   "minus": {
+    "he": "חוסר סבלנות וכוח במקום הלא נכון",
+    "en": "impatience and misused force"
+   }
   },
   "צדק": {
    "he": "אמון, צמיחה והרחבה",
-   "en": "faith, growth and expansion"
+   "en": "faith, growth and expansion",
+   "plus": {
+    "he": "אמון, אופטימיות ופתיחות לצמוח",
+    "en": "faith, optimism and openness to growth"
+   },
+   "minus": {
+    "he": "ביטחון יתר, פיזור והבטחות גדולות",
+    "en": "overconfidence, scattering and big promises"
+   }
   },
   "שבתאי": {
    "he": "משמעת, גבולות ואחריות",
-   "en": "discipline, limits and responsibility"
+   "en": "discipline, limits and responsibility",
+   "plus": {
+    "he": "משמעת, סבלנות ואמינות",
+    "en": "discipline, patience and reliability"
+   },
+   "minus": {
+    "he": "נוקשות, קרירות ופחד שמעכב",
+    "en": "rigidity, coldness and inhibiting fear"
+   }
   },
   "אורנוס": {
    "he": "שינוי, חופש ומקוריות",
-   "en": "change, freedom and originality"
+   "en": "change, freedom and originality",
+   "plus": {
+    "he": "מקוריות, המצאה וכבוד לחופש",
+    "en": "originality, invention and respect for freedom"
+   },
+   "minus": {
+    "he": "מרדנות ושינוי לשם שינוי",
+    "en": "rebellion and change for its own sake"
+   }
   },
   "נפטון": {
    "he": "דמיון, השראה וערפול",
-   "en": "imagination, inspiration and blur"
+   "en": "imagination, inspiration and blur",
+   "plus": {
+    "he": "חמלה וחיים לפי אידיאל",
+    "en": "compassion and living an ideal"
+   },
+   "minus": {
+    "he": "בריחה והתחמקות מאחריות",
+    "en": "escapism and dodging responsibility"
+   }
   },
   "פלוטו": {
    "he": "עומק וטרנספורמציה",
-   "en": "depth and transformation"
+   "en": "depth and transformation",
+   "plus": {
+    "he": "אומץ להשתנות מבפנים",
+    "en": "the courage to transform from within"
+   },
+   "minus": {
+    "he": "כפייתיות ורצון לשלוט באחרים",
+    "en": "compulsion and a wish to control others"
+   }
   }
  },
  "aspects": {
   "צירוף": {
    "tone": "merge",
    "he": "שני כוחות מתמזגים ופועלים כאחד: ריכוז ועוצמה, ולפעמים קושי לראות את זה מבחוץ.",
-   "en": "Two forces fuse and act as one: focus and intensity, sometimes hard to see from outside."
+   "en": "Two forces fuse and act as one: focus and intensity, sometimes hard to see from outside.",
+   "more": {
+    "he": "שני הכוכבים פועלים כאחד, בעוצמה ובמיקוד; קשה להפריד ביניהם",
+    "en": "the two planets act as one, intense and focused; hard to tell apart"
+   }
   },
   "שישייה": {
    "tone": "flow",
    "he": "הזדמנות שמעוררת סקרנות ולמידה. היא מתממשת רק כשעושים צעד.",
-   "en": "An opening that sparks curiosity and learning. It pays off only when you take a step."
+   "en": "An opening that sparks curiosity and learning. It pays off only when you take a step.",
+   "more": {
+    "he": "הזדמנות ללמוד ולתקשר; היא מתעוררת כשמשתמשים בה מתוך סקרנות",
+    "en": "an opening to learn and connect; it wakes when you use it with curiosity"
+   }
   },
   "ריבוע": {
    "tone": "challenge",
    "he": "חיכוך שדוחף לפעולה ולמבנה חדש. כשיש למתח אפיק, הוא הופך לכוח.",
-   "en": "Friction that pushes toward action and a new structure. Given an outlet, tension becomes strength."
+   "en": "Friction that pushes toward action and a new structure. Given an outlet, tension becomes strength.",
+   "more": {
+    "he": "מתח פנימי שדוחף לפעולה ולשינוי; משתחרר במאמץ ממוקד",
+    "en": "inner tension that pushes toward action and change; eased by focused effort"
+   }
   },
   "משולש": {
    "tone": "flow",
    "he": "זרימה טבעית וכישרון. קל לקחת אותו כמובן מאליו ולא להתאמץ.",
-   "en": "Natural flow and talent. Easy to take for granted and leave unused."
+   "en": "Natural flow and talent. Easy to take for granted and leave unused.",
+   "more": {
+    "he": "זרימה קלה וביטחון; בלי אתגר קל להסתפק ולא לפתח אותה",
+    "en": "easy flow and confidence; without challenge it is easy to coast"
+   }
   },
   "ניגוד": {
    "tone": "challenge",
    "he": "שני קטבים שמחפשים איזון, ונוטים להשליך צד אחד על אנשים אחרים.",
-   "en": "Two poles seeking balance, with a habit of projecting one side onto other people."
+   "en": "Two poles seeking balance, with a habit of projecting one side onto other people.",
+   "more": {
+    "he": "שני צדדים שנפגשים לרוב דרך אנשים אחרים; המטרה איזון והשלמה",
+    "en": "two sides often met through other people; the aim is balance"
+   }
   }
  },
  "aspect_principle": {
@@ -2345,6 +2445,262 @@
     "he": "עניין בנסתר, מאפיין דור שלם",
     "en": "interest in the unseen, shared by a generation"
    }
+  }
+ },
+ "element": {
+  "שמש": [
+   {
+    "he": "מה שמניע אותך הוא השראה ושאיפות; מטעין בתנועה ובחזון חדש",
+    "en": "driven by inspiration and aims; recharged by movement and new vision"
+   },
+   {
+    "he": "מה שמניע אותך הוא מעשיות; מטעין בעשייה ובחושים",
+    "en": "driven by practicality; recharged by productive work and the senses"
+   },
+   {
+    "he": "מה שמניע אותך הוא רעיונות; מטעין בחברה ובגירוי שכלי",
+    "en": "driven by ideas; recharged by company and mental stimulation"
+   },
+   {
+    "he": "מה שמניע אותך הוא געגוע רגשי; מטעין בקרבה ובחוויה עמוקה",
+    "en": "driven by deep longing; recharged by closeness and intensity"
+   }
+  ],
+  "ירח": [
+   {
+    "he": "אתה מגיב לשינוי בפעולה ובהתלהבות",
+    "en": "you meet change with action and enthusiasm"
+   },
+   {
+    "he": "אתה מגיב לשינוי ביציבות, ונרגע כשאתה יעיל",
+    "en": "you meet change steadily and relax when productive"
+   },
+   {
+    "he": "אתה מגיב לשינוי בשיקול, ונרגע כשאתה מדבר ופוגש אנשים",
+    "en": "you meet change by weighing it and relax in talk and company"
+   },
+   {
+    "he": "אתה מגיב לשינוי ברגש, ונרגע כשהלב מעורב",
+    "en": "you meet change through feeling and relax when the heart is in it"
+   }
+  ],
+  "מרקורי": [
+   {
+    "he": "מחשבות מונעות מחזון, והדיבור נלהב",
+    "en": "thoughts run on vision; speech is eager"
+   },
+   {
+    "he": "מחשבות מעשיות, והדיבור זהיר ומדויק",
+    "en": "practical thoughts; careful, specific speech"
+   },
+   {
+    "he": "רעיונות הם דבר ממשי, והדיבור ברור וענייני",
+    "en": "ideas feel real; speech is clear and objective"
+   },
+   {
+    "he": "מחשבות צבועות ברגש, והדיבור אינטואיטיבי",
+    "en": "thoughts colored by feeling; intuitive speech"
+   }
+  ],
+  "ונוס": [
+   {
+    "he": "חיבה ישירה וגדולה; קרבה דרך עשייה משותפת",
+    "en": "direct, large affection; closeness through shared action"
+   },
+   {
+    "he": "חיבה מוחשית ויציבה; קרבה דרך מחויבות ובנייה",
+    "en": "tangible, dependable affection; closeness through building together"
+   },
+   {
+    "he": "חיבה במילים ובחברות; קרבה דרך פגישת מוחות",
+    "en": "affection in words and company; closeness through meeting of minds"
+   },
+   {
+    "he": "חיבה רגשית ואוהדת; קרבה דרך התמזגות עדינה",
+    "en": "warm, sympathetic affection; closeness through quiet merging"
+   }
+  ],
+  "מאדים": [
+   {
+    "he": "אתה מושג את רצונך ביוזמה ובכוח ישיר",
+    "en": "you get what you want by initiative and direct force"
+   },
+   {
+    "he": "אתה מושג את רצונך בסבלנות וביעילות",
+    "en": "you get what you want by patience and efficiency"
+   },
+   {
+    "he": "אתה מושג את רצונך בשכנוע",
+    "en": "you get what you want by persuasion"
+   },
+   {
+    "he": "אתה מושג את רצונך באינטואיציה ובהתמדה שקטה",
+    "en": "you get what you want by intuition and quiet persistence"
+   }
+  ],
+  "צדק": [
+   {
+    "he": "האמון בא כשאתה יוצא ומעז",
+    "en": "faith comes when you step out and dare"
+   },
+   {
+    "he": "האמון בא מעבודה, אחריות וטבע",
+    "en": "faith comes from work, responsibility and nature"
+   },
+   {
+    "he": "האמון בא מרעיונות ומאנשים חדשים",
+    "en": "faith comes from new ideas and people"
+   },
+   {
+    "he": "האמון בא מחמלה, דמיון ועומק רגשי",
+    "en": "faith comes from compassion, imagination and depth"
+   }
+  ],
+  "שבתאי": [
+   {
+    "he": "אתגר: לבטא את עצמך בחופשיות, עם אחריות וקביעות",
+    "en": "the task: express yourself freely, with responsibility and regularity"
+   },
+   {
+    "he": "אתגר: לבנות שיטה בעבודה ובפרטי היום",
+    "en": "the task: build a system in work and daily detail"
+   },
+   {
+    "he": "אתגר: למקד את המחשבה בלי לשקוע בשליליות",
+    "en": "the task: focus the mind without sinking into negativity"
+   },
+   {
+    "he": "אתגר: להביע רגש ולשמור גם מרחק בריא",
+    "en": "the task: voice feeling while keeping healthy distance"
+   }
+  ]
+ },
+ "rising": [
+  {
+   "he": "נכנסים ביוזמה ובאנרגיה, לפעמים בחריפות פחותה מזו של שמש בטלה",
+   "en": "you step in with initiative and energy, often less bluntly than an Aries Sun"
+  },
+  {
+   "he": "קצב מדוד ואסתטי; לא אוהבים שממהרים אותך, צריך קרבה וביטחון",
+   "en": "measured and aesthetic; you dislike being rushed and need closeness and security"
+  },
+  {
+   "he": "סקרן, חברותי ומדבר; לפעמים מוטרד מעצמו",
+   "en": "curious, friendly and talkative; sometimes worried about yourself"
+  },
+  {
+   "he": "נועם ורגישות; קל להיפגע מדברים קטנים",
+   "en": "a mild, sensitive manner; small slights can hurt"
+  },
+  {
+   "he": "חום ונוכחות, ורצון לקבל הכרה",
+   "en": "warmth and presence, and a wish to be recognized"
+  },
+  {
+   "he": "צניעות ורצון להשתפר; תמיד יש עוד מה ללמוד",
+   "en": "modesty and a wish to improve; always more to learn"
+  },
+  {
+   "he": "נעימות וחן; הקשר הקרוב חשוב מאוד לתחושת הכיוון",
+   "en": "grace and charm; a close bond matters greatly to your sense of direction"
+  },
+  {
+   "he": "עוצמה וחקירת מניעים; ההגנה הטובה לעיתים היא יוזמה",
+   "en": "intensity and probing motives; you may defend by moving first"
+  },
+  {
+   "he": "אופטימיות ורוחב לב גם מול מכשולים",
+   "en": "upbeat and broad-minded even against obstacles"
+  },
+  {
+   "he": "זהירות וספקנות כלפי החדש; מתחתיהן סקרנות ורגישות",
+   "en": "caution and skepticism; curiosity and softness underneath"
+  },
+  {
+   "he": "מקוריות עם שמץ מרד, ותפיסה מהירה",
+   "en": "a quirky, rebellious streak and quick grasp"
+  },
+  {
+   "he": "רגישות, חמלה ודמיון, עם כוח פנימי",
+   "en": "sensitivity, compassion and imagination, with inner strength"
+  }
+ ],
+ "rising_element": [
+  {
+   "he": "מזל עולה באש: חיוניות, אופטימיות וישירות שיוצאות החוצה",
+   "en": "fire rising: vitality, optimism and directness that radiate outward"
+  },
+  {
+   "he": "מזל עולה באדמה: איפוק ושמירת אנרגיה, גישה שיטתית",
+   "en": "earth rising: self-containment and a systematic approach"
+  },
+  {
+   "he": "מזל עולה באוויר: זריזות שכלית וחברתיות; לפעמים יותר חשיבה מפעולה",
+   "en": "air rising: quick and sociable; sometimes more thought than action"
+  },
+  {
+   "he": "מזל עולה במים: קולטים את הסביבה, רגישים ופרטיים",
+   "en": "water rising: absorbing, sensitive and private"
+  }
+ ],
+ "patterns": {
+  "grand_trine": {
+   "he": "משולש גדול: שלושה כוכבים בזרימה זה עם זה. ביטחון, השראה ותחושת הגנה; הסיכון הוא נוחות בלי מאמץ.",
+   "en": "Grand Trine: three planets flowing together. Confidence, inspiration and a sense of protection; the risk is comfort without effort."
+  },
+  "t_square": {
+   "he": "ריבוע T: שני כוכבים בניגוד ושלישי בריבוע לשניהם. מתח שמניע להישגים; כוכב הקודקוד מראה איפה הוא מורגש.",
+   "en": "T-square: two planets opposed, a third square to both. Tension that drives achievement; the apex planet shows where it is felt."
+  },
+  "grand_cross": {
+   "he": "צלב גדול: ארבעה כוכבים במתח הדדי. הרבה דחף ותחרותיות; הלימוד הוא לכוון את הכוח ולשתף פעולה.",
+   "en": "Grand Cross: four planets in mutual tension. Much drive and competitiveness; the lesson is to steer it and cooperate."
+  },
+  "yod": {
+   "he": "יוד (אצבע): שני כוכבים בשישייה ושניהם ב-150 מעלות לשלישי. צורך חוזר בהתאמה, שלעיתים מוביל לנקודת פנייה.",
+   "en": "Yod: two planets sextile, both 150 degrees from a third. A recurring need to adjust that can lead to a turning point."
+  }
+ },
+ "apex": {
+  "שמש": {
+   "he": "רצון חזק והובלה; ללמוד להיות פחות תובעני",
+   "en": "strong will and leadership; learning to demand less"
+  },
+  "ירח": {
+   "he": "רגשות שנדלקים מהר וצורך בביטחון; נטייה להתגונן",
+   "en": "quick-firing emotions and a need for security; a defensive streak"
+  },
+  "מרקורי": {
+   "he": "דחף ללמוד ולהעביר ידע; ראש שלא נח",
+   "en": "a drive to learn and communicate; a mind that rarely rests"
+  },
+  "ונוס": {
+   "he": "צורך חברתי חזק; האתגר הוא תן וקח שוויוני",
+   "en": "a strong social need; the challenge is fair give and take"
+  },
+  "מאדים": {
+   "he": "עצמאות ופעולה; לשים לב לחיכוך בקשרים קרובים",
+   "en": "independence and action; watch for friction in close bonds"
+  },
+  "צדק": {
+   "he": "חיפוש משמעות ושאלות על המקובל",
+   "en": "a search for meaning and questioning convention"
+  },
+  "שבתאי": {
+   "he": "שאפתנות מעשית; עיכובים מלמדים סבלנות ותזמון",
+   "en": "practical ambition; delays teach patience and timing"
+  },
+  "אורנוס": {
+   "he": "דחף לשנות את הקיים; לשמור על מידה",
+   "en": "an urge to change things; keep it measured"
+  },
+  "נפטון": {
+   "he": "רגישות עצומה והשראה; המציאות היומית דורשת מאמץ",
+   "en": "great sensitivity and inspiration; daily reality takes effort"
+  },
+  "פלוטו": {
+   "he": "עוצמה וחקירה עד הסוף; להיזהר מאובססיה",
+   "en": "intensity and digging to the end; beware obsession"
   }
  }
 }
