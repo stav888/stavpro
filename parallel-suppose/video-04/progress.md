@@ -78,3 +78,12 @@ Reserved slot: Saturday 9 Jan 2027, 18:51 Israel time (account_id youtube_strove
 - Asset: https://github.com/stav888/video-hosting/releases/download/parallel-suppose-video-04/video-04.mp4 — 289,068,035 bytes
 - SHA256: 80bb67118b4e808b4223f4f39b246833ce757ac575be3125acf755d14af382cb (matches expected; downloaded asset re-verified, same size and SHA256)
 - Temporary clone deleted. Nothing uploaded to YouTube, no messages sent.
+
+## Dec 23 2026 10:36 Israel time: UPLOADED (private)
+- videoId **-cLv_9b9Fek** on Parallel Suppose (UCoWqtvjnUStrzXdiWK8L-9g) via Composio MULTI_EXECUTE, account youtube_strove-toman. Do NOT upload again.
+- Checked: private, processed, PT8M38S, HD, category 27, madeForKids false, title/description/tags (20) match seo.md.
+- Local final/ was empty, so the GitHub release asset was used; SHA256 80bb6711...af382cb and size 289,068,035 matched.
+- Thumbnail NOT set: 403, channel not phone-verified.
+- Manual in Studio: schedule Sat Jan 9 2027 18:51 IL, Altered content = Yes, video language English, upload thumbnail.png.
+- Keep GitHub backup and this folder until PUBLIC.
+- Studio: https://studio.youtube.com/video/-cLv_9b9Fek/edit
