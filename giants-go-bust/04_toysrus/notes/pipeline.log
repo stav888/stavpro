@@ -1,0 +1,48 @@
+[2026-12-17 11:13:49] pipeline start (PID 449017)
+[2026-12-17 11:13:49] TTS start try 1 (0/90 done)
+[2026-12-17 12:31:56] TTS exit code 0 (90/90 done)
+[2026-12-17 12:32:16] TTS COMPLETE (90/90)
+[2026-12-17 12:32:16] ASR check start
+[2026-12-17 12:36:21] ASR check exit 0 -> build/asr_check_all.txt (90 lines)
+[2026-12-17 12:36:21] upscale start
+[2026-12-17 16:46:29] upscale done: 90/90 hd, 90/90 master
+[2026-12-17 16:46:29] PIPELINE STAGE 1 DONE
+[2026-12-17 17:44:43] STAGE 2 start (PID 564012)
+[2026-12-26 16:10:15] STAGE 2 start (PID 1292708)
+[2026-12-26 16:10:15] retake_tts start
+[2026-12-26 16:17:12]   ok: retake_tts
+[2026-12-26 16:17:12] asr_takes start
+[2026-12-26 16:17:47]   ok: asr_takes
+[2026-12-26 16:17:47] pick start
+[2026-12-26 16:17:47]   ok: pick
+[2026-12-26 16:17:47] thumb_esrgan start
+[2026-12-26 16:17:57]   ok: thumb_esrgan
+[2026-12-26 16:17:57] build_audio start
+[2026-12-26 16:18:00]   ok: build_audio
+[2026-12-26 16:18:00] mix start
+[2026-12-26 16:19:36]   ok: mix
+[2026-12-26 16:19:36] asr_words start
+[2026-12-26 16:23:08]   ok: asr_words
+[2026-12-26 16:23:08] subs start
+[2026-12-26 16:23:08]   ok: subs
+[2026-12-26 16:23:08] fixsubs start
+[2026-12-26 16:23:09]   ok: fixsubs
+[2026-12-26 16:23:09] assemble start
+[2026-12-26 16:41:28]   ok: assemble
+[2026-12-26 16:41:28] qa start
+[2026-12-26 16:42:26]   ok: qa
+[2026-12-26 16:42:26] qa_sync start
+[2026-12-26 16:42:26]   ok: qa_sync
+[2026-12-26 16:42:27] pass1 start
+[2026-12-26 16:44:00]   ok: pass1
+[2026-12-26 16:44:00] pass2 start
+[2026-12-26 16:48:39]   ok: pass2
+[2026-12-26 16:48:39] thumb start
+[2026-12-26 16:48:39]   ok: thumb
+[2026-12-26 16:48:39] seo start
+[2026-12-26 16:48:39]   ok: seo
+[2026-12-26 16:48:39] stills start
+[2026-12-26 16:48:41]   ok: stills
+[2026-12-26 16:48:41] STAGE 2 DONE
+[2026-12-26 16:50:05] repo backup start
+[2026-12-26 16:50:24] REPO BACKUP DONE f7ea31a

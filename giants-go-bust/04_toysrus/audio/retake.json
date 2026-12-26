@@ -1,0 +1,32 @@
+{
+ "chosen": {
+  "S29": {
+   "seed": 9,
+   "score": 1.0,
+   "asr": "which the Los Angeles Times described as having cluttered aisles. Lazarus had stepped down as chief executive in 1994.",
+   "orig_score": 0.913
+  },
+  "S70": {
+   "seed": 9,
+   "score": 1.0,
+   "asr": "There were attempts to save part of the chain. MGA Entertainment's Chief Executive Isaac Larian made a bid to buy 356 stores.",
+   "orig_score": 0.922
+  },
+  "S75": {
+   "seed": 9,
+   "score": 0.927,
+   "asr": "Bain Capital and KKR agreed to put $20 million into a fund for laid-off workers, while the third owner, Vornado,",
+   "orig_score": 0.894
+  },
+  "S81": {
+   "seed": 8,
+   "score": 1.0,
+   "asr": "The 2005 buyout left the company with nearly six billion dollars of debt",
+   "orig_score": 0.905
+  }
+ },
+ "kept_seed7": [
+  "S45",
+  "S60"
+ ]
+}
