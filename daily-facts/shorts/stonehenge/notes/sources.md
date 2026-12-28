@@ -1,0 +1,17 @@
+# Stonehenge: fact check and sources (checked 2026-11-15)
+
+| Part | Claim in script | Source | Status |
+|---|---|---|---|
+| 1 | sarsens about as heavy as four elephants (~25 t avg; African elephant ~6 t) | English Heritage, Building Stonehenge: "On average the sarsens weigh 25 tons, with the largest stone, the Heel Stone, weighing about 30 tons." https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge | OK (comparison is approximate) |
+| 1 | only wood, rope and muscle | UCL sledge experiments (Harris 2016/2019), English Heritage "hundreds of well-organised people" | Hedged in part 4 with "likely"; exact method unknown |
+| 2 | around 2500 BC sarsen phase | English Heritage (same page): "In about 2500 BC ... central stone settings"; Nash et al. 2020, Science Advances https://www.science.org/doi/10.1126/sciadv.abc0133 | OK. Note: earliest monument ~3000 BC, bluestones possibly from stage 1 (Parker Pearson, UCL Archaeology International) |
+| 3 | sarsens from West Woods, ~25 km north | Nash et al. 2020, Science Advances: "West Woods, Wiltshire, 25 km north of Stonehenge" (50 of 52 sarsens); English Heritage news https://www.english-heritage.org.uk/about/search-news/research-reveals-origin-of-stonehenge-stones | OK ("most likely source", most sarsens) |
+| 4 | sledges over timber tracks, many people on ropes | Harris, "Moving megaliths: time to park the rollers" (UCL) https://discovery.ucl.ac.uk/id/eprint/10114174/ ; UCL 2016 experiment, 10 people pulled 1 t on a sycamore sledge over timber track (Live Science https://www.livescience.com/55106-stonehenge-experiment-how-massive-stones-were-moved.html) | Hypothesis, worded "likely". "Hundreds" for a 25 t sarsen is an extrapolation (English Heritage: "hundreds of well-organised people") |
+| 5 | bluestones from Preseli Hills, Wales, ~225 km | Clarke et al. 2024 Nature ("bluestones were brought around 225 km from the Mynydd Preseli"); English Heritage (2-5 t each); Parker Pearson, Archaeology International "140 miles (225 km)" https://journals.uclpress.co.uk/ai/article/id/2099/print/ | OK |
+| 6 | 2024: Altar Stone traced to northeast Scotland, ~750 km | Clarke et al. 2024, Nature 632, "A Scottish provenance for the Altar Stone of Stonehenge" https://www.nature.com/articles/s41586-024-07652-1 (Orcadian Basin, "at least 750 km"); BBC https://www.bbc.com/news/articles/c207lqdn755o ; Reuters ~700-750 km | OK. Paper says "at least 750 km"; script says "seven hundred fifty kilometres away" |
+| 7 | six ton slab, probably by sea | Nature 2024: "a 6 tonne shaped block ... suggests that it was transported by sea" | Hypothesis, worded "Researchers think ... probably" |
+| 8 | aligned on midsummer sunrise / midwinter sunset | English Heritage, Understanding Stonehenge https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/ ; Nash et al. 2020 / The Conversation (trilithon horseshoe axis) | OK |
+| 9 | natural ridges on the same axis (periglacial stripes) | English Heritage (same page): ridges and gullies "lined up with the solstice, and may have chosen to build Stonehenge here as a result"; Guardian 2013 https://www.theguardian.com/culture/2013/sep/08/stonehenge-ice-age-solstice-axis ; Allen et al., Antiquity | OK as an interpretation, worded "as if" |
+| 10 | midsummer sun rises "right on cue" | English Heritage solstice axis | Poetic; sunrise is near the Heel Stone, not exactly over it. Fine as phrased, no exact claim |
+
+No aliens, no conspiracies. No em or en dashes in the script.
